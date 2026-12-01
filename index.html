@@ -67,7 +67,7 @@
       --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     html {
       scroll-behavior: smooth;
@@ -207,7 +207,7 @@
     .desktop-nav {
       display: none;
       align-items: center;
-      gap: 1.75rem;
+      gap: 1.5rem;
       list-style: none;
     }
     .desktop-nav a {
@@ -917,6 +917,125 @@
     .feature-card h3 { font-family: var(--font-serif); font-size: 1.6rem; font-weight: 500; margin-bottom: 0.55rem; }
     .feature-card p { font-size: 0.86rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1.1rem; }
 
+    /* ============================================== */
+    /* BOUTIQUE PRODOTTI ROVERHAIR                    */
+    /* ============================================== */
+    .shop-sec { background: #FFFFFF; }
+    .shop-filters {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.75rem;
+    }
+    .shop-filter {
+      background: transparent;
+      border: 1px solid var(--border-light);
+      color: var(--text-muted);
+      padding: 0.55rem 1.05rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .shop-filter:hover { border-color: var(--text-dark); color: var(--text-dark); }
+    .shop-filter.active { background: var(--text-dark); color: #FFF; border-color: var(--text-dark); }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.15rem;
+    }
+    .product-card {
+      background: var(--bg-cream);
+      border: 1px solid var(--border-light);
+      border-radius: 4px;
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.3s var(--ease-out), box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+    .product-card.hidden { display: none; }
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+      border-color: rgba(197, 160, 89, 0.45);
+    }
+    .product-thumb {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: #FFFFFF;
+      border-radius: 3px;
+      padding: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+      overflow: hidden;
+    }
+    .product-thumb img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .product-line {
+      font-size: 0.62rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--gold-dark);
+      margin-bottom: 0.25rem;
+    }
+    .product-title {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 500;
+      color: var(--text-dark);
+      line-height: 1.15;
+      margin-bottom: 0.4rem;
+    }
+    .product-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-bottom: 0.9rem;
+    }
+    .product-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border-light);
+      flex-wrap: wrap;
+    }
+    .product-price {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+    .product-buy-btn {
+      background: var(--text-dark);
+      color: #FFF;
+      border: none;
+      border-radius: 2px;
+      padding: 0.6rem 0.85rem;
+      font-family: inherit;
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    .product-buy-btn:hover { background: #000; transform: translateY(-1px); }
+
     .faq-mini-list { display: flex; flex-direction: column; gap: 0.7rem; }
     .faq-mini-item { border: 1px solid var(--border-light); background: #FFFFFF; border-radius: 3px; transition: border-color 0.25s ease; }
     .faq-mini-item.open { border-color: rgba(197, 160, 89, 0.45); }
@@ -1098,6 +1217,7 @@
       .container { width: 88%; }
       .exp-item { min-width: 55vw; max-width: 55vw; }
       .features-grid { grid-template-columns: 1fr 1fr; gap: 1.75rem; }
+      .products-grid { grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
       .logistics-card { grid-template-columns: 1fr 1fr; gap: 1.75rem; }
       .book-card { padding: 2.1rem 1.9rem; }
       .cookie-inner { flex-direction: row; align-items: center; justify-content: space-between; }
@@ -1138,6 +1258,7 @@
       .review-card { min-width: 0; max-width: 100%; padding: 1.75rem 1.6rem 1.5rem; }
 
       .features-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+      .products-grid { grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
       .logistics-card { grid-template-columns: 1.6fr 1fr 1fr; gap: 2rem; }
       .book-card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
       .dock { display: none; }
@@ -1248,6 +1369,7 @@
       <li><a href="#salone">Salone</a></li>
       <li><a href="#team">Team</a></li>
       <li><a href="servizi.html">Servizi</a></li>
+      <li><a href="#prodotti">Prodotti</a></li>
       <li><a href="blog.html">Journal</a></li>
       <li><a href="#lavori">Lavori</a></li>
       <li><a href="#recensioni">Recensioni</a></li>
@@ -1280,8 +1402,9 @@
       <a href="#lavori" class="drawer-link">08 — I Nostri Lavori</a>
       <a href="#recensioni" class="drawer-link">09 — Recensioni</a>
       <a href="#cura" class="drawer-link">10 — Cura a Casa & Gift</a>
-      <a href="#faq" class="drawer-link">11 — FAQ</a>
-      <a href="#prenota" class="drawer-link">12 — Prenota su WhatsApp</a>
+      <a href="#prodotti" class="drawer-link">11 — Boutique Prodotti</a>
+      <a href="#faq" class="drawer-link">12 — FAQ</a>
+      <a href="#prenota" class="drawer-link">13 — Prenota su WhatsApp</a>
     </nav>
     <div class="drawer-info">
       <div style="margin-bottom: 0.75rem; font-weight: 600; color: #FFF; display: flex; align-items: center; gap: 0.5rem;">
@@ -1390,7 +1513,6 @@
         <p class="sec-desc">Un gruppo affiatato che unisce tecnica, ascolto e cura del dettaglio. Scegli con chi vuoi iniziare il tuo percorso.</p>
 
         <div class="team-grid">
-
           <article class="team-card">
             <div class="team-avatar" aria-hidden="true">V</div>
             <h3 class="team-name">Vince</h3>
@@ -1434,7 +1556,6 @@
               <span>→</span>
             </button>
           </article>
-
         </div>
       </div>
     </section>
@@ -1869,9 +1990,161 @@
       </div>
     </section>
 
+    <!-- 10 — BOUTIQUE PRODOTTI ROVERHAIR -->
+    <section id="prodotti" class="shop-sec">
+      <div class="container reveal">
+        <div class="eyebrow">10 — Boutique Home Care</div>
+        <h2 class="sec-title">Acquista i prodotti <em class="serif italic">Roverhair.</em></h2>
+        <p class="sec-desc">Linea professionale <strong>Gaudium Rituals</strong> e <strong>Authentic</strong>. Blocca il tuo prodotto su WhatsApp e ritiralo comodamente in atelier a Rho.</p>
+
+        <div class="shop-filters" role="tablist" aria-label="Filtra prodotti">
+          <button class="shop-filter active" type="button" data-shop-filter="all" role="tab" aria-selected="true">Tutti</button>
+          <button class="shop-filter" type="button" data-shop-filter="cute" role="tab" aria-selected="false">Cute & Detersione</button>
+          <button class="shop-filter" type="button" data-shop-filter="styling" role="tab" aria-selected="false">Styling & Ricci</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <article class="product-card" data-category="cute">
+            <div>
+              <div class="product-thumb">
+                <img src="prodotti/roverhair-gaudium-rituals-detox-lotion (2).webp" alt="Roverhair Gaudium Rituals Balance Shampoo" loading="lazy" decoding="async">
+              </div>
+              <div class="product-line">Gaudium Rituals</div>
+              <h3 class="product-title">Balance Shampoo</h3>
+              <p class="product-desc">Shampoo sebo-regolatore e calmante con lavanda biologica e argilla verde.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">€ 22</span>
+              <button class="product-buy-btn" type="button" onclick="orderProduct('Balance Shampoo (Gaudium Rituals)', '€ 22')">Acquista / Ritira →</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cute">
+            <div>
+              <div class="product-thumb">
+                <img src="prodotti/roverhair-gaudium-rituals-detox-shampoo.webp" alt="Roverhair Gaudium Rituals Detox Shampoo" loading="lazy" decoding="async">
+              </div>
+              <div class="product-line">Gaudium Rituals</div>
+              <h3 class="product-title">Detox Shampoo</h3>
+              <p class="product-desc">Detersione purificante mirata per cute impura o con tendenza a forfora.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">€ 22</span>
+              <button class="product-buy-btn" type="button" onclick="orderProduct('Detox Shampoo (Gaudium Rituals)', '€ 22')">Acquista / Ritira →</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cute">
+            <div>
+              <div class="product-thumb">
+                <img src="prodotti/roverhair-gaudium-rituals-detox-lotion.webp" alt="Roverhair Gaudium Rituals Detox Lotion" loading="lazy" decoding="async">
+              </div>
+              <div class="product-line">Gaudium Rituals</div>
+              <h3 class="product-title">Detox Lotion</h3>
+              <p class="product-desc">Lozione intensiva per cute grassa o forforosa con lichene islandese.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">€ 28</span>
+              <button class="product-buy-btn" type="button" onclick="orderProduct('Detox Lotion (Gaudium Rituals)', '€ 28')">Acquista / Ritira →</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cute">
+            <div>
+              <div class="product-thumb">
+                <img src="prodotti/roverhair-gaudium-rituals-fortify-shampoo.webp" alt="Roverhair Gaudium Rituals Fortify Shampoo" loading="lazy" decoding="async">
+              </div>
+              <div class="product-line">Gaudium Rituals</div>
+              <h3 class="product-title">Fortify Shampoo</h3>
+              <p class="product-desc">Shampoo rinvigorente con pygeum africanum e rosmarino per capelli fragili.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">€ 22</span>
+              <button class="product-buy-btn" type="button" onclick="orderProduct('Fortify Shampoo (Gaudium Rituals)', '€ 22')">Acquista / Ritira →</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cute">
+            <div>
+              <div class="product-thumb">
+                <img src="prodotti/roverhair-scalp-serum.jpg" alt="Roverhair Scalp Serum" loading="lazy" decoding="async">
+              </div>
+              <div class="product-line">Gaudium Rituals</div>
+              <h3 class="product-title">Scalp Serum</h3>
+              <p class="product-desc">Siero concentrato ad azione lenitiva con allantoina e oli essenziali.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">€ 32</span>
+              <button class="product-buy-btn" type="button" onclick="orderProduct('Scalp Serum', '€ 32')">Acquista / Ritira →</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="styling">
+            <div>
+              <div class="product-thumb">
+                <img src="prodotti/roverhair-authentic-curl-definer.jpeg" alt="Roverhair Authentic Curl Definer" loading="lazy" decoding="async">
+              </div>
+              <div class="product-line">Authentic</div>
+              <h3 class="product-title">Curl Definer</h3>
+              <p class="product-desc">Crema ravviva ricci e onde anti-crespo a lunga tenuta con fitocomplesso.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">€ 24</span>
+              <button class="product-buy-btn" type="button" onclick="orderProduct('Curl Definer (Authentic)', '€ 24')">Acquista / Ritira →</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="styling">
+            <div>
+              <div class="product-thumb">
+                <img src="prodotti/roverhair-authentic-bodifyer-volume-spray.png" alt="Roverhair Authentic Bodifyer Volume Spray" loading="lazy" decoding="async">
+              </div>
+              <div class="product-line">Authentic</div>
+              <h3 class="product-title">Bodifyer Volume Spray</h3>
+              <p class="product-desc">Spray volumizzante e corporizzante con effetto opaco per più corpo e tenuta.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">€ 22</span>
+              <button class="product-buy-btn" type="button" onclick="orderProduct('Bodifyer Volume Spray (Authentic)', '€ 22')">Acquista / Ritira →</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="styling">
+            <div>
+              <div class="product-thumb">
+                <img src="prodotti/roverhair-authentic-matt-wax.png" alt="Roverhair Authentic Matt Wax" loading="lazy" decoding="async">
+              </div>
+              <div class="product-line">Authentic</div>
+              <h3 class="product-title">Matt Wax</h3>
+              <p class="product-desc">Cera texturizzante effetto opaco con estratto di avena sativa.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">€ 20</span>
+              <button class="product-buy-btn" type="button" onclick="orderProduct('Matt Wax (Authentic)', '€ 20')">Acquista / Ritira →</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="styling">
+            <div>
+              <div class="product-thumb">
+                <img src="prodotti/roverhair-authentic-final-touch-hairspray-limited-edition.webp" alt="Roverhair Authentic Final Touch Hairspray Limited Edition" loading="lazy" decoding="async">
+              </div>
+              <div class="product-line">Authentic · Limited Edition</div>
+              <h3 class="product-title">Final Touch Hairspray</h3>
+              <p class="product-desc">Lacca di finitura in edizione limitata per fissare lo styling con naturalezza.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">€ 21</span>
+              <button class="product-buy-btn" type="button" onclick="orderProduct('Final Touch Hairspray Limited Edition', '€ 21')">Acquista / Ritira →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="faq">
       <div class="container reveal">
-        <div class="eyebrow">10 — Domande Frequenti</div>
+        <div class="eyebrow">11 — Domande Frequenti</div>
         <h2 class="sec-title">Dettagli Utili</h2>
         <p class="sec-desc">Tutto quello che è utile sapere prima di accomodarti in salone.</p>
         <div class="faq-mini-list">
@@ -1893,7 +2166,7 @@
 
     <section id="prenota">
       <div class="container reveal">
-        <div class="eyebrow">11 — Prenota Subito</div>
+        <div class="eyebrow">12 — Prenota Subito</div>
         <h2 class="sec-title">Fissa la tua poltrona.</h2>
         <p class="sec-desc">Scegli il servizio e componi la richiesta direttamente per WhatsApp.</p>
         <div class="book-card">
@@ -2027,7 +2300,7 @@
         </div>
       </div>
       <div class="footer-bottom-bar">
-        <span>© 2026 Aria Salon Milano. Tutti i diritti riservati. · Ultimo aggiornamento: novembre 2026</span>
+        <span>© 2026 Aria Salon Milano. Tutti i diritti riservati. · Ultimo aggiornamento: dicembre 2026</span>
         <span class="footer-legal-links">
           <a href="#privacy" onclick="openPolicy('privacy'); return false;">Privacy Policy</a>
           <a href="#cookie" onclick="openPolicy('cookie'); return false;">Cookie Policy</a>
@@ -2161,6 +2434,9 @@
     document.querySelectorAll('.drawer-link').forEach(link => {
       link.addEventListener('click', closeDrawer);
     });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && drawer.classList.contains('active')) closeDrawer();
+    });
 
     const rows = document.querySelectorAll('.service-row');
     const desktopImg = document.getElementById('desktopServiceImg');
@@ -2258,6 +2534,39 @@
     document.querySelectorAll('.faq-mini-q').forEach(btn => {
       btn.addEventListener('click', () => btn.parentElement.classList.toggle('open'));
     });
+
+    /* BOUTIQUE PRODOTTI ROVERHAIR */
+    (function initShop() {
+      var filters = document.querySelectorAll('.shop-filter');
+      var cards = document.querySelectorAll('.product-card');
+      if (!filters.length || !cards.length) return;
+
+      filters.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          var f = btn.getAttribute('data-shop-filter');
+          filters.forEach(function(b) {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+
+          cards.forEach(function(card) {
+            var cat = card.getAttribute('data-category');
+            if (f === 'all' || cat === f) card.classList.remove('hidden');
+            else card.classList.add('hidden');
+          });
+        });
+      });
+    })();
+
+    window.orderProduct = function(productName, priceStr) {
+      var msg = 'Ciao Aria Salon! Vorrei acquistare / bloccare in salone questo prodotto:\n' +
+                '• Prodotto: ' + productName + '\n' +
+                '• Prezzo indicativo: ' + priceStr + '\n\n' +
+                'È disponibile per il ritiro in Corso Garibaldi 56 a Rho?';
+      goWhatsApp(msg, 'shop-' + productName.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 24));
+    };
 
     let currentEstLength = 'corti';
     let currentEstService = 'airtouch';
