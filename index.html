@@ -92,7 +92,6 @@
 
     .container { width: 90%; max-width: 1200px; margin: 0 auto; }
 
-    /* SCROLL REVEAL */
     .reveal {
       opacity: 0;
       transform: translateY(22px);
@@ -166,7 +165,6 @@
       50%      { box-shadow: 0 0 0 5px rgba(46, 125, 50, 0.08); }
     }
 
-    /* HEADER DINAMICO */
     header {
       position: fixed;
       top: 0; left: 0;
@@ -318,7 +316,6 @@
       line-height: 1.6;
     }
 
-    /* HERO PULITA SENZA IMMAGINE */
     .hero {
       position: relative;
       min-height: 100svh;
@@ -427,14 +424,7 @@
       left: -60%;
       width: 40%;
       height: 140%;
-      background: linear-gradient(
-        100deg,
-        transparent 0%,
-        rgba(255, 255, 255, 0) 30%,
-        rgba(255, 245, 200, 0.65) 50%,
-        rgba(255, 255, 255, 0) 70%,
-        transparent 100%
-      );
+      background: linear-gradient(100deg, transparent 0%, rgba(255, 255, 255, 0) 30%, rgba(255, 245, 200, 0.65) 50%, rgba(255, 255, 255, 0) 70%, transparent 100%);
       transform: skewX(-18deg);
       filter: blur(8px);
       mix-blend-mode: screen;
@@ -541,9 +531,7 @@
       font-weight: 700;
       text-decoration: none;
       min-width: clamp(260px, 72vw, 310px);
-      box-shadow:
-        0 12px 32px rgba(0, 0, 0, 0.14),
-        0 0 0 1px rgba(197, 160, 89, 0.35);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14), 0 0 0 1px rgba(197, 160, 89, 0.35);
       transition: transform 0.3s var(--ease-out), box-shadow 0.3s ease;
       opacity: 0;
       animation: heroFadeUp 0.9s var(--ease-out) 0.75s forwards;
@@ -566,10 +554,7 @@
     .hero-btn:hover::before { animation: btnShine 0.9s ease; }
     .hero-btn:hover {
       transform: translateY(-3px);
-      box-shadow:
-        0 18px 42px rgba(0, 0, 0, 0.22),
-        0 0 0 1px rgba(197, 160, 89, 0.65),
-        0 0 30px rgba(197, 160, 89, 0.2);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.22), 0 0 0 1px rgba(197, 160, 89, 0.65), 0 0 30px rgba(197, 160, 89, 0.2);
     }
     .hero-btn:active { transform: translateY(-1px); }
     .hero-btn span:last-child {
@@ -683,18 +668,8 @@
     .manifesto-img { width: 100%; aspect-ratio: 4 / 3.8; object-fit: cover; display: block; border-radius: 3px; box-shadow: var(--shadow-soft); }
     .manifesto-p { font-size: 0.94rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 1.1rem; }
 
-    /* ============================================== */
-    /* TEAM / STAFF                                   */
-    /* ============================================== */
     .team-sec { background: #FFFFFF; }
-
-    .team-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.25rem;
-      margin-top: 2rem;
-    }
-
+    .team-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin-top: 2rem; }
     .team-card {
       background: var(--bg-cream);
       border: 1px solid var(--border-light);
@@ -711,19 +686,14 @@
       box-shadow: var(--shadow-hover);
       border-color: rgba(197, 160, 89, 0.45);
     }
-
     .team-avatar {
-      width: 80px;
-      height: 80px;
+      width: 80px; height: 80px;
       border-radius: 50%;
       background: linear-gradient(135deg, #C5A059 0%, #A87932 100%);
       color: #FFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      display: flex; align-items: center; justify-content: center;
       font-family: var(--font-serif);
-      font-size: 2rem;
-      font-weight: 600;
+      font-size: 2rem; font-weight: 600;
       letter-spacing: 0.02em;
       margin-bottom: 1.1rem;
       box-shadow: 0 8px 22px rgba(197, 160, 89, 0.32);
@@ -736,7 +706,6 @@
       border-radius: 50%;
       border: 1px solid rgba(197, 160, 89, 0.35);
     }
-
     .team-name {
       font-family: var(--font-serif);
       font-size: 1.55rem;
@@ -761,7 +730,6 @@
       flex: 1;
       margin-bottom: 1.15rem;
     }
-
     .team-book {
       display: inline-flex;
       align-items: center;
@@ -780,11 +748,7 @@
       cursor: pointer;
       font-family: inherit;
     }
-    .team-book:hover {
-      background: var(--text-dark);
-      color: #FFF;
-      border-color: var(--text-dark);
-    }
+    .team-book:hover { background: var(--text-dark); color: #FFF; border-color: var(--text-dark); }
     .team-book span:last-child { transition: transform 0.25s ease; display: inline-block; }
     .team-book:hover span:last-child { transform: translateX(3px); }
 
@@ -794,12 +758,10 @@
       .team-name { font-size: 1.75rem; }
       .team-card { padding: 1.9rem 1.5rem 1.7rem; }
     }
-
     @media (min-width: 1024px) {
       .team-grid { grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-top: 2.5rem; }
     }
 
-    /* ESTIMATOR */
     .estimator-box { background: #FFFFFF; border: 1px solid var(--border-light); border-radius: 4px; padding: 1.85rem; margin-bottom: 3rem; box-shadow: var(--shadow-soft); }
     .estimator-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
     .estimator-col h4 { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: var(--text-muted); margin-bottom: 0.85rem; }
@@ -818,7 +780,6 @@
     .est-metric-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--text-muted); font-weight: 600; }
     .est-metric-val { font-family: var(--font-serif); font-size: 1.55rem; font-weight: 600; color: var(--text-dark); transition: opacity 0.2s ease; }
 
-    /* SERVICES */
     .services-desktop-split { display: grid; grid-template-columns: 1fr; gap: 2.5rem; align-items: start; }
     .service-row { border-top: 1px solid var(--border-light); padding: 1.25rem 0; transition: background 0.2s; }
     .service-row:last-child { border-bottom: 1px solid var(--border-light); }
@@ -842,7 +803,6 @@
     .mirror-break-inner { position: relative; z-index: 2; max-width: 800px; }
     .mirror-break-inner h2 { font-family: var(--font-serif); font-size: clamp(2.1rem, 5.5vw, 3.7rem); line-height: 1.1; font-weight: 300; }
 
-    /* LOOK SECTION */
     .look-sec { background: var(--bg-dark); color: var(--text-light); }
     .look-split { display: grid; grid-template-columns: 1fr; gap: 2.2rem; align-items: center; }
     .look-stage { position: relative; width: 100%; aspect-ratio: 4 / 4.5; overflow: hidden; border-radius: 3px; background: #181818; }
@@ -860,7 +820,6 @@
     .look-cta { display: flex; justify-content: space-between; align-items: center; background: var(--bg-cream); color: var(--text-dark); padding: 1.05rem 1.4rem; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; text-decoration: none; border-radius: 2px; transition: transform 0.25s ease, background 0.25s ease; }
     .look-cta:hover { transform: translateY(-2px); background: #FFF; }
 
-    /* EXPERIENCE CAROUSEL */
     .exp-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 1.1rem; margin: 1.8rem -5% 0; padding: 0 5% 1rem; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
     .exp-track::-webkit-scrollbar { display: none; }
     .exp-item { min-width: 78vw; max-width: 78vw; scroll-snap-align: start; flex-shrink: 0; }
@@ -869,7 +828,6 @@
     .exp-item h3 { font-family: var(--font-serif); font-size: 1.6rem; font-weight: 500; margin-bottom: 0.3rem; }
     .exp-item p { font-size: 0.84rem; color: var(--text-muted); line-height: 1.55; }
 
-    /* BEFORE/AFTER SLIDER */
     .slider-box { position: relative; width: 100%; height: clamp(280px, 55vw, 460px); overflow: hidden; margin-top: 1.25rem; border-radius: 3px; background: #111; cursor: ew-resize; touch-action: pan-y; user-select: none; -webkit-user-select: none; box-shadow: var(--shadow-soft); }
     .slider-box img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
     .slider-mask { position: absolute; top: 0; left: 0; width: 50%; height: 100%; overflow: hidden; z-index: 2; }
@@ -879,7 +837,6 @@
     .badge-b { left: 1rem; background: rgba(0,0,0,0.7); color: #FFF; }
     .badge-a { right: 1rem; background: rgba(255,255,255,0.9); color: #111; }
 
-    /* REVIEWS */
     .reviews-sec { background: var(--bg-cream); }
     .reviews-header { display: flex; flex-direction: column; gap: 1.5rem; align-items: flex-start; margin-bottom: 2.5rem; }
     .reviews-aggregate { display: inline-flex; align-items: center; gap: 0.85rem; background: #FFFFFF; border: 1px solid var(--border-light); border-radius: 999px; padding: 0.75rem 1.3rem; box-shadow: var(--shadow-soft); text-decoration: none; transition: transform 0.25s ease, box-shadow 0.25s ease; }
@@ -888,10 +845,8 @@
     .reviews-score { font-family: var(--font-serif); font-size: 1.4rem; font-weight: 600; color: var(--text-dark); line-height: 1; }
     .reviews-count { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); font-weight: 500; }
     .reviews-count strong { color: var(--text-dark); }
-
     .reviews-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 1.1rem; margin: 0 -5%; padding: 0 5% 1.25rem; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
     .reviews-grid::-webkit-scrollbar { display: none; }
-
     .review-card { min-width: 80vw; max-width: 80vw; scroll-snap-align: start; flex-shrink: 0; background: #FFFFFF; border: 1px solid var(--border-light); border-radius: 4px; padding: 1.6rem 1.45rem 1.4rem; display: flex; flex-direction: column; gap: 1rem; position: relative; transition: transform 0.35s var(--ease-out), box-shadow 0.35s ease; }
     .review-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
     .review-card::before { content: '"'; position: absolute; top: -0.4rem; right: 1.1rem; font-family: var(--font-serif); font-size: 4.5rem; line-height: 1; color: var(--gold); opacity: 0.18; pointer-events: none; }
@@ -910,130 +865,31 @@
     .reviews-cta span:last-child { transition: transform 0.25s ease; display: inline-block; }
     .reviews-cta:hover span:last-child { transform: translateX(4px); }
 
-    /* FEATURES & FAQ */
     .features-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin-top: 1.25rem; }
     .feature-card { background: #FFFFFF; border: 1px solid var(--border-light); padding: 1.8rem; border-radius: 3px; box-shadow: var(--shadow-soft); transition: transform 0.3s var(--ease-out); }
     .feature-card:hover { transform: translateY(-3px); }
     .feature-card h3 { font-family: var(--font-serif); font-size: 1.6rem; font-weight: 500; margin-bottom: 0.55rem; }
     .feature-card p { font-size: 0.86rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1.1rem; }
 
-    /* ============================================== */
-    /* BOUTIQUE PRODOTTI ROVERHAIR                    */
-    /* ============================================== */
+    /* SHOP */
     .shop-sec { background: #FFFFFF; }
-    .shop-filters {
-      display: flex;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-      margin-bottom: 1.75rem;
-    }
-    .shop-filter {
-      background: transparent;
-      border: 1px solid var(--border-light);
-      color: var(--text-muted);
-      padding: 0.55rem 1.05rem;
-      border-radius: 999px;
-      font-family: inherit;
-      font-size: 0.68rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.25s ease;
-    }
+    .shop-filters { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.75rem; }
+    .shop-filter { background: transparent; border: 1px solid var(--border-light); color: var(--text-muted); padding: 0.55rem 1.05rem; border-radius: 999px; font-family: inherit; font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; cursor: pointer; transition: all 0.25s ease; }
     .shop-filter:hover { border-color: var(--text-dark); color: var(--text-dark); }
     .shop-filter.active { background: var(--text-dark); color: #FFF; border-color: var(--text-dark); }
 
-    .products-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.15rem;
-    }
-    .product-card {
-      background: var(--bg-cream);
-      border: 1px solid var(--border-light);
-      border-radius: 4px;
-      padding: 1.1rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.3s var(--ease-out), box-shadow 0.3s ease, border-color 0.3s ease;
-    }
+    .products-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.15rem; }
+    .product-card { background: var(--bg-cream); border: 1px solid var(--border-light); border-radius: 4px; padding: 1.1rem; display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.3s var(--ease-out), box-shadow 0.3s ease, border-color 0.3s ease; }
     .product-card.hidden { display: none; }
-    .product-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-hover);
-      border-color: rgba(197, 160, 89, 0.45);
-    }
-    .product-thumb {
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      background: #FFFFFF;
-      border-radius: 3px;
-      padding: 0.9rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 1rem;
-      overflow: hidden;
-    }
-    .product-thumb img {
-      max-width: 100%;
-      max-height: 100%;
-      object-fit: contain;
-      display: block;
-    }
-    .product-line {
-      font-size: 0.62rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      font-weight: 700;
-      color: var(--gold-dark);
-      margin-bottom: 0.25rem;
-    }
-    .product-title {
-      font-family: var(--font-serif);
-      font-size: 1.35rem;
-      font-weight: 500;
-      color: var(--text-dark);
-      line-height: 1.15;
-      margin-bottom: 0.4rem;
-    }
-    .product-desc {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      line-height: 1.5;
-      margin-bottom: 0.9rem;
-    }
-    .product-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-      padding-top: 0.75rem;
-      border-top: 1px solid var(--border-light);
-      flex-wrap: wrap;
-    }
-    .product-price {
-      font-family: var(--font-serif);
-      font-size: 1.25rem;
-      font-weight: 600;
-      color: var(--text-dark);
-    }
-    .product-buy-btn {
-      background: var(--text-dark);
-      color: #FFF;
-      border: none;
-      border-radius: 2px;
-      padding: 0.6rem 0.85rem;
-      font-family: inherit;
-      font-size: 0.65rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      font-weight: 700;
-      cursor: pointer;
-      transition: background 0.2s ease, transform 0.2s ease;
-    }
+    .product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); border-color: rgba(197, 160, 89, 0.45); }
+    .product-thumb { width: 100%; aspect-ratio: 1 / 1; background: #FFFFFF; border-radius: 3px; padding: 0.9rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; overflow: hidden; }
+    .product-thumb img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+    .product-line { font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: var(--gold-dark); margin-bottom: 0.25rem; }
+    .product-title { font-family: var(--font-serif); font-size: 1.35rem; font-weight: 500; color: var(--text-dark); line-height: 1.15; margin-bottom: 0.4rem; }
+    .product-desc { font-size: 0.8rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 0.9rem; }
+    .product-footer { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding-top: 0.75rem; border-top: 1px solid var(--border-light); flex-wrap: wrap; }
+    .product-price { font-family: var(--font-serif); font-size: 1.25rem; font-weight: 600; color: var(--text-dark); }
+    .product-buy-btn { background: var(--text-dark); color: #FFF; border: none; border-radius: 2px; padding: 0.6rem 0.85rem; font-family: inherit; font-size: 0.65rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; cursor: pointer; transition: background 0.2s ease, transform 0.2s ease; }
     .product-buy-btn:hover { background: #000; transform: translateY(-1px); }
 
     .faq-mini-list { display: flex; flex-direction: column; gap: 0.7rem; }
@@ -1045,7 +901,6 @@
     .faq-mini-a { max-height: 0; overflow: hidden; padding: 0 1.25rem; transition: max-height 0.35s ease, padding 0.35s ease; font-size: 0.84rem; color: var(--text-muted); line-height: 1.6; }
     .faq-mini-item.open .faq-mini-a { max-height: 260px; padding: 0 1.25rem 1.2rem; }
 
-    /* BOOKING SECTION */
     .book-card { background: #FFFFFF; border: 1px solid var(--border-light); border-radius: 4px; padding: 1.8rem 1.45rem; box-shadow: var(--shadow-soft); }
     .book-step-title { font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: var(--gold-dark); margin-bottom: 0.75rem; display: block; }
     .book-options-grid { display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 1.5rem; }
@@ -1060,16 +915,7 @@
     .time-pill:hover { border-color: var(--gold-dark); }
     .time-pill.selected { background: var(--text-dark); color: #FFF; border-color: var(--text-dark); }
 
-    .booking-recap {
-      background: var(--bg-cream);
-      border-left: 2.5px solid var(--gold);
-      padding: 0.85rem 1rem;
-      margin-bottom: 1.25rem;
-      border-radius: 0 2px 2px 0;
-      font-size: 0.78rem;
-      line-height: 1.5;
-      color: var(--text-muted);
-    }
+    .booking-recap { background: var(--bg-cream); border-left: 2.5px solid var(--gold); padding: 0.85rem 1rem; margin-bottom: 1.25rem; border-radius: 0 2px 2px 0; font-size: 0.78rem; line-height: 1.5; color: var(--text-muted); }
     .booking-recap strong { color: var(--text-dark); font-weight: 600; }
 
     .book-submit-btn { width: 100%; background: var(--bg-dark); color: #FFF; padding: 1.15rem 1.35rem; border: none; border-radius: 2px; font-family: var(--font-sans); font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: background 0.25s, transform 0.2s; gap: 0.75rem; }
@@ -1089,28 +935,7 @@
     .dock-pill { pointer-events: auto; background: #111111; color: #FFFFFF; text-decoration: none; padding: 0.85rem 2.2rem; border-radius: 999px; font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; display: flex; align-items: center; gap: 0.65rem; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35); border: 1px solid rgba(197, 160, 89, 0.35); }
     .dock-dot { width: 6px; height: 6px; background: #2E7D32; border-radius: 50%; }
 
-    /* BACK TO TOP */
-    .back-to-top {
-      position: fixed;
-      bottom: 5.5rem;
-      right: 1.25rem;
-      width: 46px;
-      height: 46px;
-      border-radius: 50%;
-      background: var(--text-dark);
-      color: #FFF;
-      border: 1px solid rgba(197, 160, 89, 0.3);
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      opacity: 0;
-      pointer-events: none;
-      transform: translateY(10px);
-      transition: opacity 0.3s ease, transform 0.3s ease, background 0.2s ease;
-      z-index: 800;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
-    }
+    .back-to-top { position: fixed; bottom: 5.5rem; right: 1.25rem; width: 46px; height: 46px; border-radius: 50%; background: var(--text-dark); color: #FFF; border: 1px solid rgba(197, 160, 89, 0.3); cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0; pointer-events: none; transform: translateY(10px); transition: opacity 0.3s ease, transform 0.3s ease, background 0.2s ease; z-index: 800; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2); }
     .back-to-top.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
     .back-to-top:hover { background: #000; transform: translateY(-3px); }
     .back-to-top svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
@@ -1132,11 +957,7 @@
     .skip-link { position: absolute; top: -100px; left: 1rem; background: #111; color: #FFF; padding: 0.75rem 1.25rem; z-index: 9999; text-decoration: none; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600; border-radius: 2px; transition: top 0.2s ease; }
     .skip-link:focus { top: 1rem; }
 
-    a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
-      outline: 2px solid var(--gold);
-      outline-offset: 3px;
-      border-radius: 2px;
-    }
+    a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
 
     .cookie-banner { position: fixed; bottom: 0; left: 0; width: 100%; background: #111; color: #F8F6F2; padding: 1.2rem 5% calc(1.2rem + env(safe-area-inset-bottom)); z-index: 3000; transform: translateY(100%); transition: transform 0.4s var(--ease-out); border-top: 1px solid rgba(197, 160, 89, 0.3); box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.3); }
     .cookie-banner.show { transform: translateY(0); }
@@ -1162,16 +983,12 @@
     .policy-body p, .policy-body ul { margin-bottom: 0.85rem; }
     .policy-body ul { padding-left: 1.25rem; }
     .policy-body a { color: var(--gold-dark); }
-    .policy-body code { background: rgba(20,20,20,0.06); padding: 0.1em 0.35em; border-radius: 2px; font-size: 0.85em; }
 
-    /* GALLERY */
     .gallery-sec { background: var(--bg-cream); }
-    .gallery-intro { display: flex; flex-direction: column; gap: 1.5rem; align-items: flex-start; margin-bottom: 2rem; }
     .gallery-filters { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.75rem; }
     .gallery-filter { background: transparent; border: 1px solid var(--border-light); color: var(--text-muted); padding: 0.55rem 1.05rem; border-radius: 999px; font-family: inherit; font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; cursor: pointer; transition: all 0.25s ease; }
     .gallery-filter:hover { border-color: var(--text-dark); color: var(--text-dark); }
     .gallery-filter.active { background: var(--text-dark); color: #FFF; border-color: var(--text-dark); }
-
     .gallery-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
     .gallery-item { position: relative; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 3px; background: #EEE; cursor: pointer; padding: 0; border: none; font-family: inherit; transition: opacity 0.35s ease, transform 0.35s ease; }
     .gallery-item.hidden { display: none; }
@@ -1199,18 +1016,44 @@
     .lightbox-next { right: 1rem; }
     .lightbox-counter { position: absolute; bottom: 1rem; left: 50%; transform: translateX(-50%); color: rgba(255, 255, 255, 0.7); font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500; }
 
+    /* PRODUCT MODAL */
+    .product-modal-overlay { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); z-index: 6000; display: flex; align-items: flex-end; justify-content: center; opacity: 0; pointer-events: none; transition: opacity 0.3s ease; }
+    .product-modal-overlay.active { opacity: 1; pointer-events: auto; }
+    .product-modal { background: var(--bg-cream); width: 100%; max-width: 580px; max-height: 92svh; border-radius: 12px 12px 0 0; overflow-y: auto; -webkit-overflow-scrolling: touch; transform: translateY(100%); transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1); position: relative; will-change: transform; }
+    .product-modal-overlay.active .product-modal { transform: translateY(0); }
+    .product-modal-handle { width: 36px; height: 4px; background: rgba(20,20,20,0.15); border-radius: 999px; margin: 0.9rem auto 0; }
+    .product-modal-close { position: absolute; top: 1rem; right: 1rem; width: 34px; height: 34px; border-radius: 50%; background: rgba(20,20,20,0.07); border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 0.95rem; transition: background 0.2s; z-index: 2; color: var(--text-dark); }
+    .product-modal-close:hover { background: rgba(20,20,20,0.14); }
+    .product-modal-img { width: 100%; aspect-ratio: 1 / 1; background: #fff; display: flex; align-items: center; justify-content: center; padding: 2.5rem; }
+    .product-modal-img img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+    .product-modal-body { padding: 1.5rem 1.5rem 2rem; }
+    .product-modal-line { font-size: 0.65rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; color: var(--gold-dark); margin-bottom: 0.4rem; }
+    .product-modal-title { font-family: var(--font-serif); font-size: 2rem; font-weight: 500; line-height: 1.1; margin-bottom: 0.5rem; }
+    .product-modal-price { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 600; color: var(--text-dark); margin-bottom: 1.25rem; }
+    .product-modal-desc { font-size: 0.88rem; color: var(--text-muted); line-height: 1.65; margin-bottom: 1rem; }
+    .product-modal-details { background: #fff; border: 1px solid var(--border-light); border-radius: 4px; padding: 1rem 1.15rem; margin-bottom: 1.5rem; }
+    .product-modal-details h4 { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: var(--text-muted); margin-bottom: 0.6rem; }
+    .product-modal-details ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.35rem; }
+    .product-modal-details ul li { font-size: 0.84rem; color: var(--text-dark); display: flex; align-items: baseline; gap: 0.5rem; }
+    .product-modal-details ul li::before { content: '—'; color: var(--gold-dark); font-size: 0.7rem; flex-shrink: 0; }
+    .product-modal-qty { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+    .product-modal-qty button { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border-light); background: #fff; font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.2s; font-family: inherit; color: var(--text-dark); }
+    .product-modal-qty button:hover { background: var(--text-dark); color: #fff; border-color: var(--text-dark); }
+    .product-modal-qty span { font-family: var(--font-serif); font-size: 1.3rem; font-weight: 600; min-width: 2rem; text-align: center; }
+    .product-modal-add-btn { width: 100%; background: var(--text-dark); color: #fff; border: none; border-radius: 2px; padding: 1.1rem 1.5rem; font-family: inherit; font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: background 0.25s, transform 0.2s; gap: 0.75rem; }
+    .product-modal-add-btn:hover { background: #000; transform: translateY(-2px); }
+    .product-card[data-product-id] { cursor: pointer; }
+    .toast-cart { position: fixed; bottom: 6rem; left: 50%; transform: translateX(-50%) translateY(20px); background: #111; color: #fff; padding: 0.85rem 1.25rem; border-radius: 4px; font-size: 0.8rem; letter-spacing: 0.04em; z-index: 7000; opacity: 0; pointer-events: none; transition: opacity 0.25s ease, transform 0.25s ease; border: 1px solid rgba(197,160,89,0.4); max-width: 90vw; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+    .toast-cart.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
     @media (prefers-reduced-motion: reduce) {
-      .hero-particles span, .hero-ring, .hero-scroll-line::after,
-      .hero-desc, .hero-btn, .hero-scroll, .hero-divider, .hero-logo-stage,
-      .hero-status, .hero-call, .reveal {
-        animation: none !important;
-        opacity: 1 !important;
-        transform: none !important;
-      }
+      .hero-particles span, .hero-ring, .hero-scroll-line::after, .hero-desc, .hero-btn, .hero-scroll, .hero-divider, .hero-logo-stage, .hero-status, .hero-call, .reveal { animation: none !important; opacity: 1 !important; transform: none !important; }
       .hero-logo-wrap img { animation: none !important; }
       .hero-logo-wrap { animation: none !important; transform: none !important; }
       .hero-logo-shine::before { animation: none !important; }
       .hero-status .status-dot.open { animation: none !important; }
+      .product-modal-overlay, .product-modal, .toast-cart { transition: none !important; transform: none !important; }
+      .product-modal-overlay:not(.active) { opacity: 0; }
     }
 
     @media (min-width: 768px) {
@@ -1240,36 +1083,36 @@
       .desktop-nav { display: flex; }
       .header-book-btn { display: inline-block; }
       .nav-toggle { display: none; }
-
       .hero { min-height: 100vh; padding: calc(var(--header-h) + 1rem) 8% 4rem; }
-
       .manifesto-grid { grid-template-columns: 1.15fr 0.85fr; gap: 5rem; }
       .estimator-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
       .services-desktop-split { grid-template-columns: 1.1fr 0.9fr; gap: 5rem; }
       .services-desktop-preview { display: block; position: sticky; top: 6.5rem; height: 520px; border-radius: 3px; overflow: hidden; }
       .services-desktop-preview img { width: 100%; height: 100%; object-fit: cover; transition: opacity 0.2s ease; }
       .service-panel-img { display: none; }
-
       .look-split { grid-template-columns: 1fr 1fr; gap: 5rem; }
       .exp-track { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin: 3rem 0 0; padding: 0; overflow: visible; }
       .exp-item { min-width: 0; max-width: 100%; }
-
       .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin: 0; padding: 0; overflow: visible; }
       .review-card { min-width: 0; max-width: 100%; padding: 1.75rem 1.6rem 1.5rem; }
-
       .features-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
       .products-grid { grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
       .logistics-card { grid-template-columns: 1.6fr 1fr 1fr; gap: 2rem; }
       .book-card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
       .dock { display: none; }
-
       .back-to-top { bottom: 2rem; right: 2rem; width: 50px; height: 50px; }
-
       .footer-split { grid-template-columns: 1.4fr 1fr 1fr; gap: 4.5rem; align-items: start; }
       .footer-bottom-bar { flex-direction: row; justify-content: space-between; align-items: center; }
       .gallery-grid { gap: 1.25rem; }
       .lightbox-prev { left: 2rem; }
       .lightbox-next { right: 2rem; }
+      .product-modal-overlay { align-items: center; padding: 2rem; }
+      .product-modal { border-radius: 12px; margin: 0; height: min(85svh, 700px); max-height: 85svh; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; transform: translateY(20px); }
+      .product-modal-overlay.active .product-modal { transform: translateY(0); }
+      .product-modal-handle { display: none; }
+      .product-modal-img { aspect-ratio: auto; height: 100%; min-height: 0; border-radius: 12px 0 0 12px; }
+      .product-modal-close { top: 0.75rem; right: 0.75rem; }
+      .product-modal-body { overflow-y: auto; min-height: 0; }
     }
 
     @media (max-width: 380px) {
@@ -1315,13 +1158,7 @@
       { "@type": "Person", "name": "Marcello", "jobTitle": "Colour Director" },
       { "@type": "Person", "name": "Lisa", "jobTitle": "Stylist" }
     ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5.0",
-      "bestRating": "5",
-      "worstRating": "1",
-      "reviewCount": "9"
-    },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "bestRating": "5", "worstRating": "1", "reviewCount": "9" },
     "review": [
       { "@type": "Review", "author": { "@type": "Person", "name": "Erminia Ianni" }, "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "reviewBody": "Un'esperienza di parrucchiere di alto livello. Molta professionalità, rilassante e un risultato favoloso." },
       { "@type": "Review", "author": { "@type": "Person", "name": "Sonia Pellegrini" }, "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "reviewBody": "Vengo da Aria Salon da anni e mi fido di loro per i miei capelli difficili, fini e fragili. Le colorazioni sono sempre perfette." },
@@ -1368,7 +1205,7 @@
     <ul class="desktop-nav">
       <li><a href="#salone">Salone</a></li>
       <li><a href="#team">Team</a></li>
-      <li><a href="servizi.html">Servizi</a></li>
+      <li><a href="#servizi">Servizi</a></li>
       <li><a href="#prodotti">Prodotti</a></li>
       <li><a href="blog.html">Journal</a></li>
       <li><a href="#lavori">Lavori</a></li>
@@ -1394,7 +1231,7 @@
     <nav class="drawer-nav">
       <a href="#salone" class="drawer-link">01 — Il Salone</a>
       <a href="#team" class="drawer-link">02 — Il Team</a>
-      <a href="servizi.html" class="drawer-link">03 — Servizi & Listino</a>
+      <a href="#servizi" class="drawer-link">03 — Servizi & Listino</a>
       <a href="#look" class="drawer-link">04 — Find Your Look</a>
       <a href="blog.html" class="drawer-link">05 — Journal</a>
       <a href="#esperienza" class="drawer-link">06 — L'Esperienza</a>
@@ -1418,6 +1255,8 @@
   </div>
 
   <main id="main-content">
+
+    <!-- HERO -->
     <section class="hero" id="heroSection">
       <div class="hero-particles" aria-hidden="true">
         <span style="left: 8%;  top: 22%; --size: 2px;   --dur: 13s; --delay: 0s;   --tx: 22px;  --ty: -38px;"></span>
@@ -1466,6 +1305,7 @@
       </a>
     </section>
 
+    <!-- TRUST BAR -->
     <section class="trust-bar" aria-label="Punti di forza">
       <div class="trust-inner">
         <a class="trust-item" href="https://www.google.com/search?q=Aria+Salon+Rho+recensioni" target="_blank" rel="noopener">
@@ -1485,19 +1325,14 @@
       </div>
     </section>
 
+    <!-- 01 SALONE -->
     <section id="salone" class="manifesto">
       <div class="container manifesto-grid reveal">
         <div>
           <div class="eyebrow">01 — Il Salone</div>
-          <h2 class="sec-title" style="margin-bottom: 1.25rem;">
-            Non cambiamo semplicemente i tuoi capelli. <em class="serif italic">Creiamo il modo in cui vuoi sentirti.</em>
-          </h2>
-          <p class="manifesto-p">
-            Presente da oltre 20 anni a Rho, Aria Salon nasce dalla visione di <strong>Vincenzo Lombardo</strong>, stilista con solida formazione internazionale presso le accademie di Francia e Inghilterra.
-          </p>
-          <p class="manifesto-p">
-            Nel 2015 con il progetto <strong>KAPERA</strong> è maturata una visione estesa della bellezza: non solo immagine, ma benessere autentico e cura etica con prodotti bio-botanici certificati Benvoleo di Alfaparf Milano.
-          </p>
+          <h2 class="sec-title" style="margin-bottom: 1.25rem;">Non cambiamo semplicemente i tuoi capelli. <em class="serif italic">Creiamo il modo in cui vuoi sentirti.</em></h2>
+          <p class="manifesto-p">Presente da oltre 20 anni a Rho, Aria Salon nasce dalla visione di <strong>Vincenzo Lombardo</strong>, stilista con solida formazione internazionale presso le accademie di Francia e Inghilterra.</p>
+          <p class="manifesto-p">Nel 2015 con il progetto <strong>KAPERA</strong> è maturata una visione estesa della bellezza: non solo immagine, ma benessere autentico e cura etica con prodotti bio-botanici certificati Benvoleo di Alfaparf Milano.</p>
         </div>
         <div>
           <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80" alt="Atelier interno Aria Salon" class="manifesto-img" loading="lazy" decoding="async">
@@ -1505,7 +1340,7 @@
       </div>
     </section>
 
-    <!-- 02 — IL TEAM -->
+    <!-- 02 TEAM -->
     <section id="team" class="team-sec">
       <div class="container reveal">
         <div class="eyebrow">02 — Il Team</div>
@@ -1560,6 +1395,7 @@
       </div>
     </section>
 
+    <!-- 03 SERVIZI -->
     <section id="servizi">
       <div class="container reveal">
         <div class="eyebrow">03 — Servizi & Trasparenza</div>
@@ -1598,1390 +1434,1070 @@
                   <span>→</span>
                 </button>
               </div>
-              <small style="color: var(--text-muted); font-size: 0.72rem; display: block; margin-top: 0.75rem; line-height: 1.4;">
-                *I valori sono puramente indicativi. Il preventivo esatto viene concordato sempre in consulenza prima dell'inizio del servizio.
-              </small>
+              <small style="color: var(--text-muted); font-size: 0.72rem; display: block; margin-top: 0.75rem; line-height: 1.4;">*I valori sono puramente indicativi. Il preventivo esatto viene concordato sempre in consulenza prima dell'inizio del servizio.</small>
             </div>
           </div>
         </div>
 
         <div class="services-desktop-split">
-          <div class="services-accordion-col">
-            <div class="service-row open" data-img="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1000&q=80">
+          <div>
+            <div class="service-row" onclick="toggleService(this)">
               <div class="service-head">
-                <div class="service-head-left"><span class="service-idx">01</span><span class="service-name">Taglio Sartoriale</span></div>
-                <div class="service-arrow">↓</div>
+                <div class="service-head-left">
+                  <span class="service-idx">01</span>
+                  <h3 class="service-name">Air Touch / Balayage</h3>
+                </div>
+                <span class="service-arrow">→</span>
               </div>
               <div class="service-panel">
-                <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=80" alt="Taglio Donna" class="service-panel-img" loading="lazy" decoding="async">
-                <p class="service-panel-desc">Forma, proporzioni e rispetto dei volumi naturali per valorizzare il viso.</p>
-                <div class="service-panel-bar">
-                  <span>Da € 40 · 45 min</span>
-                  <a href="#prenota" onclick="setQuickService('Taglio Sartoriale (40 €)')">Scegli per WhatsApp →</a>
-                </div>
+                <img class="service-panel-img" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="Air Touch" loading="lazy">
+                <p class="service-panel-desc">Schiariture graduate millimetriche, tecniche di balayage sartoriale. Il risultato cresce nel tempo senza stacchi evidenti.</p>
+                <div class="service-panel-bar"><span>Da 90 € · 2h 30m</span><a href="#prenota">Prenota →</a></div>
               </div>
             </div>
-            <div class="service-row" data-img="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80">
+            <div class="service-row" onclick="toggleService(this)">
               <div class="service-head">
-                <div class="service-head-left"><span class="service-idx">02</span><span class="service-name">Air Touch & Colore</span></div>
-                <div class="service-arrow">↓</div>
+                <div class="service-head-left">
+                  <span class="service-idx">02</span>
+                  <h3 class="service-name">Taglio Sartoriale</h3>
+                </div>
+                <span class="service-arrow">→</span>
               </div>
               <div class="service-panel">
-                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80" alt="Air Touch e Schiariture" class="service-panel-img" loading="lazy" decoding="async">
-                <p class="service-panel-desc">Sfumature graduate senza stacchi netti che ricrescono dolcemente nel tempo.</p>
-                <div class="service-panel-bar">
-                  <span>Da € 90 · 150 min</span>
-                  <a href="#prenota" onclick="setQuickService('Air Touch / Balayage (da 90 €)')">Scegli per WhatsApp →</a>
-                </div>
+                <img class="service-panel-img" src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=800&q=80" alt="Taglio" loading="lazy">
+                <p class="service-panel-desc">Studio visagistico, taglio costruito sulla forma del viso e sulla texture del capello. Include consulenza iniziale e piega.</p>
+                <div class="service-panel-bar"><span>Da 40 € · 1h</span><a href="#prenota">Prenota →</a></div>
               </div>
             </div>
-            <div class="service-row" data-img="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=1000&q=80">
+            <div class="service-row" onclick="toggleService(this)">
               <div class="service-head">
-                <div class="service-head-left"><span class="service-idx">03</span><span class="service-name">Styling & Piega</span></div>
-                <div class="service-arrow">↓</div>
+                <div class="service-head-left">
+                  <span class="service-idx">03</span>
+                  <h3 class="service-name">Colore & Tonalizzante</h3>
+                </div>
+                <span class="service-arrow">→</span>
               </div>
               <div class="service-panel">
-                <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=900&q=80" alt="Styling e Piega" class="service-panel-img" loading="lazy" decoding="async">
-                <p class="service-panel-desc">Definizione a lunga tenuta con termoprotettori vegetali e lucidatura a specchio.</p>
-                <div class="service-panel-bar">
-                  <span>Da € 25 · 35 min</span>
-                  <a href="#prenota" onclick="setQuickService('Piega & Styling (da 25 €)')">Scegli per WhatsApp →</a>
-                </div>
+                <img class="service-panel-img" src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=80" alt="Colore" loading="lazy">
+                <p class="service-panel-desc">Colore base e tonalizzanti su misura, con prodotti bio-botanici certificati Alfaparf Milano.</p>
+                <div class="service-panel-bar"><span>Da 60 € · 1h 30m</span><a href="#prenota">Prenota →</a></div>
               </div>
             </div>
-            <div class="service-row" data-img="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1000&q=80">
+            <div class="service-row" onclick="toggleService(this)">
               <div class="service-head">
-                <div class="service-head-left"><span class="service-idx">04</span><span class="service-name">Ricostruzione Gold20</span></div>
-                <div class="service-arrow">↓</div>
+                <div class="service-head-left">
+                  <span class="service-idx">04</span>
+                  <h3 class="service-name">Ricostruzione Gold20</h3>
+                </div>
+                <span class="service-arrow">→</span>
               </div>
               <div class="service-panel">
-                <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=900&q=80" alt="Trattamento Capelli" class="service-panel-img" loading="lazy" decoding="async">
-                <p class="service-panel-desc">Rigenerazione profonda della fibra per steli disidratati, spenti o decolorati.</p>
-                <div class="service-panel-bar">
-                  <span>Da € 40 · 40 min</span>
-                  <a href="#prenota" onclick="setQuickService('Ricostruzione Gold20 (40 €)')">Scegli per WhatsApp →</a>
-                </div>
+                <img class="service-panel-img" src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80" alt="Ricostruzione" loading="lazy">
+                <p class="service-panel-desc">Trattamento intensivo ricostruttivo in 10 minuti. Ideale su capelli decolorati o stressati. Include massaggio cute.</p>
+                <div class="service-panel-bar"><span>40 € · 30m</span><a href="#prenota">Prenota →</a></div>
               </div>
             </div>
           </div>
           <div class="services-desktop-preview">
-            <img id="desktopServiceImg" src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1000&q=80" alt="Anteprima Servizio">
+            <img id="servicePreviewImg" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="Servizio in evidenza">
           </div>
         </div>
       </div>
     </section>
 
-    <section class="mirror-break">
-      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1400&q=80" alt="Specchio Atelier" class="mirror-break-img" loading="lazy" decoding="async">
-      <div class="mirror-break-inner reveal">
-        <h2>Il tuo prossimo look<br><em class="serif italic">inizia prima dello specchio.</em></h2>
-        <p style="margin-top: 1rem; font-size: 0.95rem; opacity: 0.85;">Comincia da come vuoi sentirti.</p>
+    <!-- MIRROR BREAK -->
+    <div class="mirror-break">
+      <img class="mirror-break-img" src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1600&q=80" alt="" loading="lazy">
+      <div class="mirror-break-inner">
+        <h2 class="serif italic">Il risultato migliore è quello che ti fa sentire te stessa.</h2>
       </div>
-    </section>
+    </div>
 
+    <!-- 04 LOOK -->
     <section id="look" class="look-sec">
-      <div class="container look-split reveal">
-        <div>
-          <div class="eyebrow" style="color: var(--gold);">04 — Signature Experience</div>
-          <h2 class="sec-title" style="color: #FFF;">Find your <em class="serif italic">look.</em></h2>
-          <p style="font-size: 0.92rem; color: var(--text-light-muted); line-height: 1.6;">
-            Scegli il mood che ti rappresenta. Nessun algoritmo: solo le tue sensazioni e una consulenza d'immagine su misura con i nostri stylist in atelier.
-          </p>
-          <div class="look-pills">
-            <button class="look-pill active" type="button" onclick="switchMood('Essential', 'Linee pure, equilibrio sartoriale, nessun eccesso.', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80', this)"><span>Essential</span><span>01</span></button>
-            <button class="look-pill" type="button" onclick="switchMood('Bold', 'Contrasto deciso, carattere e luminosità forte.', 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1000&q=80', this)"><span>Bold</span><span>02</span></button>
-            <button class="look-pill" type="button" onclick="switchMood('Elegant', 'Lucentezza classica e morbidezza senza tempo.', 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80', this)"><span>Elegant</span><span>03</span></button>
-            <button class="look-pill" type="button" onclick="switchMood('Natural', 'Movimento libero, sfumature baciate dal sole.', 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=1000&q=80', this)"><span>Natural</span><span>04</span></button>
-          </div>
-          <a href="#prenota" id="moodActionBtn" class="look-cta"><span>Richiedi questo Mood su WhatsApp</span><span>→</span></a>
-        </div>
-        <div>
+      <div class="container reveal">
+        <div class="look-split">
           <div class="look-stage">
-            <img id="stageImg" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80" alt="Mood look" class="look-stage-img" loading="lazy" decoding="async">
+            <img class="look-stage-img" id="lookStageImg" src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=800&q=80" alt="Look selezionato">
             <div class="look-stage-meta">
-              <h3 id="stageTitle">Essential</h3>
-              <p id="stageDesc">Linee pure, equilibrio sartoriale, nessun eccesso.</p>
+              <h3 id="lookStageTitle">Soft Balayage</h3>
+              <p id="lookStageDesc">Schiaritura luminosa, base naturale.</p>
             </div>
           </div>
+          <div>
+            <div class="eyebrow" style="color: #C5A059;">04 — Find Your Look</div>
+            <h2 class="sec-title" style="color: #F8F6F2;">Qual è il tuo <em class="serif italic">prossimo look?</em></h2>
+            <p class="sec-desc" style="color: #A39E96;">Scegli l'ispirazione e portala in salone: costruiremo la versione su misura per te.</p>
+            <div class="look-pills">
+              <button class="look-pill active" data-look="soft" data-title="Soft Balayage" data-desc="Schiaritura luminosa, base naturale." data-img="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=800&q=80"><span>Soft</span><span>Balayage</span></button>
+              <button class="look-pill" data-look="air" data-title="Air Touch Biondo" data-desc="Sfumatura graduale, effetto sole." data-img="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=80"><span>Air</span><span>Touch</span></button>
+              <button class="look-pill" data-look="bob" data-title="Bob Sartoriale" data-desc="Taglio netto, volume calibrato." data-img="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=800&q=80"><span>Bob</span><span>Sartoriale</span></button>
+              <button class="look-pill" data-look="long" data-title="Long Layers" data-desc="Lunghezze morbide, movimento naturale." data-img="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80"><span>Long</span><span>Layers</span></button>
+            </div>
+            <a class="look-cta" href="#prenota"><span>Prenota una consulenza gratuita</span><span>→</span></a>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- 05 ESPERIENZA -->
     <section id="esperienza">
       <div class="container reveal">
         <div class="eyebrow">05 — L'Esperienza</div>
-        <h2 class="sec-title">Più di un <em class="serif italic">appuntamento.</em></h2>
-        <p class="sec-desc">Dal momento in cui entri in Corso Garibaldi 56, tutto è pensato per farti rallentare.</p>
+        <h2 class="sec-title">Un percorso, non solo una seduta.</h2>
+        <p class="sec-desc">Dalla consulenza alla cura finale, ogni step è pensato per metterti a tuo agio.</p>
         <div class="exp-track">
           <div class="exp-item">
-            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80" alt="Ingresso" loading="lazy" decoding="async">
-            <span class="exp-item-num">01 — ACCOGLIENZA</span>
-            <h3>Ingresso</h3>
-            <p>Un momento per staccare dal ritmo quotidiano e respirare l'atmosfera del nostro atelier.</p>
-          </div>
-          <div class="exp-item">
-            <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=80" alt="Consulenza" loading="lazy" decoding="async">
-            <span class="exp-item-num">02 — DIAGNOSI</span>
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="Consulenza" loading="lazy">
+            <span class="exp-item-num">01</span>
             <h3>Consulenza</h3>
-            <p>Prima delle forbici: diagnosi della struttura del capello e studio morfologico del viso.</p>
+            <p>Ascolto, analisi del capello e definizione dell'obiettivo insieme.</p>
           </div>
           <div class="exp-item">
-            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80" alt="Hair Spa" loading="lazy" decoding="async">
-            <span class="exp-item-num">03 — HAIR SPA</span>
-            <h3>Lavaggio & Cura</h3>
-            <p>Detersione botanica, trattamento protettivo Alfaparf e massaggio distensivo.</p>
+            <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=600&q=80" alt="Colore" loading="lazy">
+            <span class="exp-item-num">02</span>
+            <h3>Colore</h3>
+            <p>Tecnica sartoriale, prodotti bio-botanici, risultato naturale.</p>
           </div>
           <div class="exp-item">
-            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="Risultato" loading="lazy" decoding="async">
-            <span class="exp-item-num">04 — FINISH</span>
-            <h3>Risultato</h3>
-            <p>Asciugatura sartoriale e lucentezza naturale che senti subito tua.</p>
+            <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=600&q=80" alt="Taglio" loading="lazy">
+            <span class="exp-item-num">03</span>
+            <h3>Taglio</h3>
+            <p>Costruito sulla forma del viso e sulla texture del capello.</p>
+          </div>
+          <div class="exp-item">
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=600&q=80" alt="Styling" loading="lazy">
+            <span class="exp-item-num">04</span>
+            <h3>Styling</h3>
+            <p>Finish su misura, consigli di mantenimento per casa.</p>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- 06 TRASFORMAZIONI -->
     <section id="trasformazioni">
       <div class="container reveal">
         <div class="eyebrow">06 — Prima e Dopo</div>
-        <h2 class="sec-title">Il risultato parla da sé.</h2>
-        <p class="sec-desc">Trascina per osservare il passaggio dal colore piatto a una schiaritura Air Touch fluida.</p>
-        <div class="slider-box" id="touchSlider">
-          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1400&q=85" alt="Risultato finale" loading="lazy" decoding="async">
-          <span class="badge badge-a">Dopo</span>
-          <div class="slider-mask" id="sliderMask">
-            <img id="sliderInnerImg" src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1400&q=85" alt="Base di partenza" loading="lazy" decoding="async">
-            <span class="badge badge-b">Prima</span>
+        <h2 class="sec-title">La differenza si vede <em class="serif italic">nei dettagli.</em></h2>
+        <div class="slider-box" id="beforeAfterSlider">
+          <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1200&q=80" alt="Prima" id="baBefore">
+          <div class="slider-mask" id="baMask">
+            <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1200&q=80" alt="Dopo" id="baAfter">
           </div>
-          <div class="slider-bar" id="sliderBar">
-            <div class="slider-handle">↔</div>
-          </div>
+          <div class="badge badge-b">Prima</div>
+          <div class="badge badge-a">Dopo</div>
+          <div class="slider-bar" id="baBar"></div>
+          <div class="slider-handle" id="baHandle">⇆</div>
         </div>
       </div>
     </section>
 
-    <!-- 07 — GALLERY LAVORI -->
+    <!-- 07 LAVORI -->
     <section id="lavori" class="gallery-sec">
       <div class="container reveal">
-        <div class="gallery-intro">
-          <div>
-            <div class="eyebrow">07 — I Nostri Lavori</div>
-            <h2 class="sec-title" style="margin-bottom: 0.75rem;">Ogni cliente, <em class="serif italic">un'opera.</em></h2>
-            <p class="sec-desc" style="margin-bottom: 0;">Una selezione di tagli, colori e trattamenti realizzati nel nostro atelier a Rho.</p>
-          </div>
+        <div class="eyebrow">07 — I Nostri Lavori</div>
+        <h2 class="sec-title">Galleria <em class="serif italic">dell'atelier.</em></h2>
+        <div class="gallery-filters">
+          <button class="gallery-filter active" data-filter="all">Tutti</button>
+          <button class="gallery-filter" data-filter="biondi">Biondi</button>
+          <button class="gallery-filter" data-filter="tagli">Tagli</button>
+          <button class="gallery-filter" data-filter="colori">Colori</button>
         </div>
-
-        <div class="gallery-filters" role="tablist" aria-label="Filtra lavori">
-          <button class="gallery-filter active" type="button" data-filter="all" role="tab" aria-selected="true">Tutte</button>
-          <button class="gallery-filter" type="button" data-filter="colore" role="tab" aria-selected="false">Colori</button>
-          <button class="gallery-filter" type="button" data-filter="taglio" role="tab" aria-selected="false">Tagli</button>
-          <button class="gallery-filter" type="button" data-filter="riccio" role="tab" aria-selected="false">Ricci</button>
-          <button class="gallery-filter" type="button" data-filter="trattamento" role="tab" aria-selected="false">Trattamenti</button>
+        <div class="gallery-grid">
+          <button class="gallery-item" data-cat="biondi" data-img="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1000&q=80"><img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=400&q=80" alt="Balayage biondo"><span class="gallery-caption">Soft Balayage</span></button>
+          <button class="gallery-item" data-cat="biondi" data-img="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1000&q=80"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=400&q=80" alt="Air Touch"><span class="gallery-caption">Air Touch</span></button>
+          <button class="gallery-item" data-cat="tagli" data-img="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=1000&q=80"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=400&q=80" alt="Bob"><span class="gallery-caption">Bob Sartoriale</span></button>
+          <button class="gallery-item" data-cat="colori" data-img="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=1000&q=80"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=400&q=80" alt="Colore"><span class="gallery-caption">Colore Caldo</span></button>
+          <button class="gallery-item" data-cat="tagli" data-img="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1000&q=80"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=400&q=80" alt="Long Layers"><span class="gallery-caption">Long Layers</span></button>
+          <button class="gallery-item" data-cat="colori" data-img="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=400&q=80" alt="Tonalizzante"><span class="gallery-caption">Tonalizzante</span></button>
         </div>
-
-        <div class="gallery-grid" id="galleryGrid">
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
-            <img src="gallery/gallery-01.jpg" alt="Schiaritura biondo platino su caschetto mosso" loading="lazy" decoding="async">
-            <span class="gallery-caption">Biondo platino · Caschetto</span>
-          </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="riccio">
-            <img src="gallery/gallery-02.jpg" alt="Riccio castano naturale definito" loading="lazy" decoding="async">
-            <span class="gallery-caption">Riccio naturale · Definizione</span>
-          </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
-            <img src="gallery/gallery-03.jpg" alt="Capelli lunghi biondo ghiaccio" loading="lazy" decoding="async">
-            <span class="gallery-caption">Biondo ghiaccio · Lungo</span>
-          </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="taglio">
-            <img src="gallery/gallery-04.jpg" alt="Castano lungo con frangia piena" loading="lazy" decoding="async">
-            <span class="gallery-caption">Castano · Frangia piena</span>
-          </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
-            <img src="gallery/gallery-05.jpg" alt="Biondo dorato con texture mossa" loading="lazy" decoding="async">
-            <span class="gallery-caption">Biondo dorato · Texture</span>
-          </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
-            <img src="gallery/gallery-06.jpg" alt="Biondo miele con onde morbide" loading="lazy" decoding="async">
-            <span class="gallery-caption">Biondo miele · Onde</span>
-          </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
-            <img src="gallery/gallery-07.jpg" alt="Rame brillante con bob e frangia" loading="lazy" decoding="async">
-            <span class="gallery-caption">Rame brillante · Bob</span>
-          </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
-            <img src="gallery/gallery-08.jpg" alt="Biondo caldo con onde naturali" loading="lazy" decoding="async">
-            <span class="gallery-caption">Biondo caldo · Onde</span>
-          </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="taglio">
-            <img src="gallery/gallery-09.jpg" alt="Bob castano scuro sartoriale" loading="lazy" decoding="async">
-            <span class="gallery-caption">Bob sartoriale · Castano</span>
-          </button>
-        </div>
-
         <div class="gallery-footer">
-          <a href="https://www.instagram.com/ariasalon.milano/" target="_blank" rel="noopener" class="gallery-ig-btn">
-            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/>
-              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
-              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
-            </svg>
-            <span>Seguici su Instagram</span>
+          <a class="gallery-ig-btn" href="https://www.instagram.com/ariasalon.milano/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            <span>Altri lavori su Instagram</span>
             <span>→</span>
           </a>
         </div>
       </div>
     </section>
 
-    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizza foto">
-      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Chiudi">✕</button>
-      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Precedente">‹</button>
-      <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Successiva">›</button>
-      <img id="lightboxImg" src="" alt="">
-      <div class="lightbox-counter" id="lightboxCounter">1 / 9</div>
-    </div>
-
-    <!-- 08 — TESTIMONIANZE GOOGLE -->
+    <!-- 08 RECENSIONI -->
     <section id="recensioni" class="reviews-sec">
       <div class="container reveal">
         <div class="reviews-header">
           <div>
-            <div class="eyebrow">08 — Dicono di noi</div>
-            <h2 class="sec-title" style="margin-bottom: 0.75rem;">Le voci dei nostri <em class="serif italic">clienti.</em></h2>
-            <p class="sec-desc" style="margin-bottom: 0;">Recensioni verificate direttamente dal profilo Google di Aria Salon Rho.</p>
+            <div class="eyebrow">08 — Recensioni</div>
+            <h2 class="sec-title">Cosa dicono <em class="serif italic">di noi.</em></h2>
           </div>
-          <a class="reviews-aggregate"
-             href="https://www.google.com/search?q=Aria+Salon+Rho+recensioni"
-             target="_blank" rel="noopener"
-             aria-label="Leggi tutte le recensioni su Google">
-            <span class="reviews-score">5.0</span>
+          <a class="reviews-aggregate" href="https://www.google.com/search?q=Aria+Salon+Rho+recensioni" target="_blank" rel="noopener">
             <span class="reviews-stars" aria-hidden="true">★★★★★</span>
-            <span class="reviews-count"><strong>Google</strong> · Recensioni</span>
+            <span class="reviews-score">5.0</span>
+            <span class="reviews-count"><strong>9</strong> recensioni Google</span>
           </a>
         </div>
-
         <div class="reviews-grid">
           <article class="review-card">
             <div class="review-head">
-              <div class="review-avatar" aria-hidden="true">EI</div>
+              <div class="review-avatar" aria-hidden="true">E</div>
               <div class="review-meta">
                 <span class="review-name">Erminia Ianni</span>
-                <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
+                <span class="review-stars">★★★★★</span>
               </div>
             </div>
-            <p class="review-text">Un'esperienza di parrucchiere di alto livello. Molta professionalità, rilassante e un risultato favoloso. <strong>Marcello è eccezionale</strong>, dopo un'attenta valutazione ha saputo dare un senso ai miei capelli ricci. Colore meraviglioso, taglio definito e consigli preziosi su come mantenere il mio nuovo look. GRAZIE!!!</p>
+            <p class="review-text">Un'esperienza di parrucchiere di <strong>alto livello</strong>. Molta professionalità, rilassante e un risultato favoloso.</p>
             <div class="review-source">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
-              <span>Recensione Google</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <span>Google</span>
             </div>
           </article>
-
           <article class="review-card">
             <div class="review-head">
-              <div class="review-avatar" aria-hidden="true">SP</div>
+              <div class="review-avatar" aria-hidden="true">S</div>
               <div class="review-meta">
                 <span class="review-name">Sonia Pellegrini</span>
-                <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
+                <span class="review-stars">★★★★★</span>
               </div>
             </div>
-            <p class="review-text">Vengo da Aria Salon da anni e mi fido di loro per i miei capelli difficili, fini e fragili. Le colorazioni sono sempre perfette, lucide e adatte al mio tipo di pelle. Ogni tanto faccio ristrutturazioni veramente efficaci insieme al colore… Oltre alla professionalità, <strong>qui si respira energia e positività</strong>: una vera coccola di bellezza! Consigliatissimo!</p>
+            <p class="review-text">Vengo da Aria Salon da anni e mi fido di loro per i miei capelli difficili, fini e fragili. Le <strong>colorazioni</strong> sono sempre perfette.</p>
             <div class="review-source">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
-              <span>Recensione Google</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <span>Google</span>
             </div>
           </article>
-
           <article class="review-card">
             <div class="review-head">
-              <div class="review-avatar" aria-hidden="true">DM</div>
+              <div class="review-avatar" aria-hidden="true">D</div>
               <div class="review-meta">
                 <span class="review-name">Daniela Marino</span>
-                <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
+                <span class="review-stars">★★★★★</span>
               </div>
             </div>
-            <p class="review-text">Non è la solita seduta dal parrucchiere, ma un <strong>vero e proprio percorso di bellezza personalizzato</strong>. Mi sono affidata allo staff per un cambio look e non potevo fare scelta migliore. Abbiamo iniziato con una consulenza di Armocromia: è stato incredibile scoprire come i drappi giusti possano illuminare istantaneamente il viso! Consiglio!</p>
+            <p class="review-text">Non è la solita seduta dal parrucchiere, ma un vero e proprio <strong>percorso di bellezza</strong> personalizzato.</p>
             <div class="review-source">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
-              <span>Recensione Google</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div class="review-head">
-              <div class="review-avatar" aria-hidden="true">AT</div>
-              <div class="review-meta">
-                <span class="review-name">Adelaide Trabucco</span>
-                <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
-              </div>
-            </div>
-            <p class="review-text">Personale molto empatico, ti senti subito a casa e molto professionali! Taglio e ricostruzione top! Non mancheranno altri appuntamenti: dopo 10 anni di trasferta Milano–Napoli, <strong>credo di aver trovato quello giusto</strong>. Grazie a tutti voi!</p>
-            <div class="review-source">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
-              <span>Recensione Google</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div class="review-head">
-              <div class="review-avatar" aria-hidden="true">MD</div>
-              <div class="review-meta">
-                <span class="review-name">Marta De Giuseppe</span>
-                <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
-              </div>
-            </div>
-            <p class="review-text">Ho scoperto Aria Salon un po' per caso, incuriosita dal nuovo salone in Corso Garibaldi a Rho. Ci sono stata tre volte e tutte e tre le volte sono rimasta soddisfatta. Ho richiesto il <strong>colore con le erbe tintorie</strong> perché non voglio più usare prodotti chimici: il lavoro svolto da tutto lo staff è stato egregio. Professionalità, cordialità e gentilezza ineguagliabili. Grazie!</p>
-            <div class="review-source">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
-              <span>Recensione Google</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div class="review-head">
-              <div class="review-avatar" aria-hidden="true">SN</div>
-              <div class="review-meta">
-                <span class="review-name">Silvia Nostro</span>
-                <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
-              </div>
-            </div>
-            <p class="review-text">Cercavo un parrucchiere a Rho con esperienza nel taglio dei capelli ricci e non sono stata affatto delusa. Il mio parrucchiere è stato Enzo, che ha capito subito il tipo di taglio che desideravo e ha gestito alla perfezione i miei capelli. <strong>Si vede che è un luogo dove c'è tanta cura e tanta cultura sui capelli!</strong></p>
-            <div class="review-source">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
-              <span>Recensione Google</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <span>Google</span>
             </div>
           </article>
         </div>
-
         <div class="reviews-footer">
-          <a class="reviews-cta"
-             href="https://www.google.com/search?q=Aria+Salon+Rho+recensioni"
-             target="_blank" rel="noopener">
-            <span>Leggi tutte le recensioni su Google</span>
+          <a class="reviews-cta" href="https://www.google.com/search?q=Aria+Salon+Rho+recensioni" target="_blank" rel="noopener">
+            <span>Leggi tutte su Google</span>
             <span>→</span>
           </a>
         </div>
       </div>
     </section>
 
+    <!-- 09 CURA -->
     <section id="cura">
       <div class="container reveal">
-        <div class="eyebrow">09 — Filosofia & Regali</div>
-        <h2 class="sec-title">La bellezza continua dopo il salone.</h2>
-        <p class="sec-desc">I nostri consigli per mantenere la lucentezza nel tempo e l'opzione regalo su misura.</p>
+        <div class="eyebrow">09 — Cura a Casa & Gift</div>
+        <h2 class="sec-title">Porta l'atelier <em class="serif italic">a casa.</em></h2>
+        <p class="sec-desc">Kit selezionati per prolungare il risultato tra una seduta e l'altra, e gift card pensate per chi ami.</p>
         <div class="features-grid">
           <div class="feature-card">
-            <span class="eyebrow">Routine Benvoleo</span>
-            <h3>Cura a Casa a 360°</h3>
-            <p>Il segreto di un colore duraturo è una corretta manutenzione domiciliare. Selezioniamo per te shampoo privi di solfati e trattamenti idratanti botanici per preservare lo stelo fino a 90 giorni.</p>
-            <a href="https://wa.me/390299760547?text=Ciao%20Aria%20Salon%2C%20vorrei%20informazioni%20sui%20prodotti%20Benvoleo%20per%20la%20cura%20a%20casa."
-               onclick="event.preventDefault(); goWhatsApp('Ciao Aria Salon, vorrei informazioni sui prodotti Benvoleo per la cura a casa.', 'cura-benvoleo');"
-               target="_blank" rel="noopener"
-               style="color: var(--gold-dark); font-weight: 700; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.12em; text-decoration: none;">Richiedi consigli prodotto →</a>
+            <h3>Rituale di mantenimento</h3>
+            <p>Shampoo, balsamo e maschera abbinati al tuo tipo di capello, con istruzioni d'uso personalizzate.</p>
+            <a class="team-book" href="#prodotti" style="text-decoration:none;"><span>Scopri i prodotti</span><span>→</span></a>
           </div>
           <div class="feature-card">
-            <span class="eyebrow">Special Gift</span>
-            <h3>Regala un'Esperienza</h3>
-            <p>Desideri donare un cambio look, una seduta Air Touch o un rituale rigenerante Gold20 a una persona speciale? Prepariamo un voucher regalo elegante ritirabile in atelier o inviabile in digitale.</p>
-            <a href="https://wa.me/390299760547?text=Ciao%20Aria%20Salon%2C%20vorrei%20regalare%20un%20voucher%20esperienza%20ad%20una%20persona%20speciale.%20Come%20funziona%3F"
-               onclick="event.preventDefault(); goWhatsApp('Ciao Aria Salon, vorrei regalare un voucher esperienza ad una persona speciale. Come funziona?', 'voucher-regalo');"
-               target="_blank" rel="noopener"
-               style="color: var(--gold-dark); font-weight: 700; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.12em; text-decoration: none;">Richiedi un Voucher Regalo →</a>
+            <h3>Gift Card Aria</h3>
+            <p>Un regalo che si trasforma in un'esperienza. Disponibile in tagli da 50 €, 100 €, 150 €.</p>
+            <button class="team-book" type="button" onclick="goWhatsApp('Ciao Aria Salon! Vorrei informazioni sulle Gift Card.', 'gift-card')"><span>Richiedi Gift Card</span><span>→</span></button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 10 — BOUTIQUE PRODOTTI ROVERHAIR -->
+    <!-- 11 BOUTIQUE PRODOTTI -->
     <section id="prodotti" class="shop-sec">
       <div class="container reveal">
-        <div class="eyebrow">10 — Boutique Home Care</div>
-        <h2 class="sec-title">Acquista i prodotti <em class="serif italic">Roverhair.</em></h2>
-        <p class="sec-desc">Linea professionale <strong>Gaudium Rituals</strong> e <strong>Authentic</strong>. Blocca il tuo prodotto su WhatsApp e ritiralo comodamente in atelier a Rho.</p>
+        <div class="eyebrow">11 — Boutique Prodotti</div>
+        <h2 class="sec-title">La cura a casa, <em class="serif italic">firmata Roverhair.</em></h2>
+        <p class="sec-desc">Selezionati dall'atelier per prolungare il risultato tra una seduta e l'altra. Disponibili anche in salone.</p>
 
         <div class="shop-filters" role="tablist" aria-label="Filtra prodotti">
-          <button class="shop-filter active" type="button" data-shop-filter="all" role="tab" aria-selected="true">Tutti</button>
-          <button class="shop-filter" type="button" data-shop-filter="cute" role="tab" aria-selected="false">Cute & Detersione</button>
-          <button class="shop-filter" type="button" data-shop-filter="styling" role="tab" aria-selected="false">Styling & Ricci</button>
+          <button class="shop-filter active" type="button" data-filter="tutti">Tutti</button>
+          <button class="shop-filter" type="button" data-filter="nutrizione">Nutrizione</button>
+          <button class="shop-filter" type="button" data-filter="idratazione">Idratazione</button>
+          <button class="shop-filter" type="button" data-filter="ricostruzione">Ricostruzione</button>
+          <button class="shop-filter" type="button" data-filter="styling">Styling</button>
         </div>
 
-        <div class="products-grid" id="productsGrid">
-          <article class="product-card" data-category="cute">
-            <div>
-              <div class="product-thumb">
-                <img src="prodotti/roverhair-gaudium-rituals-detox-lotion (2).webp" alt="Roverhair Gaudium Rituals Balance Shampoo" loading="lazy" decoding="async">
-              </div>
-              <div class="product-line">Gaudium Rituals</div>
-              <h3 class="product-title">Balance Shampoo</h3>
-              <p class="product-desc">Shampoo sebo-regolatore e calmante con lavanda biologica e argilla verde.</p>
-            </div>
+        <div class="products-grid">
+          <article class="product-card" data-product-id="p1" data-category="nutrizione">
+            <div class="product-thumb"><img src="prodotti/olio-ristrutturante.jpg" alt="Olio Ristrutturante Roverhair" loading="lazy" decoding="async"></div>
+            <div class="product-line">Roverhair · Nutrizione</div>
+            <h3 class="product-title">Olio Ristrutturante</h3>
+            <p class="product-desc">Nutre in profondità, lucentezza naturale.</p>
             <div class="product-footer">
-              <span class="product-price">€ 22</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Balance Shampoo (Gaudium Rituals)', '€ 22')">Acquista / Ritira →</button>
+              <span class="product-price">€ 32,00</span>
+              <button class="product-buy-btn" type="button">Aggiungi</button>
             </div>
           </article>
-
-          <article class="product-card" data-category="cute">
-            <div>
-              <div class="product-thumb">
-                <img src="prodotti/roverhair-gaudium-rituals-detox-shampoo.webp" alt="Roverhair Gaudium Rituals Detox Shampoo" loading="lazy" decoding="async">
-              </div>
-              <div class="product-line">Gaudium Rituals</div>
-              <h3 class="product-title">Detox Shampoo</h3>
-              <p class="product-desc">Detersione purificante mirata per cute impura o con tendenza a forfora.</p>
-            </div>
+          <article class="product-card" data-product-id="p2" data-category="idratazione">
+            <div class="product-thumb"><img src="prodotti/shampoo-idratante.jpg" alt="Shampoo Idratante Roverhair" loading="lazy" decoding="async"></div>
+            <div class="product-line">Roverhair · Idratazione</div>
+            <h3 class="product-title">Shampoo Idratante</h3>
+            <p class="product-desc">Detergente delicato a base vegetale.</p>
             <div class="product-footer">
-              <span class="product-price">€ 22</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Detox Shampoo (Gaudium Rituals)', '€ 22')">Acquista / Ritira →</button>
+              <span class="product-price">€ 24,00</span>
+              <button class="product-buy-btn" type="button">Aggiungi</button>
             </div>
           </article>
-
-          <article class="product-card" data-category="cute">
-            <div>
-              <div class="product-thumb">
-                <img src="prodotti/roverhair-gaudium-rituals-detox-lotion.webp" alt="Roverhair Gaudium Rituals Detox Lotion" loading="lazy" decoding="async">
-              </div>
-              <div class="product-line">Gaudium Rituals</div>
-              <h3 class="product-title">Detox Lotion</h3>
-              <p class="product-desc">Lozione intensiva per cute grassa o forforosa con lichene islandese.</p>
-            </div>
+          <article class="product-card" data-product-id="p3" data-category="nutrizione idratazione">
+            <div class="product-thumb"><img src="prodotti/maschera-nutriente.jpg" alt="Maschera Nutriente Roverhair" loading="lazy" decoding="async"></div>
+            <div class="product-line">Roverhair · Nutrizione</div>
+            <h3 class="product-title">Maschera Nutriente</h3>
+            <p class="product-desc">Trattamento intensivo per capelli secchi.</p>
             <div class="product-footer">
-              <span class="product-price">€ 28</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Detox Lotion (Gaudium Rituals)', '€ 28')">Acquista / Ritira →</button>
+              <span class="product-price">€ 28,00</span>
+              <button class="product-buy-btn" type="button">Aggiungi</button>
             </div>
           </article>
-
-          <article class="product-card" data-category="cute">
-            <div>
-              <div class="product-thumb">
-                <img src="prodotti/roverhair-gaudium-rituals-fortify-shampoo.webp" alt="Roverhair Gaudium Rituals Fortify Shampoo" loading="lazy" decoding="async">
-              </div>
-              <div class="product-line">Gaudium Rituals</div>
-              <h3 class="product-title">Fortify Shampoo</h3>
-              <p class="product-desc">Shampoo rinvigorente con pygeum africanum e rosmarino per capelli fragili.</p>
-            </div>
+          <article class="product-card" data-product-id="p4" data-category="styling">
+            <div class="product-thumb"><img src="prodotti/siero-anticrespo.jpg" alt="Siero Anti-Crespo Roverhair" loading="lazy" decoding="async"></div>
+            <div class="product-line">Roverhair · Styling</div>
+            <h3 class="product-title">Siero Anti-Crespo</h3>
+            <p class="product-desc">Disciplina ed effetto seta senza pesare.</p>
             <div class="product-footer">
-              <span class="product-price">€ 22</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Fortify Shampoo (Gaudium Rituals)', '€ 22')">Acquista / Ritira →</button>
+              <span class="product-price">€ 29,00</span>
+              <button class="product-buy-btn" type="button">Aggiungi</button>
             </div>
           </article>
-
-          <article class="product-card" data-category="cute">
-            <div>
-              <div class="product-thumb">
-                <img src="prodotti/roverhair-scalp-serum.jpg" alt="Roverhair Scalp Serum" loading="lazy" decoding="async">
-              </div>
-              <div class="product-line">Gaudium Rituals</div>
-              <h3 class="product-title">Scalp Serum</h3>
-              <p class="product-desc">Siero concentrato ad azione lenitiva con allantoina e oli essenziali.</p>
-            </div>
+          <article class="product-card" data-product-id="p5" data-category="styling">
+            <div class="product-thumb"><img src="prodotti/spray-termoprotettivo.jpg" alt="Spray Termoprotettivo Roverhair" loading="lazy" decoding="async"></div>
+            <div class="product-line">Roverhair · Styling</div>
+            <h3 class="product-title">Spray Termoprotettivo</h3>
+            <p class="product-desc">Protegge dal calore di phon e piastra.</p>
             <div class="product-footer">
-              <span class="product-price">€ 32</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Scalp Serum', '€ 32')">Acquista / Ritira →</button>
+              <span class="product-price">€ 22,00</span>
+              <button class="product-buy-btn" type="button">Aggiungi</button>
             </div>
           </article>
-
-          <article class="product-card" data-category="styling">
-            <div>
-              <div class="product-thumb">
-                <img src="prodotti/roverhair-authentic-curl-definer.jpeg" alt="Roverhair Authentic Curl Definer" loading="lazy" decoding="async">
-              </div>
-              <div class="product-line">Authentic</div>
-              <h3 class="product-title">Curl Definer</h3>
-              <p class="product-desc">Crema ravviva ricci e onde anti-crespo a lunga tenuta con fitocomplesso.</p>
-            </div>
+          <article class="product-card" data-product-id="p6" data-category="idratazione">
+            <div class="product-thumb"><img src="prodotti/balsamo-districante.jpg" alt="Balsamo Districante Roverhair" loading="lazy" decoding="async"></div>
+            <div class="product-line">Roverhair · Idratazione</div>
+            <h3 class="product-title">Balsamo Districante</h3>
+            <p class="product-desc">Scioglie i nodi, capelli morbidi al tatto.</p>
             <div class="product-footer">
-              <span class="product-price">€ 24</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Curl Definer (Authentic)', '€ 24')">Acquista / Ritira →</button>
+              <span class="product-price">€ 26,00</span>
+              <button class="product-buy-btn" type="button">Aggiungi</button>
             </div>
           </article>
-
-          <article class="product-card" data-category="styling">
-            <div>
-              <div class="product-thumb">
-                <img src="prodotti/roverhair-authentic-bodifyer-volume-spray.png" alt="Roverhair Authentic Bodifyer Volume Spray" loading="lazy" decoding="async">
-              </div>
-              <div class="product-line">Authentic</div>
-              <h3 class="product-title">Bodifyer Volume Spray</h3>
-              <p class="product-desc">Spray volumizzante e corporizzante con effetto opaco per più corpo e tenuta.</p>
-            </div>
+          <article class="product-card" data-product-id="p7" data-category="ricostruzione">
+            <div class="product-thumb"><img src="prodotti/gold20-ricostruzione.jpg" alt="Gold20 Ricostruzione Intensiva" loading="lazy" decoding="async"></div>
+            <div class="product-line">Roverhair · Ricostruzione</div>
+            <h3 class="product-title">Gold20 Ricostruzione</h3>
+            <p class="product-desc">Ampolla ricostruttiva per capelli trattati.</p>
             <div class="product-footer">
-              <span class="product-price">€ 22</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Bodifyer Volume Spray (Authentic)', '€ 22')">Acquista / Ritira →</button>
+              <span class="product-price">€ 38,00</span>
+              <button class="product-buy-btn" type="button">Aggiungi</button>
             </div>
           </article>
-
-          <article class="product-card" data-category="styling">
-            <div>
-              <div class="product-thumb">
-                <img src="prodotti/roverhair-authentic-matt-wax.png" alt="Roverhair Authentic Matt Wax" loading="lazy" decoding="async">
-              </div>
-              <div class="product-line">Authentic</div>
-              <h3 class="product-title">Matt Wax</h3>
-              <p class="product-desc">Cera texturizzante effetto opaco con estratto di avena sativa.</p>
-            </div>
+          <article class="product-card" data-product-id="p8" data-category="styling">
+            <div class="product-thumb"><img src="prodotti/spray-volume.jpg" alt="Spray Volume Roverhair" loading="lazy" decoding="async"></div>
+            <div class="product-line">Roverhair · Styling</div>
+            <h3 class="product-title">Spray Volume</h3>
+            <p class="product-desc">Corpo e movimento, effetto naturale.</p>
             <div class="product-footer">
-              <span class="product-price">€ 20</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Matt Wax (Authentic)', '€ 20')">Acquista / Ritira →</button>
-            </div>
-          </article>
-
-          <article class="product-card" data-category="styling">
-            <div>
-              <div class="product-thumb">
-                <img src="prodotti/roverhair-authentic-final-touch-hairspray-limited-edition.webp" alt="Roverhair Authentic Final Touch Hairspray Limited Edition" loading="lazy" decoding="async">
-              </div>
-              <div class="product-line">Authentic · Limited Edition</div>
-              <h3 class="product-title">Final Touch Hairspray</h3>
-              <p class="product-desc">Lacca di finitura in edizione limitata per fissare lo styling con naturalezza.</p>
-            </div>
-            <div class="product-footer">
-              <span class="product-price">€ 21</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Final Touch Hairspray Limited Edition', '€ 21')">Acquista / Ritira →</button>
+              <span class="product-price">€ 24,00</span>
+              <button class="product-buy-btn" type="button">Aggiungi</button>
             </div>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- 12 FAQ -->
     <section id="faq">
       <div class="container reveal">
-        <div class="eyebrow">11 — Domande Frequenti</div>
-        <h2 class="sec-title">Dettagli Utili</h2>
-        <p class="sec-desc">Tutto quello che è utile sapere prima di accomodarti in salone.</p>
+        <div class="eyebrow">12 — Domande Frequenti</div>
+        <h2 class="sec-title">Le risposte <em class="serif italic">che cerchi.</em></h2>
         <div class="faq-mini-list">
-          <div class="faq-mini-item">
-            <button class="faq-mini-q" type="button"><span>Ogni quanto tempo va ritoccato l'Air Touch o il Balayage?</span><span>↓</span></button>
-            <div class="faq-mini-a">La sfumatura micrometrica cresce senza creare stacchi orizzontali evidenti. In media il ritocco completo si effettua ogni 4–6 mesi, con un semplice Gloss intermedio ogni 8–10 settimane per esaltare la luce.</div>
+          <div class="faq-mini-item" onclick="toggleFaq(this)">
+            <button class="faq-mini-q" type="button"><span>Ogni quanto tempo va ritoccato l'Air Touch o il Balayage?</span><span>▾</span></button>
+            <div class="faq-mini-a">La sfumatura micrometrica cresce senza creare stacchi orizzontali evidenti. In media il ritocco completo si effettua ogni 4–6 mesi, con un semplice Gloss intermedio ogni 8–10 settimane.</div>
           </div>
-          <div class="faq-mini-item">
-            <button class="faq-mini-q" type="button"><span>Dove posso parcheggiare nei pressi del salone a Rho?</span><span>↓</span></button>
-            <div class="faq-mini-a">Lungo Corso Garibaldi e nelle vicine Via Meda e Piazza Visconti sono disponibili numerosi posti auto gratuiti e a disco orario. Inoltre, la stazione FS di Rho dista soli 5 minuti a piedi.</div>
+          <div class="faq-mini-item" onclick="toggleFaq(this)">
+            <button class="faq-mini-q" type="button"><span>Dove posso parcheggiare nei pressi del salone a Rho?</span><span>▾</span></button>
+            <div class="faq-mini-a">Lungo Corso Garibaldi e nelle vicine Via Meda e Piazza Visconti sono disponibili numerosi posti auto gratuiti e a disco orario. La stazione FS di Rho dista 5 minuti a piedi.</div>
           </div>
-          <div class="faq-mini-item">
-            <button class="faq-mini-q" type="button"><span>Posso inviare una foto dei miei capelli prima di prenotare?</span><span>↓</span></button>
-            <div class="faq-mini-a">Assolutamente sì. Puoi scriverci su WhatsApp inviando una foto alla luce naturale dei tuoi capelli attuali e una del risultato che desideri: ti forniremo tempi esatti e preventivo preliminare.</div>
+          <div class="faq-mini-item" onclick="toggleFaq(this)">
+            <button class="faq-mini-q" type="button"><span>Posso inviare una foto dei miei capelli prima di prenotare?</span><span>▾</span></button>
+            <div class="faq-mini-a">Sì. Puoi scriverci su WhatsApp inviando una foto alla luce naturale dei capelli attuali e una del risultato desiderato: forniremo tempi esatti e preventivo preliminare.</div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- 13 PRENOTA -->
     <section id="prenota">
       <div class="container reveal">
-        <div class="eyebrow">12 — Prenota Subito</div>
-        <h2 class="sec-title">Fissa la tua poltrona.</h2>
-        <p class="sec-desc">Scegli il servizio e componi la richiesta direttamente per WhatsApp.</p>
-        <div class="book-card">
-          <div class="book-card-grid">
-            <div>
-              <span class="book-step-title">1. Servizio desiderato</span>
-              <div class="book-options-grid" id="serviceOptions">
-                <div class="book-opt selected" onclick="pickOpt(this, 'service', 'Prima Volta in Atelier (Diagnosi Visagistica Gratuita)')">
-                  <strong>Prima Volta in Atelier</strong><small>Diagnosi + Consulenza Gratuita</small>
-                </div>
-                <div class="book-opt" onclick="pickOpt(this, 'service', 'Taglio Sartoriale (40 €)')">
-                  <strong>Taglio Sartoriale</strong><small>Da € 40 · 45 min</small>
-                </div>
-                <div class="book-opt" onclick="pickOpt(this, 'service', 'Air Touch / Balayage (da 90 €)')">
-                  <strong>Air Touch / Balayage</strong><small>Da € 90 · Schiariture</small>
-                </div>
-                <div class="book-opt" onclick="pickOpt(this, 'service', 'Ricostruzione Gold20 (40 €)')">
-                  <strong>Trattamento Gold20</strong><small>€ 40 · Rigenerazione</small>
-                </div>
-              </div>
-            </div>
-            <div>
-              <span class="book-step-title">2. Stylist di riferimento</span>
-              <div class="book-options-grid" id="stylistOptions">
-                <div class="book-opt selected" onclick="pickOpt(this, 'stylist', 'Primo Disponibile')">
-                  <strong>Primo Disponibile</strong><small>Migliore orario per te</small>
-                </div>
-                <div class="book-opt" onclick="pickOpt(this, 'stylist', 'Vince (Manager e Stilista)')">
-                  <strong>Vince</strong><small>Manager e Stilista</small>
-                </div>
-                <div class="book-opt" onclick="pickOpt(this, 'stylist', 'Marcello (Colour Director)')">
-                  <strong>Marcello</strong><small>Colour Director</small>
-                </div>
-                <div class="book-opt" onclick="pickOpt(this, 'stylist', 'Lisa (Stylist)')">
-                  <strong>Lisa</strong><small>Stylist</small>
-                </div>
-                <div class="book-opt" onclick="pickOpt(this, 'stylist', 'Annalisa (Reception)')">
-                  <strong>Annalisa</strong><small>Reception e coordinamento</small>
-                </div>
-              </div>
-              <span class="book-step-title">3. Fascia oraria preferita</span>
-              <div class="time-slot-pills" id="timeSlotPills">
-                <div class="time-pill selected" onclick="pickTimeSlot(this, 'Mattina (09:30 - 13:00)')">Mattina</div>
-                <div class="time-pill" onclick="pickTimeSlot(this, 'Pomeriggio (14:00 - 18:00)')">Pomeriggio</div>
-                <div class="time-pill" onclick="pickTimeSlot(this, 'Serale Giovedì (fino alle 20:00)')">Serale Giovedì</div>
-              </div>
-              
-              <label for="clientName" class="book-step-title">4. Il tuo Nome</label>
-              <input type="text" id="clientName" placeholder="Es. Maria Rossi" style="width: 100%; padding: 0.85rem 1rem; background: var(--bg-cream); border: 1px solid var(--border-light); border-radius: 2px; font-family: inherit; font-size: 0.85rem; margin-bottom: 0.4rem; outline: none; transition: border-color 0.2s;" oninput="document.getElementById('nameError').style.display='none'; this.style.borderColor='var(--border-light)'">
-              <small id="nameError" style="display: none; color: #B3261E; font-size: 0.74rem; margin-bottom: 1.2rem; font-weight: 500;">Inserisci il tuo nome per preparare il messaggio WhatsApp.</small>
-              <div style="margin-bottom: 1rem;"></div>
+        <div class="eyebrow">13 — Prenota</div>
+        <h2 class="sec-title">Prenota il tuo <em class="serif italic">appuntamento.</em></h2>
+        <p class="sec-desc">Scegli il servizio, la fascia oraria preferita e invia la richiesta su WhatsApp. Ti confermiamo noi.</p>
 
-              <div class="booking-recap" id="bookingRecap">
-                Riepilogo: <strong>Prima Volta in Atelier</strong> · <strong>Primo Disponibile</strong> · <strong>Mattina</strong>
-              </div>
-
-              <button class="book-submit-btn" type="button" onclick="launchWhatsApp()">
-                <span>Invia Richiesta su WhatsApp</span><span>→</span>
-              </button>
+        <div class="book-card-grid">
+          <div class="book-card">
+            <span class="book-step-title">1. Servizio</span>
+            <div class="book-options-grid" id="bookServices">
+              <div class="book-opt selected" data-service="Air Touch / Balayage" onclick="selectBookOpt(this, 'service')"><strong>Air Touch / Balayage</strong><small>da 90 €</small></div>
+              <div class="book-opt" data-service="Taglio Sartoriale" onclick="selectBookOpt(this, 'service')"><strong>Taglio Sartoriale</strong><small>da 40 €</small></div>
+              <div class="book-opt" data-service="Colore Base + Tonalizzante" onclick="selectBookOpt(this, 'service')"><strong>Colore Base + Tonalizzante</strong><small>da 60 €</small></div>
+              <div class="book-opt" data-service="Ricostruzione Gold20" onclick="selectBookOpt(this, 'service')"><strong>Ricostruzione Gold20</strong><small>40 €</small></div>
             </div>
           </div>
+
+          <div class="book-card">
+            <span class="book-step-title">2. Fascia oraria preferita</span>
+            <div class="time-slot-pills" id="bookTimes">
+              <button class="time-pill selected" type="button" data-time="Mattina (9:30–12:30)">Mattina</button>
+              <button class="time-pill" type="button" data-time="Pomeriggio (14:00–18:00)">Pomeriggio</button>
+              <button class="time-pill" type="button" data-time="Giovedì (11:00–20:00)">Giovedì</button>
+            </div>
+
+            <div class="booking-recap" id="bookingRecap">
+              Hai scelto: <strong>Air Touch / Balayage</strong>, <strong>Mattina (9:30–12:30)</strong>.
+            </div>
+
+            <button class="book-submit-btn" type="button" onclick="submitBooking()">
+              <span>Invia richiesta su WhatsApp</span>
+              <span>→</span>
+            </button>
+          </div>
         </div>
+
         <div class="logistics-card">
           <div class="logistics-box">
-            <span class="eyebrow">Posizione</span>
-            <h4>In Pieno Centro a Rho</h4>
-            <p>Corso Giuseppe Garibaldi 56, nel cuore del centro storico, a fianco delle principali attività cittadine.</p>
-            <div class="map-embed" id="mapContainer">
-              <div id="mapConsentGate" style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100%; padding:1.5rem; text-align:center; gap:0.75rem;">
-                <p style="font-size:0.78rem; color:var(--text-muted); margin:0;">La mappa interattiva utilizza cookie di Google Maps.</p>
-                <button type="button" class="vcard-download-btn" style="margin:0;" onclick="cookieChoice('all')">Carica Mappa</button>
-              </div>
-            </div>
+            <h4>Dove siamo</h4>
+            <p>Corso Giuseppe Garibaldi 56 — 20017 Rho (MI)</p>
+            <p>Stazione FS Rho · 5 min a piedi.</p>
             <button class="vcard-download-btn" type="button" onclick="downloadVCard()">
-              <span>Salva in Rubrica</span><span>↓</span>
+              <span>↓ Salva contatto</span>
             </button>
           </div>
           <div class="logistics-box">
-            <span class="eyebrow">In Treno</span>
-            <h4>5 Minuti a Piedi</h4>
-            <p>Dalla Stazione FS di Rho (collegamento diretto treni S5 e S6 da Milano Repubblica, Garibaldi, Lancetti).</p>
+            <h4>Orari</h4>
+            <p>Mar · Mer · Ven · Sab<br>09:30 – 18:00</p>
+            <p>Giovedì<br>11:00 – 20:00</p>
           </div>
           <div class="logistics-box">
-            <span class="eyebrow">In Auto</span>
-            <h4>Parcheggi Comodi</h4>
-            <p>Posti auto gratuiti e disco orario direttamente lungo Corso Garibaldi e nelle adiacenti Via Meda e Piazza Visconti.</p>
+            <h4>Mappa</h4>
+            <div class="map-embed">
+              <iframe src="https://www.google.com/maps?q=Corso+Giuseppe+Garibaldi+56,+Rho+MI&output=embed" loading="lazy" title="Mappa Aria Salon"></iframe>
+            </div>
           </div>
         </div>
       </div>
     </section>
+
   </main>
 
+  <!-- FOOTER -->
   <footer>
     <div class="container">
       <div class="footer-split">
         <div class="footer-col">
-          <svg class="footer-svg-logo" viewBox="240 215 360 165" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Aria Salon">
-            <defs>
-              <linearGradient id="auFoot" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#F2BBAE"/>
-                <stop offset="0.45" stop-color="#E29F90"/>
-                <stop offset="0.55" stop-color="#9C594A"/>
-                <stop offset="1" stop-color="#C58575"/>
-              </linearGradient>
-            </defs>
-            <g fill="url(#auFoot)">
-              <path d="M 254.894531 321.339844 L 250.375 321.339844 L 342.625 224.570312 L 346.015625 224.570312 L 346.015625 321.613281 L 342.910156 321.613281 L 342.910156 230.015625 Z"/>
+          <svg class="footer-svg-logo" viewBox="240 215 360 165" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g fill="#C5A059">
+              <path d="M 254.894531 321.339844 L 250.375 321.339844 L 342.625 224.570312 L 346.015625 224.570312 L 346.015625 321.613281 L 342.910156 321.613281 L 342.910156 230.015625 Z M 254.894531 321.339844 "/>
               <path d="M 416.085938 296.160156 L 415.804688 296.160156 C 414.109375 296.433594 412.390625 296.726562 410.644531 297.046875 C 408.90625 297.367188 407.136719 297.523438 405.351562 297.523438 L 405.351562 294.253906 C 411.285156 293.894531 416.675781 292.441406 421.527344 289.902344 C 426.375 287.363281 430.304688 284.046875 433.320312 279.964844 C 436.335938 275.882812 438.242188 271.234375 439.042969 266.011719 C 439.84375 260.796875 439.203125 255.375 437.136719 249.75 C 435.253906 244.941406 432.3125 240.742188 428.304688 237.160156 C 424.300781 233.578125 419.761719 231.101562 414.675781 229.742188 L 378.648438 228.652344 L 378.648438 321.339844 L 374.976562 321.339844 L 374.976562 225.113281 L 407.042969 225.113281 C 410.71875 225.113281 414.367188 225.773438 417.996094 227.089844 C 421.617188 228.402344 424.847656 230.105469 427.667969 232.191406 C 431.90625 235.1875 435.277344 238.839844 437.773438 243.148438 C 440.265625 247.457031 441.824219 251.996094 442.433594 256.757812 C 443.046875 261.523438 442.691406 266.308594 441.378906 271.117188 C 440.054688 275.929688 437.703125 280.285156 434.308594 284.183594 C 432.332031 286.542969 430.121094 288.5625 427.667969 290.242188 C 425.21875 291.921875 422.582031 293.441406 419.761719 294.800781 L 419.761719 295.074219 L 440.242188 321.339844 L 436.003906 321.339844 Z M 416.085938 296.160156 "/>
               <path d="M 473.441406 321.34375 L 470.050781 321.34375 L 470.050781 224.300781 L 473.441406 224.300781 Z M 473.441406 321.34375 "/>
               <path d="M 500.285156 321.339844 L 495.765625 321.339844 L 588.015625 224.570312 L 591.40625 224.570312 L 591.40625 321.613281 L 588.296875 321.613281 L 588.296875 230.015625 Z M 500.285156 321.339844 "/>
             </g>
           </svg>
-          <p style="max-width: 380px;">Atelier di bellezza e colorazione sartoriale a Rho. Sfumature progressive Air Touch, taglio visagistico e rituali di rigenerazione organica Benvoleo di Alfaparf Milano.</p>
-          <p style="margin-top: 0.75rem; font-size: 0.74rem; opacity: 0.75;">Corso Giuseppe Garibaldi 56 — 20017 Rho (MI)<br>P.IVA 06220590969</p>
+          <p>Aria Salon è un atelier di precision hairdressing nel cuore di Rho. Capelli curati, persone ascoltate.</p>
         </div>
         <div class="footer-col">
-          <h4>Orari Atelier</h4>
-          <p><strong style="color:#FFF;">Mar – Mer – Ven – Sab:</strong><br>09:30 – 18:00 (Orario Continuato)</p>
-          <p style="margin-top: 0.5rem;"><strong style="color:#F2BBAE;">Giovedì (Apertura Serale):</strong><br>11:00 – 20:00</p>
-          <p style="margin-top: 0.5rem; opacity: 0.75;"><strong>Domenica & Lunedì:</strong><br>Chiuso per riposo settimanale</p>
+          <h4>Contatti</h4>
+          <p><a href="tel:+390299760547">02 99760547</a></p>
+          <p><a href="https://wa.me/390299760547" target="_blank" rel="noopener">WhatsApp</a></p>
+          <p><a href="https://www.instagram.com/ariasalon.milano/" target="_blank" rel="noopener">Instagram</a></p>
         </div>
         <div class="footer-col">
-          <h4>Contatti Diretti</h4>
-          <p>Telefono Salone:<br><a href="tel:+390299760547">02 99760547</a></p>
-          <p style="margin-top: 0.5rem;">WhatsApp Atelier:<br>
-            <a href="https://wa.me/390299760547"
-               onclick="event.preventDefault(); goWhatsApp('Ciao Aria Salon! Vorrei alcune informazioni.', 'footer-wa');"
-               target="_blank" rel="noopener">+39 02 99760547 ↗</a>
-          </p>
-          <p style="margin-top: 0.5rem;">Instagram Ufficiale:<br><a href="https://www.instagram.com/ariasalon.milano/" target="_blank" rel="noopener">@ariasalon.milano ↗</a></p>
+          <h4>Orari</h4>
+          <p>Mar · Mer · Ven · Sab<br>09:30–18:00</p>
+          <p>Giovedì<br>11:00–20:00</p>
+          <p>Dom · Lun chiuso</p>
         </div>
       </div>
       <div class="footer-bottom-bar">
-        <span>© 2026 Aria Salon Milano. Tutti i diritti riservati. · Ultimo aggiornamento: dicembre 2026</span>
-        <span class="footer-legal-links">
-          <a href="#privacy" onclick="openPolicy('privacy'); return false;">Privacy Policy</a>
-          <a href="#cookie" onclick="openPolicy('cookie'); return false;">Cookie Policy</a>
-          <a href="#gestisci-cookie" onclick="resetCookies(); return false;">Gestisci cookie</a>
-        </span>
-        <span>Partner Ufficiale Alfaparf Milano Professional</span>
+        <div>© <span id="footerYear">2026</span> Aria Salon Rho — P.IVA 00000000000</div>
+        <div class="footer-legal-links">
+          <a href="#" onclick="openPolicy('privacy'); return false;">Privacy</a>
+          <a href="#" onclick="openPolicy('cookie'); return false;">Cookie</a>
+          <a href="#" onclick="openPolicy('termini'); return false;">Termini</a>
+        </div>
       </div>
     </div>
   </footer>
 
   <div class="dock">
-    <a href="#prenota" class="dock-pill">
-      <div class="dock-dot"></div>
-      <span>Prenota</span>
+    <a class="dock-pill" href="#prenota">
+      <span class="dock-dot"></span>
+      <span>Prenota su WhatsApp</span>
     </a>
   </div>
 
-  <button class="back-to-top" id="backToTop" type="button" aria-label="Torna su">
+  <button class="back-to-top" id="backToTopBtn" type="button" aria-label="Torna in cima">
     <svg viewBox="0 0 24 24"><polyline points="6 15 12 9 18 15"/></svg>
   </button>
 
-  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Informativa cookie">
+  <!-- COOKIE BANNER -->
+  <div class="cookie-banner" id="cookieBanner">
     <div class="cookie-inner">
-      <p class="cookie-text">
-        Questo sito utilizza cookie tecnici necessari al funzionamento e cookie di terze parti (Google Fonts, Unsplash, Google Maps) per migliorare l'esperienza. Puoi accettare tutti i cookie o solo quelli necessari.
-        <a href="#privacy" onclick="openPolicy('privacy'); return false;">Privacy Policy</a> ·
-        <a href="#cookie" onclick="openPolicy('cookie'); return false;">Cookie Policy</a>
-      </p>
+      <p class="cookie-text">Usiamo cookie tecnici e di misurazione anonima per migliorare la tua esperienza. <a href="#" onclick="openPolicy('cookie'); return false;">Maggiori info</a>.</p>
       <div class="cookie-actions">
-        <button type="button" class="cookie-btn ghost" onclick="cookieChoice('necessary')">Solo necessari</button>
-        <button type="button" class="cookie-btn solid" onclick="cookieChoice('all')">Accetta tutti</button>
+        <button class="cookie-btn ghost" type="button" onclick="dismissCookies(false)">Solo necessari</button>
+        <button class="cookie-btn solid" type="button" onclick="dismissCookies(true)">Accetta tutti</button>
       </div>
     </div>
   </div>
 
-  <div class="policy-modal" id="policyModal" role="dialog" aria-modal="true" aria-labelledby="policyTitle">
+  <!-- POLICY MODAL -->
+  <div class="policy-modal" id="policyModal" role="dialog" aria-modal="true" aria-hidden="true">
     <div class="policy-content">
-      <button class="policy-close" type="button" onclick="closePolicy()" aria-label="Chiudi">✕</button>
-      <h2 id="policyTitle" class="serif">Privacy Policy</h2>
-      <div id="policyBody" class="policy-body"></div>
+      <button class="policy-close" id="policyClose" type="button" aria-label="Chiudi">✕</button>
+      <h2 id="policyTitle">Informativa</h2>
+      <div class="policy-body" id="policyBody"></div>
     </div>
   </div>
 
-  <noscript>
-    <div style="background:#111;color:#FFF;padding:1rem;text-align:center;font-size:0.85rem;">
-      Per la migliore esperienza abilita JavaScript. Puoi comunque contattarci su
-      <a href="https://wa.me/390299760547" style="color:#C5A059;">WhatsApp</a>
-      o al <a href="tel:+390299760547" style="color:#C5A059;">02 99760547</a>.
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Chiudi">✕</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Precedente">‹</button>
+    <img id="lightboxImg" src="" alt="">
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Successivo">›</button>
+    <span class="lightbox-counter" id="lightboxCounter"></span>
+  </div>
+
+  <!-- PRODUCT MODAL -->
+  <div class="product-modal-overlay" id="productModalOverlay" role="dialog" aria-modal="true" aria-labelledby="productModalTitle" aria-hidden="true">
+    <div class="product-modal" role="document">
+      <div class="product-modal-handle" aria-hidden="true"></div>
+      <button class="product-modal-close" id="productModalClose" type="button" aria-label="Chiudi scheda prodotto">✕</button>
+      <div class="product-modal-img"><img id="productModalImg" src="" alt=""></div>
+      <div class="product-modal-body">
+        <div class="product-modal-line" id="productModalLine"></div>
+        <h3 class="product-modal-title" id="productModalTitle"></h3>
+        <div class="product-modal-price" id="productModalPrice"></div>
+        <p class="product-modal-desc" id="productModalDesc"></p>
+        <div class="product-modal-details">
+          <h4>Perché ti piacerà</h4>
+          <ul id="productModalDetailsList"></ul>
+        </div>
+        <div class="product-modal-qty">
+          <button type="button" id="productQtyMinus" aria-label="Riduci quantità">−</button>
+          <span id="productQtyVal" aria-live="polite">1</span>
+          <button type="button" id="productQtyPlus" aria-label="Aumenta quantità">+</button>
+        </div>
+        <button class="product-modal-add-btn" id="productModalAddBtn" type="button">
+          <span>Aggiungi al carrello</span>
+          <span id="productModalAddTotal">—</span>
+        </button>
+      </div>
     </div>
-  </noscript>
+  </div>
+
+  <div class="toast-cart" id="cartToast" role="status" aria-live="polite"></div>
 
   <script>
-    /* HEADER SCROLL & REVEAL */
-    (function initHeaderAndReveal() {
-      const header = document.getElementById('siteHeader');
-      function checkScroll() {
-        if (window.scrollY > 30) header.classList.add('scrolled');
-        else header.classList.remove('scrolled');
-      }
-      window.addEventListener('scroll', checkScroll, { passive: true });
-      checkScroll();
+  // ============================================================
+  // HEADER scroll
+  // ============================================================
+  (function () {
+    const header = document.getElementById('siteHeader');
+    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 10);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
 
-      if ('IntersectionObserver' in window) {
-        const revObserver = new IntersectionObserver((entries) => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('visible');
-              revObserver.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.12 });
-        document.querySelectorAll('.reveal').forEach(el => revObserver.observe(el));
-      } else {
-        document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
-      }
-    })();
-
-    window.goWhatsApp = function(text, label) {
-      try {
-        var log = JSON.parse(localStorage.getItem('aria_wa_clicks') || '[]');
-        log.push({ ts: Date.now(), label: label || 'whatsapp', msg: text.substring(0, 100) });
-        if (log.length > 200) log = log.slice(-200);
-        localStorage.setItem('aria_wa_clicks', JSON.stringify(log));
-      } catch(e) {}
-      var waUrl = 'https://wa.me/390299760547?text=' + encodeURIComponent(text);
-      window.open(waUrl, '_blank', 'noopener,noreferrer');
-    };
-
-    (function updateSalonStatus() {
-      const dot = document.getElementById('statusDot');
-      const text = document.getElementById('statusText');
-      const drawerDot = document.getElementById('drawerStatusDot');
-      const drawerText = document.getElementById('drawerStatusText');
-      const heroDot = document.getElementById('heroStatusDot');
-      const heroText = document.getElementById('heroStatusText');
-      const now = new Date();
-      const day = now.getDay();
-      const timeVal = now.getHours() + now.getMinutes() / 60;
-      let isOpen = false, statusString = '';
-      if (day === 0 || day === 1) { statusString = 'Chiuso · Riapre Mar 09:30'; }
-      else if (day === 4) {
-        if (timeVal >= 11 && timeVal < 20) { isOpen = true; statusString = 'Aperto fino alle 20:00'; }
-        else { statusString = timeVal < 11 ? 'Apre oggi alle 11:00' : 'Chiuso · Riapre Ven 09:30'; }
-      } else {
-        if (timeVal >= 9.5 && timeVal < 18) { isOpen = true; statusString = 'Aperto fino alle 18:00'; }
-        else { statusString = timeVal < 9.5 ? 'Apre oggi alle 09:30' : (day === 6 ? 'Chiuso · Riapre Mar 09:30' : 'Chiuso · Riapre domani 09:30'); }
-      }
-      if (dot && text) { if (isOpen) dot.classList.add('open'); else dot.classList.remove('open'); text.innerText = statusString; }
-      if (drawerDot && drawerText) { if (isOpen) drawerDot.classList.add('open'); else drawerDot.classList.remove('open'); drawerText.innerText = statusString; }
-      if (heroDot && heroText) {
-        if (isOpen) heroDot.classList.add('open'); else heroDot.classList.remove('open');
-        heroText.innerHTML = isOpen ? '<strong>Aperto ora</strong> · ' + statusString.replace('Aperto fino alle ', 'chiude alle ') : statusString;
-      }
-    })();
-
+  // ============================================================
+  // DRAWER
+  // ============================================================
+  (function () {
     const drawer = document.getElementById('siteDrawer');
     const openBtn = document.getElementById('openMenuBtn');
     const closeBtn = document.getElementById('closeMenuBtn');
+    if (!drawer || !openBtn || !closeBtn) return;
+    const open = () => { drawer.classList.add('active'); openBtn.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; };
+    const close = () => { drawer.classList.remove('active'); openBtn.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; };
+    openBtn.addEventListener('click', open);
+    closeBtn.addEventListener('click', close);
+    drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', close));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  })();
 
-    function openDrawer() {
-      drawer.classList.add('active');
-      if (openBtn) openBtn.setAttribute('aria-expanded', 'true');
-    }
-    function closeDrawer() {
-      drawer.classList.remove('active');
-      if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
-    }
-
-    if (openBtn) openBtn.addEventListener('click', openDrawer);
-    if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
-    document.querySelectorAll('.drawer-link').forEach(link => {
-      link.addEventListener('click', closeDrawer);
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && drawer.classList.contains('active')) closeDrawer();
-    });
-
-    const rows = document.querySelectorAll('.service-row');
-    const desktopImg = document.getElementById('desktopServiceImg');
-    rows.forEach(r => {
-      const head = r.querySelector('.service-head');
-      if (!head) return;
-      head.addEventListener('click', () => {
-        const isOpen = r.classList.contains('open');
-        rows.forEach(x => x.classList.remove('open'));
-        if (!isOpen) {
-          r.classList.add('open');
-          const newImg = r.getAttribute('data-img');
-          if (newImg && desktopImg) {
-            desktopImg.style.opacity = '0.3';
-            setTimeout(() => { desktopImg.src = newImg; desktopImg.style.opacity = '1'; }, 150);
-          }
-        }
-      });
-    });
-
-    let currentMood = 'Essential';
-    window.switchMood = function(name, desc, img, btn) {
-      document.querySelectorAll('.look-pill').forEach(p => p.classList.remove('active'));
-      btn.classList.add('active');
-      const el = document.getElementById('stageImg');
-      el.style.opacity = '0.3';
-      setTimeout(() => {
-        el.src = img;
-        document.getElementById('stageTitle').innerText = name;
-        document.getElementById('stageDesc').innerText = desc;
-        el.style.opacity = '1';
-      }, 150);
-      currentMood = name;
-    };
-
-    (function initSlider() {
-      const box = document.getElementById('touchSlider');
-      if (!box) return;
-      const mask = document.getElementById('sliderMask');
-      const img = document.getElementById('sliderInnerImg');
-      const bar = document.getElementById('sliderBar');
-      
-      let isDown = false;
-
-      function update(clientX) {
-        const rect = box.getBoundingClientRect();
-        let x = clientX - rect.left;
-        if (x < 0) x = 0;
-        if (x > rect.width) x = rect.width;
-        const pct = (x / rect.width) * 100;
-        mask.style.width = pct + '%';
-        bar.style.left = pct + '%';
-      }
-      
-      function resize() { img.style.width = box.offsetWidth + 'px'; }
-      
-      box.addEventListener('pointerdown', (e) => { isDown = true; update(e.clientX); });
-      window.addEventListener('pointermove', (e) => { if (isDown) update(e.clientX); });
-      window.addEventListener('pointerup', () => { isDown = false; });
-      window.addEventListener('pointercancel', () => { isDown = false; });
-      window.addEventListener('resize', resize);
-      resize();
-
-      let hinted = false;
-      if ('IntersectionObserver' in window) {
-        const observer = new IntersectionObserver((entries) => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting && !hinted) {
-              hinted = true;
-              let start = performance.now();
-              let duration = 2500;
-              
-              function animateHint(now) {
-                if (isDown) return;
-                let progress = (now - start) / duration;
-                if (progress > 1) progress = 1;
-                
-                let offset = Math.sin(progress * Math.PI * 3) * 25; 
-                let pct = 50 + offset * (1 - progress);
-                
-                mask.style.width = pct + '%';
-                bar.style.left = pct + '%';
-                
-                if (progress < 1) requestAnimationFrame(animateHint);
-              }
-              requestAnimationFrame(animateHint);
-              observer.disconnect();
-            }
-          });
-        }, { threshold: 0.6 });
-        observer.observe(box);
-      }
-    })();
-
-    document.querySelectorAll('.faq-mini-q').forEach(btn => {
-      btn.addEventListener('click', () => btn.parentElement.classList.toggle('open'));
-    });
-
-    /* BOUTIQUE PRODOTTI ROVERHAIR */
-    (function initShop() {
-      var filters = document.querySelectorAll('.shop-filter');
-      var cards = document.querySelectorAll('.product-card');
-      if (!filters.length || !cards.length) return;
-
-      filters.forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          var f = btn.getAttribute('data-shop-filter');
-          filters.forEach(function(b) {
-            b.classList.remove('active');
-            b.setAttribute('aria-selected', 'false');
-          });
-          btn.classList.add('active');
-          btn.setAttribute('aria-selected', 'true');
-
-          cards.forEach(function(card) {
-            var cat = card.getAttribute('data-category');
-            if (f === 'all' || cat === f) card.classList.remove('hidden');
-            else card.classList.add('hidden');
-          });
-        });
-      });
-    })();
-
-    window.orderProduct = function(productName, priceStr) {
-      var msg = 'Ciao Aria Salon! Vorrei acquistare / bloccare in salone questo prodotto:\n' +
-                '• Prodotto: ' + productName + '\n' +
-                '• Prezzo indicativo: ' + priceStr + '\n\n' +
-                'È disponibile per il ritiro in Corso Garibaldi 56 a Rho?';
-      goWhatsApp(msg, 'shop-' + productName.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 24));
-    };
-
-    let currentEstLength = 'corti';
-    let currentEstService = 'airtouch';
-    const estimates = {
-      airtouch: { corti: { time: '~2h 15m', price: 'da 120 €', label: 'Air Touch Corto' }, medi: { time: '~2h 45m', price: 'da 150 €', label: 'Air Touch Medio' }, lunghi: { time: '~3h 30m', price: 'da 180 €', label: 'Air Touch Lungo' } },
-      taglio: { corti: { time: '~40 min', price: '40 €', label: 'Taglio Sartoriale Corto' }, medi: { time: '~45 min', price: '40 €', label: 'Taglio Sartoriale Medio' }, lunghi: { time: '~50 min', price: '40 €', label: 'Taglio Sartoriale Lungo' } },
-      colore: { corti: { time: '~1h 15m', price: 'da 45 €', label: 'Colore & Gloss Corto' }, medi: { time: '~1h 30m', price: 'da 55 €', label: 'Colore & Gloss Medio' }, lunghi: { time: '~1h 45m', price: 'da 65 €', label: 'Colore & Gloss Lungo' } },
-      care: { corti: { time: '~40 min', price: '40 €', label: 'Ricostruzione Gold20' }, medi: { time: '~45 min', price: '40 €', label: 'Ricostruzione Gold20' }, lunghi: { time: '~50 min', price: '40 €', label: 'Ricostruzione Gold20' } }
-    };
-    window.selectEstLength = function(btn, len) {
-      document.querySelectorAll('#estLengthOpts .est-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active'); currentEstLength = len; updateEstDisplay();
-    };
-    window.selectEstService = function(btn, serv) {
-      document.querySelectorAll('#estServiceOpts .est-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active'); currentEstService = serv; updateEstDisplay();
-    };
-    function updateEstDisplay() {
-      const data = estimates[currentEstService][currentEstLength];
-      document.getElementById('estTimeVal').innerText = data.time;
-      document.getElementById('estPriceVal').innerText = data.price;
-    }
-    window.bookEstimatedService = function() {
-      const data = estimates[currentEstService][currentEstLength];
-      let text = 'Ciao Aria Salon! Ho effettuato una stima sul sito per:\n';
-      text += '• Servizio: ' + data.label + '\n• Durata indicativa: ' + data.time + '\n• Prezzo stimato: ' + data.price + '\n\n';
-      text += 'Vorrei verificare le vostre prime date disponibili per fissare la consulenza.';
-      goWhatsApp(text, 'estimator-' + currentEstService + '-' + currentEstLength);
-    };
-
-    window.downloadVCard = function() {
-      const vcardContent = ['BEGIN:VCARD','VERSION:3.0','FN:Aria Salon Rho','ORG:Aria Salon Atelier','TEL;TYPE=WORK,VOICE:+390299760547','ADR;TYPE=WORK:;;Corso Giuseppe Garibaldi 56;Rho;MI;20017;Italy','URL:https://andrea23320.github.io/ariasalon/','NOTE:Atelier Parrucchiere specializzato in Air Touch e cura del capello.','END:VCARD'].join('\r\n');
-      const blob = new Blob([vcardContent], { type: 'text/vcard;charset=utf-8;' });
-      const link = document.createElement('a');
-      link.href = URL.createObjectURL(blob);
-      link.setAttribute('download', 'Aria-Salon-Rho.vcf');
-      document.body.appendChild(link); link.click(); document.body.removeChild(link);
-    };
-
-    let chosenService = 'Prima Volta in Atelier (Diagnosi Visagistica Gratuita)';
-    let chosenStylist = 'Primo Disponibile';
-    let chosenTimeSlot = 'Mattina (09:30 - 13:00)';
-
-    function updateBookingRecap() {
-      const recapEl = document.getElementById('bookingRecap');
-      if (!recapEl) return;
-      const shortService = chosenService.split('(')[0].trim();
-      const shortStylist = chosenStylist.split('(')[0].trim();
-      const shortSlot = chosenTimeSlot.split('(')[0].trim();
-      recapEl.innerHTML = 'Riepilogo: <strong>' + shortService + '</strong> · <strong>' + shortStylist + '</strong> · <strong>' + shortSlot + '</strong>';
-    }
-
-    window.pickOpt = function(el, type, val) {
-      el.parentElement.querySelectorAll('.book-opt').forEach(opt => opt.classList.remove('selected'));
-      el.classList.add('selected');
-      if (type === 'service') chosenService = val;
-      if (type === 'stylist') chosenStylist = val;
-      updateBookingRecap();
-    };
-    window.pickTimeSlot = function(el, val) {
-      document.querySelectorAll('#timeSlotPills .time-pill').forEach(p => p.classList.remove('selected'));
-      el.classList.add('selected'); chosenTimeSlot = val;
-      updateBookingRecap();
-    };
-    
-    window.setQuickService = function(serviceName) {
-      chosenService = serviceName;
-      document.querySelectorAll('#serviceOptions .book-opt').forEach(opt => {
-        var clickAttr = opt.getAttribute('onclick');
-        if (clickAttr && clickAttr.includes(serviceName)) {
-          opt.classList.add('selected');
-        } else {
-          opt.classList.remove('selected');
-        }
-      });
-      updateBookingRecap();
-    };
-
-    window.launchWhatsApp = function() {
-      const nameInput = document.getElementById('clientName');
-      const nameErr = document.getElementById('nameError');
-      let clientName = nameInput.value.trim();
-      if (!clientName) {
-        nameInput.style.borderColor = '#B3261E';
-        nameErr.style.display = 'block';
-        nameInput.focus();
-        return; 
-      }
-
+  // ============================================================
+  // STATUS ORARI
+  // ============================================================
+  (function () {
+    function update() {
       const now = new Date();
-      const giorni = ['Domenica', 'Lunedì', 'Martedì', 'Mercoledì', 'Giovedì', 'Venerdì', 'Sabato'];
-      const dataStr = giorni[now.getDay()] + ' ' + now.getDate() + '/' + (now.getMonth() + 1);
-      const oraStr = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
-
-      let text = 'Ciao Aria Salon! Sono ' + clientName + ' e vorrei verificare disponibilità per un appuntamento:\n\n';
-      text += '• Servizio: ' + chosenService + '\n• Stylist preferito: ' + chosenStylist + '\n• Fascia oraria: ' + chosenTimeSlot + '\n';
-      if (currentMood) text += '• Mood d\'ispirazione: ' + currentMood + '\n';
-      text += '\nQuali giorni avete disponibili nei prossimi orari?';
-      text += '\n\n(Richiesta inviata ' + dataStr + ' alle ' + oraStr + ')';
-      
-      goWhatsApp(text, 'booking-' + chosenService.substring(0, 20));
-    };
-  </script>
-
-  <script>
-    function loadGoogleMap() {
-      var container = document.getElementById('mapContainer');
-      if (!container || container.querySelector('iframe')) return;
-      container.innerHTML = '<iframe src="https://www.google.com/maps?q=Corso+Giuseppe+Garibaldi+56,+Rho+MI&output=embed" title="Mappa Aria Salon Rho" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';
-    }
-
-    (function initCookies() {
-      var banner = document.getElementById('cookieBanner');
-      var consent = null;
-      try { consent = localStorage.getItem('aria_cookie_consent'); } catch(e) {}
-      if (consent === 'all') {
-        loadGoogleMap();
-      } else if (!consent && banner) {
-        setTimeout(function(){ banner.classList.add('show'); }, 800);
+      const day = now.getDay(); // 0 dom, 1 lun...
+      const h = now.getHours() + now.getMinutes() / 60;
+      let open = false, text = 'Chiuso';
+      if (day >= 2 && day <= 6 && day !== 4) { // Mar, Mer, Ven, Sab
+        if (h >= 9.5 && h < 18) { open = true; text = 'Aperto ora'; }
+      } else if (day === 4) { // Gio
+        if (h >= 11 && h < 20) { open = true; text = 'Aperto ora'; }
       }
-    })();
+      const dot = document.getElementById('heroStatusDot');
+      const txt = document.getElementById('heroStatusText');
+      if (dot && txt) {
+        dot.classList.toggle('open', open);
+        txt.textContent = open ? 'Aperto ora · fino alle ' + (day === 4 ? '20:00' : '18:00') : 'Chiuso · riapriamo presto';
+      }
+      const sDot = document.getElementById('statusDot');
+      const sTxt = document.getElementById('statusText');
+      if (sDot && sTxt) {
+        sDot.classList.toggle('open', open);
+        sTxt.textContent = open ? 'Aperto' : 'Chiuso';
+      }
+      const dDot = document.getElementById('drawerStatusDot');
+      const dTxt = document.getElementById('drawerStatusText');
+      if (dDot && dTxt) {
+        dDot.classList.toggle('open', open);
+        dTxt.textContent = open ? 'Aperto ora' : 'Chiuso in questo momento';
+      }
+    }
+    update();
+    setInterval(update, 60000);
+  })();
 
-    window.cookieChoice = function(level) {
-      try { localStorage.setItem('aria_cookie_consent', level); } catch(e) {}
-      try { localStorage.setItem('aria_cookie_date', new Date().toISOString()); } catch(e) {}
-      var banner = document.getElementById('cookieBanner');
-      if (banner) banner.classList.remove('show');
-      if (level === 'all') loadGoogleMap();
-    };
+  // ============================================================
+  // REVEAL ON SCROLL
+  // ============================================================
+  (function () {
+    const els = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('visible')); return; }
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    els.forEach(e => io.observe(e));
+  })();
 
-    window.resetCookies = function() {
-      try {
-        localStorage.removeItem('aria_cookie_consent');
-        localStorage.removeItem('aria_cookie_date');
-      } catch(e) {}
-      var banner = document.getElementById('cookieBanner');
-      if (banner) banner.classList.add('show');
-    };
+  // ============================================================
+  // COUNTER ANIM
+  // ============================================================
+  (function () {
+    const nums = document.querySelectorAll('.count-num');
+    if (!('IntersectionObserver' in window)) return;
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        const el = en.target;
+        const target = parseInt(el.dataset.count, 10) || 0;
+        let cur = 0;
+        const step = Math.max(1, Math.round(target / 40));
+        const t = setInterval(() => {
+          cur += step;
+          if (cur >= target) { cur = target; clearInterval(t); }
+          el.textContent = cur;
+        }, 40);
+        io.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+    nums.forEach(n => io.observe(n));
+  })();
 
-    var POLICY_TEXT = {
-      privacy: [
-        '<h3>1. Titolare del trattamento</h3>',
-        '<p>Aria Salon di Vincenzo Lombardo — Corso Giuseppe Garibaldi 56, 20017 Rho (MI) — P.IVA 06220590969. Tel: 02 99760547.</p>',
-        '<h3>2. Tipologie di dati raccolti</h3>',
-        '<p>Il sito non raccoglie dati personali tramite form automatici. I dati vengono trattati solo se l\'utente ci contatta volontariamente tramite telefono, WhatsApp, Instagram o email.</p>',
-        '<ul><li>Dati di contatto (nome, telefono, email) forniti volontariamente.</li><li>Dati di navigazione anonimi (log del server, indirizzo IP).</li></ul>',
-        '<h3>3. Finalità del trattamento</h3>',
-        '<p>I dati sono trattati esclusivamente per: rispondere alle richieste di informazioni, gestire appuntamenti, adempiere a obblighi di legge.</p>',
-        '<h3>4. Base giuridica</h3>',
-        '<p>Consenso dell\'interessato (Art. 6 GDPR) e interesse legittimo per la gestione delle richieste.</p>',
-        '<h3>5. Conservazione dei dati</h3>',
-        '<p>I dati di contatto sono conservati per il tempo necessario alla gestione della richiesta e comunque non oltre 24 mesi.</p>',
-        '<h3>6. Diritti dell\'interessato</h3>',
-        '<p>In ogni momento è possibile richiedere accesso, rettifica, cancellazione, limitazione o portabilità dei dati scrivendo ai contatti del Titolare (Artt. 15-22 GDPR). È inoltre possibile proporre reclamo al Garante Privacy.</p>',
-        '<h3>7. Trasferimento a terzi</h3>',
-        '<p>I dati non vengono ceduti a terzi. Il sito si appoggia a servizi di hosting (GitHub Pages) e CDN (Google Fonts, Unsplash, Google Maps) che applicano le proprie informative.</p>'
-      ],
-      cookie: [
-        '<h3>1. Cosa sono i cookie</h3>',
-        '<p>I cookie sono piccoli file di testo che i siti visitati inviano al browser dell\'utente, dove vengono memorizzati per essere poi ritrasmessi al sito alla visita successiva.</p>',
-        '<h3>2. Cookie utilizzati</h3>',
-        '<p><strong>Cookie tecnici necessari:</strong></p>',
-        '<ul><li><code>aria_cookie_consent</code> — memorizza la tua scelta sul banner cookie (durata: 12 mesi).</li><li><code>aria_cookie_date</code> — data del consenso.</li></ul>',
-        '<p><strong>Cookie di terze parti (solo previo consenso):</strong></p>',
-        '<ul><li>Google Fonts — per il caricamento dei font tipografici.</li><li>Unsplash — per il caricamento delle immagini.</li><li>Google Maps — per la visualizzazione della mappa nella sezione Posizione.</li></ul>',
-        '<h3>3. Gestione dei cookie</h3>',
-        '<p>Puoi modificare la tua scelta in qualsiasi momento cliccando su "Gestisci cookie" nel footer, oppure dalle impostazioni del tuo browser.</p>',
-        '<h3>4. Disabilitazione cookie</h3>',
-        '<p>La disabilitazione dei cookie tecnici può compromettere alcune funzionalità del sito. I cookie di terze parti possono essere bloccati senza impatti significativi.</p>',
-        '<h3>5. Riferimenti normativi</h3>',
-        '<p>Provvedimento Garante Privacy n. 231 del 10 giugno 2021 e Regolamento UE 2016/679 (GDPR).</p>'
-      ]
-    };
-
-    window.openPolicy = function(type) {
-      var modal = document.getElementById('policyModal');
-      var title = document.getElementById('policyTitle');
-      var body = document.getElementById('policyBody');
-      if (!modal || !body) return;
-      title.textContent = type === 'privacy' ? 'Privacy Policy' : 'Cookie Policy';
-      body.innerHTML = (POLICY_TEXT[type] || []).join('');
-      modal.classList.add('active');
-      document.body.style.overflow = 'hidden';
-    };
-
-    window.closePolicy = function() {
-      var modal = document.getElementById('policyModal');
-      if (modal) modal.classList.remove('active');
-      document.body.style.overflow = '';
-    };
-
-    document.addEventListener('keydown', function(e){
-      if (e.key === 'Escape') closePolicy();
+  // ============================================================
+  // HERO LOGO TILT
+  // ============================================================
+  (function () {
+    const wrap = document.getElementById('logoWrap');
+    const stage = document.getElementById('logoStage');
+    if (!wrap || !stage) return;
+    if (window.matchMedia('(pointer: coarse)').matches) return;
+    stage.addEventListener('mousemove', e => {
+      const r = stage.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      wrap.style.setProperty('--logo-rx', (y * -8).toFixed(2) + 'deg');
+      wrap.style.setProperty('--logo-ry', (x * 10).toFixed(2) + 'deg');
     });
-    var modalEl = document.getElementById('policyModal');
-    if (modalEl) {
-      modalEl.addEventListener('click', function(e){
-        if (e.target === modalEl) closePolicy();
+    stage.addEventListener('mouseleave', () => {
+      wrap.style.setProperty('--logo-rx', '0deg');
+      wrap.style.setProperty('--logo-ry', '0deg');
+    });
+  })();
+
+  // ============================================================
+  // WHATSAPP HELPER
+  // ============================================================
+  function goWhatsApp(msg, source) {
+    const phone = '390299760547';
+    const url = 'https://wa.me/' + phone + '?text=' + encodeURIComponent(msg);
+    window.open(url, '_blank');
+  }
+
+  // ============================================================
+  // ESTIMATOR
+  // ============================================================
+  const estState = { len: 'corti', svc: 'airtouch' };
+  function selectEstLength(btn, len) {
+    document.querySelectorAll('#estLengthOpts .est-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    estState.len = len;
+    updateEstimator();
+  }
+  function selectEstService(btn, svc) {
+    document.querySelectorAll('#estServiceOpts .est-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    estState.svc = svc;
+    updateEstimator();
+  }
+  function updateEstimator() {
+    const times = {
+      airtouch: { corti: '2h 15m', medi: '2h 45m', lunghi: '3h 15m' },
+      taglio: { corti: '1h', medi: '1h 15m', lunghi: '1h 30m' },
+      colore: { corti: '1h 30m', medi: '2h', lunghi: '2h 30m' },
+      care: { corti: '30m', medi: '40m', lunghi: '50m' }
+    };
+    const prices = {
+      airtouch: { corti: 90, medi: 120, lunghi: 150 },
+      taglio: { corti: 40, medi: 50, lunghi: 60 },
+      colore: { corti: 60, medi: 80, lunghi: 100 },
+      care: { corti: 40, medi: 50, lunghi: 60 }
+    };
+    const t = times[estState.svc][estState.len];
+    const p = prices[estState.svc][estState.len];
+    const timeEl = document.getElementById('estTimeVal');
+    const priceEl = document.getElementById('estPriceVal');
+    if (timeEl) timeEl.textContent = '~' + t;
+    if (priceEl) priceEl.textContent = 'da ' + p + ' €';
+  }
+  updateEstimator();
+
+  function bookEstimatedService() {
+    const map = { airtouch: 'Air Touch / Schiaritura', taglio: 'Taglio + Piega', colore: 'Colore Base + Tonalizzante', care: 'Ricostruzione Gold20' };
+    const mapLen = { corti: 'corti', medi: 'medi', lunghi: 'lunghi' };
+    const msg = 'Ciao Aria Salon! Vorrei bloccare una disponibilità per: ' + map[estState.svc] + ' (capelli ' + mapLen[estState.len] + ').';
+    goWhatsApp(msg, 'estimator');
+  }
+
+  // ============================================================
+  // SERVICE ACCORDION
+  // ============================================================
+  function toggleService(row) {
+    const isOpen = row.classList.contains('open');
+    document.querySelectorAll('.service-row').forEach(r => r.classList.remove('open'));
+    if (!isOpen) row.classList.add('open');
+    const img = row.querySelector('.service-panel-img');
+    const preview = document.getElementById('servicePreviewImg');
+    if (img && preview) preview.src = img.src;
+  }
+
+  // ============================================================
+  // LOOK SWITCHER
+  // ============================================================
+  (function () {
+    const pills = document.querySelectorAll('.look-pill');
+    const stageImg = document.getElementById('lookStageImg');
+    const stageTitle = document.getElementById('lookStageTitle');
+    const stageDesc = document.getElementById('lookStageDesc');
+    pills.forEach(p => p.addEventListener('click', () => {
+      pills.forEach(b => b.classList.remove('active'));
+      p.classList.add('active');
+      if (stageImg) stageImg.src = p.dataset.img;
+      if (stageTitle) stageTitle.textContent = p.dataset.title;
+      if (stageDesc) stageDesc.textContent = p.dataset.desc;
+    }));
+  })();
+
+  // ============================================================
+  // BEFORE/AFTER SLIDER
+  // ============================================================
+  (function () {
+    const box = document.getElementById('beforeAfterSlider');
+    const mask = document.getElementById('baMask');
+    const bar = document.getElementById('baBar');
+    const handle = document.getElementById('baHandle');
+    if (!box || !mask) return;
+    let dragging = false;
+    function setPos(x) {
+      const r = box.getBoundingClientRect();
+      let p = (x - r.left) / r.width * 100;
+      p = Math.max(5, Math.min(95, p));
+      mask.style.width = p + '%';
+      if (bar) bar.style.left = p + '%';
+      if (handle) handle.style.left = p + '%';
+    }
+    const start = e => { dragging = true; setPos(e.touches ? e.touches[0].clientX : e.clientX); };
+    const move = e => { if (!dragging) return; setPos(e.touches ? e.touches[0].clientX : e.clientX); };
+    const end = () => dragging = false;
+    box.addEventListener('mousedown', start);
+    box.addEventListener('mousemove', move);
+    box.addEventListener('mouseup', end);
+    box.addEventListener('mouseleave', end);
+    box.addEventListener('touchstart', start, { passive: true });
+    box.addEventListener('touchmove', move, { passive: true });
+    box.addEventListener('touchend', end);
+  })();
+
+  // ============================================================
+  // GALLERY FILTER + LIGHTBOX
+  // ============================================================
+  (function () {
+    const filters = document.querySelectorAll('.gallery-filter');
+    const items = document.querySelectorAll('.gallery-item');
+    filters.forEach(f => f.addEventListener('click', () => {
+      filters.forEach(b => b.classList.remove('active'));
+      f.classList.add('active');
+      const cat = f.dataset.filter;
+      items.forEach(it => {
+        if (cat === 'all' || it.dataset.cat === cat) it.classList.remove('hidden');
+        else it.classList.add('hidden');
+      });
+    }));
+
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lightboxImg');
+    const lbClose = document.getElementById('lightboxClose');
+    const lbPrev = document.getElementById('lightboxPrev');
+    const lbNext = document.getElementById('lightboxNext');
+    const lbCounter = document.getElementById('lightboxCounter');
+    let currentIdx = 0;
+    let list = [];
+
+    function openLightbox(idx) {
+      list = Array.from(items).filter(it => !it.classList.contains('hidden'));
+      currentIdx = idx;
+      render();
+      lb.classList.add('active');
+      lb.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+    function render() {
+      if (!list[currentIdx]) return;
+      lbImg.src = list[currentIdx].dataset.img;
+      lbCounter.textContent = (currentIdx + 1) + ' / ' + list.length;
+    }
+    function close() {
+      lb.classList.remove('active');
+      lb.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+    items.forEach((it, i) => it.addEventListener('click', () => openLightbox(i)));
+    lbClose.addEventListener('click', close);
+    lb.addEventListener('click', e => { if (e.target === lb) close(); });
+    lbPrev.addEventListener('click', e => { e.stopPropagation(); currentIdx = (currentIdx - 1 + list.length) % list.length; render(); });
+    lbNext.addEventListener('click', e => { e.stopPropagation(); currentIdx = (currentIdx + 1) % list.length; render(); });
+    document.addEventListener('keydown', e => {
+      if (!lb.classList.contains('active')) return;
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowLeft') lbPrev.click();
+      if (e.key === 'ArrowRight') lbNext.click();
+    });
+  })();
+
+  // ============================================================
+  // FAQ
+  // ============================================================
+  function toggleFaq(el) {
+    el.classList.toggle('open');
+  }
+
+  // ============================================================
+  // BOOKING
+  // ============================================================
+  let bookState = { service: 'Air Touch / Balayage', time: 'Mattina (9:30–12:30)' };
+  function selectBookOpt(el, type) {
+    el.parentElement.querySelectorAll('.book-opt').forEach(b => b.classList.remove('selected'));
+    el.classList.add('selected');
+    bookState.service = el.dataset.service;
+    updateBookingRecap();
+  }
+  document.querySelectorAll('#bookTimes .time-pill').forEach(p => {
+    p.addEventListener('click', () => {
+      document.querySelectorAll('#bookTimes .time-pill').forEach(b => b.classList.remove('selected'));
+      p.classList.add('selected');
+      bookState.time = p.dataset.time;
+      updateBookingRecap();
+    });
+  });
+  function updateBookingRecap() {
+    const el = document.getElementById('bookingRecap');
+    if (el) el.innerHTML = 'Hai scelto: <strong>' + bookState.service + '</strong>, <strong>' + bookState.time + '</strong>.';
+  }
+  function submitBooking() {
+    const msg = 'Ciao Aria Salon! Vorrei prenotare: ' + bookState.service + ' — ' + bookState.time + '.';
+    goWhatsApp(msg, 'booking');
+  }
+
+  // ============================================================
+  // VCARD
+  // ============================================================
+  function downloadVCard() {
+    const v = [
+      'BEGIN:VCARD','VERSION:3.0',
+      'FN:Aria Salon Rho',
+      'ORG:Aria Salon',
+      'TEL;TYPE=WORK,VOICE:+390299760547',
+      'EMAIL:info@ariasalon.it',
+      'ADR;TYPE=WORK:;;Corso Giuseppe Garibaldi 56;Rho;MI;20017;Italia',
+      'URL:https://andrea23320.github.io/ariasalon/',
+      'END:VCARD'
+    ].join('\n');
+    const blob = new Blob([v], { type: 'text/vcard' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'aria-salon.vcf';
+    a.click();
+    URL.revokeObjectURL(a.href);
+  }
+
+  // ============================================================
+  // COOKIE
+  // ============================================================
+  (function () {
+    const banner = document.getElementById('cookieBanner');
+    if (!banner) return;
+    if (!localStorage.getItem('aria_cookie_choice')) {
+      setTimeout(() => banner.classList.add('show'), 1200);
+    }
+  })();
+  function dismissCookies(accept) {
+    localStorage.setItem('aria_cookie_choice', accept ? 'all' : 'necessary');
+    document.getElementById('cookieBanner').classList.remove('show');
+  }
+
+  // ============================================================
+  // POLICY MODAL
+  // ============================================================
+  const policyContent = {
+    privacy: { title: 'Informativa Privacy', body: '<h3>Titolare del trattamento</h3><p>Aria Salon di Vincenzo Lombardo — Corso Giuseppe Garibaldi 56, 20017 Rho (MI).</p><h3>Dati raccolti</h3><p>Contatti inviati volontariamente tramite WhatsApp, telefono o email. Non raccogliamo dati particolari.</p><h3>Finalità</h3><p>Gestione appuntamenti, risposta a richieste, adempimenti fiscali.</p><h3>Diritti</h3><p>Puoi richiedere accesso, rettifica o cancellazione scrivendo a info@ariasalon.it.</p>' },
+    cookie: { title: 'Cookie Policy', body: '<h3>Cosa sono</h3><p>I cookie sono piccoli file di testo salvati dal browser per migliorare l\'esperienza.</p><h3>Cookie usati</h3><ul><li><strong>Tecnici</strong> — necessari al funzionamento (es. memorizzare la scelta sui cookie).</li><li><strong>Di misurazione</strong> — solo se acconsentito, per statistiche anonime.</li></ul><h3>Come gestirli</h3><p>Puoi cancellare i cookie dalle impostazioni del browser in qualsiasi momento.</p>' },
+    termini: { title: 'Termini di servizio', body: '<h3>Prenotazioni</h3><p>Le richieste inviate via WhatsApp non sono vincolanti fino a conferma da parte del salone.</p><h3>Cancellazioni</h3><p>Ti chiediamo di avvisare almeno 24 ore prima in caso di disdetta.</p><h3>Ritardi</h3><p>Oltre 15 minuti di ritardo potremmo dover riprogrammare l\'appuntamento.</p>' }
+  };
+  function openPolicy(key) {
+    const c = policyContent[key];
+    if (!c) return;
+    document.getElementById('policyTitle').textContent = c.title;
+    document.getElementById('policyBody').innerHTML = c.body;
+    document.getElementById('policyModal').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  document.getElementById('policyClose').addEventListener('click', () => {
+    document.getElementById('policyModal').classList.remove('active');
+    document.body.style.overflow = '';
+  });
+
+  // ============================================================
+  // BACK TO TOP
+  // ============================================================
+  (function () {
+    const btn = document.getElementById('backToTopBtn');
+    if (!btn) return;
+    window.addEventListener('scroll', () => btn.classList.toggle('show', window.scrollY > 500), { passive: true });
+    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  })();
+
+  // ============================================================
+  // FOOTER YEAR
+  // ============================================================
+  document.getElementById('footerYear').textContent = new Date().getFullYear();
+
+  // ============================================================
+  // PRODUCT MODAL
+  // ============================================================
+  (function () {
+    const PRODUCTS = {
+      'p1': { line: 'Roverhair · Nutrizione', name: 'Olio Ristrutturante', price: 32.00, img: 'prodotti/olio-ristrutturante.jpg', desc: 'Olio leggero a base di argan e semi di lino. Nutre le lunghezze senza appesantire, sigilla le doppie punte e dona lucentezza naturale.', details: ['Adatto a capelli secchi, crespi o trattati','Senza siliconi e parabeni','Modo d\'uso: 2–3 gocce su capelli umidi o asciutti','Profumo floreale con note di rosa e legno di cedro','Formato 100 ml'] },
+      'p2': { line: 'Roverhair · Idratazione', name: 'Shampoo Idratante', price: 24.00, img: 'prodotti/shampoo-idratante.jpg', desc: 'Detergente delicato con tensioattivi di origine vegetale. Idrata in profondità e rispetta l\'equilibrio del cuoio capelluto.', details: ['Formula bio-botanica certificata','Senza solfati aggressivi','Uso quotidiano, anche su capelli fini','Flacone da 250 ml'] },
+      'p3': { line: 'Roverhair · Nutrizione', name: 'Maschera Nutriente', price: 28.00, img: 'prodotti/maschera-nutriente.jpg', desc: 'Trattamento intensivo da usare una o due volte a settimana. Ricostituisce la fibra, restituisce morbidezza e nutre le lunghezze più stressate.', details: ['Nutrizione profonda in 5 minuti','Indicata per capelli secchi e sfibrati','Con burro di karité e olio di argan','Vasetto da 200 ml'] },
+      'p4': { line: 'Roverhair · Styling', name: 'Siero Anti-Crespo', price: 29.00, img: 'prodotti/siero-anticrespo.jpg', desc: 'Siero leggero che disciplina il capello senza appesantire. Effetto seta, controllo dell\'umidità e protezione dal calore fino a 200°C.', details: ['Effetto disciplinante a lunga durata','Protezione termica fino a 200°C','Non unge, non lascia residui','Flacone con erogatore da 50 ml'] },
+      'p5': { line: 'Roverhair · Styling', name: 'Spray Termoprotettivo', price: 22.00, img: 'prodotti/spray-termoprotettivo.jpg', desc: 'Spray bifasico da applicare sui capelli umidi prima di phon o piastra. Crea una barriera protettiva che riduce la rottura e mantiene il colore brillante.', details: ['Protegge phon, piastra e arricciacapelli','Facilita la piega e riduce i tempi','Formula senza alcol','Flacone spray da 150 ml'] },
+      'p6': { line: 'Roverhair · Idratazione', name: 'Balsamo Districante', price: 26.00, img: 'prodotti/balsamo-districante.jpg', desc: 'Balsamo cremoso che scioglie i nodi e rende il capello immediatamente morbido. Da applicare sulle lunghezze dopo lo shampoo.', details: ['Districante immediato','Ammorbidisce senza appesantire','Ideale su capelli medi e lunghi','Flacone da 250 ml'] },
+      'p7': { line: 'Roverhair · Ricostruzione', name: 'Gold20 Ricostruzione', price: 38.00, img: 'prodotti/gold20-ricostruzione.jpg', desc: 'Ampolla ad alta concentrazione di cheratina e aminoacidi. Ricostruisce la fibra danneggiata dai trattamenti chimici.', details: ['Ricostruzione intensiva in 10 minuti','Per capelli decolorati o molto trattati','Cheratina idrolizzata + aminoacidi','Confezione con 2 fiale da 12 ml'] },
+      'p8': { line: 'Roverhair · Styling', name: 'Spray Volume', price: 24.00, img: 'prodotti/spray-volume.jpg', desc: 'Spray leggero per dare corpo e movimento senza irrigidire. Ideale su capelli fini, da applicare sulle radici prima dell\'asciugatura.', details: ['Volume naturale e duraturo','Non lascia residui bianchi','Ideale su capelli fini','Flacone da 200 ml'] }
+    };
+
+    const overlay=document.getElementById('productModalOverlay'), closeBtn=document.getElementById('productModalClose'), imgEl=document.getElementById('productModalImg'), lineEl=document.getElementById('productModalLine'), titleEl=document.getElementById('productModalTitle'), priceEl=document.getElementById('productModalPrice'), descEl=document.getElementById('productModalDesc'), detailsUl=document.getElementById('productModalDetailsList'), qtyValEl=document.getElementById('productQtyVal'), addTotal=document.getElementById('productModalAddTotal'), addBtn=document.getElementById('productModalAddBtn'), toastEl=document.getElementById('cartToast');
+    let currentId=null, currentQty=1, lastFocused=null, toastTimer=null;
+    const formatPrice = n => '€ ' + n.toFixed(2).replace('.', ',');
+
+    function openProduct(id, trigger) {
+      const p = PRODUCTS[id]; if (!p) return;
+      currentId = id; currentQty = 1; lastFocused = trigger || document.activeElement;
+      imgEl.src = p.img; imgEl.alt = p.name;
+      lineEl.textContent = p.line || '';
+      titleEl.textContent = p.name;
+      priceEl.textContent = formatPrice(p.price);
+      descEl.textContent = p.desc || '';
+      detailsUl.innerHTML = '';
+      (p.details || []).forEach(d => { const li = document.createElement('li'); li.textContent = d; detailsUl.appendChild(li); });
+      updateQtyUI();
+      overlay.classList.add('active');
+      overlay.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => closeBtn.focus(), 50);
+    }
+    function closeProduct() {
+      overlay.classList.remove('active');
+      overlay.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      currentId = null;
+      if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+    }
+    function updateQtyUI() {
+      qtyValEl.textContent = currentQty;
+      if (currentId && PRODUCTS[currentId]) addTotal.textContent = formatPrice(PRODUCTS[currentId].price * currentQty);
+    }
+    function bindCards() {
+      document.querySelectorAll('[data-product-id]').forEach(card => {
+        if (card.dataset.bound === '1') return;
+        card.dataset.bound = '1';
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('role', 'button');
+        card.addEventListener('click', () => openProduct(card.dataset.productId, card));
+        card.addEventListener('keydown', e => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openProduct(card.dataset.productId, card); }
+        });
       });
     }
-  </script>
+    bindCards();
 
-  <script>
-    (function initLogo3D() {
-      var stage = document.getElementById('logoStage');
-      var wrap = document.getElementById('logoWrap');
-      if (!stage || !wrap) return;
-      
-      var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (prefersReduced) return;
+    closeBtn.addEventListener('click', closeProduct);
+    overlay.addEventListener('click', e => { if (e.target === overlay) closeProduct(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && overlay.classList.contains('active')) closeProduct(); });
+    document.getElementById('productQtyMinus').addEventListener('click', () => { if (currentQty > 1) { currentQty--; updateQtyUI(); } });
+    document.getElementById('productQtyPlus').addEventListener('click', () => { if (currentQty < 99) { currentQty++; updateQtyUI(); } });
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+    }
+    addBtn.addEventListener('click', () => {
+      if (!currentId) return;
+      const p = PRODUCTS[currentId];
+      let cart = [];
+      try { cart = JSON.parse(localStorage.getItem('aria_cart') || '[]'); } catch (_) { cart = []; }
+      const ex = cart.find(i => i.id === currentId);
+      if (ex) ex.qty += currentQty;
+      else cart.push({ id: currentId, name: p.name, price: p.price, qty: currentQty });
+      localStorage.setItem('aria_cart', JSON.stringify(cart));
+      showToast(currentQty + ' × ' + p.name + ' aggiunto al carrello');
+      closeProduct();
+    });
 
-      var MAX = 15;
-      var isTouch = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0) || window.matchMedia('(hover: none)').matches;
-
-      var targetRx = 0, targetRy = 0;
-      var currentRx = 0, currentRy = 0;
-
-      function handleOrientation(e) {
-        if (e.gamma !== null && e.beta !== null) {
-          var gyroY = Math.max(-45, Math.min(45, e.gamma)); 
-          var gyroX = Math.max(-45, Math.min(45, e.beta - 45)); 
-          targetRy = (gyroY / 45) * MAX;
-          targetRx = -(gyroX / 45) * MAX;
-        }
-      }
-
-      if (!(typeof DeviceOrientationEvent !== 'undefined' && typeof DeviceOrientationEvent.requestPermission === 'function')) {
-        window.addEventListener('deviceorientation', handleOrientation, true);
-      }
-
-      function requestGyroPermission() {
-        if (typeof DeviceOrientationEvent !== 'undefined' && typeof DeviceOrientationEvent.requestPermission === 'function') {
-          DeviceOrientationEvent.requestPermission()
-            .then(function(permissionState) {
-              if (permissionState === 'granted') {
-                window.addEventListener('deviceorientation', handleOrientation, true);
-              }
-            })
-            .catch(console.error);
-        }
-      }
-      document.body.addEventListener('click', requestGyroPermission, { once: true });
-
-      if (!isTouch) {
-        stage.addEventListener('pointermove', function(e) {
-          var rect = stage.getBoundingClientRect();
-          var cx = rect.left + rect.width / 2;
-          var cy = rect.top + rect.height / 2;
-          var dx = (e.clientX - cx) / (rect.width / 2);
-          var dy = (e.clientY - cy) / (rect.height / 2);
-          if (dx > 1) dx = 1; if (dx < -1) dx = -1;
-          if (dy > 1) dy = 1; if (dy < -1) dy = -1;
-          targetRy = dx * MAX;
-          targetRx = -dy * MAX;
-        });
-
-        stage.addEventListener('pointerleave', function() {
-          targetRx = 0;
-          targetRy = 0;
-        });
-      }
-
-      function updateLogo() {
-        currentRx += (targetRx - currentRx) * 0.08;
-        currentRy += (targetRy - currentRy) * 0.08;
-        wrap.style.setProperty('--logo-rx', currentRx.toFixed(2) + 'deg');
-        wrap.style.setProperty('--logo-ry', currentRy.toFixed(2) + 'deg');
-        requestAnimationFrame(updateLogo);
-      }
-      updateLogo();
-    })();
-  </script>
-
-  <script>
-    (function initGalleryFilters() {
-      var filters = document.querySelectorAll('.gallery-filter');
-      var items = document.querySelectorAll('.gallery-item');
-      if (!filters.length || !items.length) return;
-
-      filters.forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          var filter = btn.getAttribute('data-filter');
-
-          filters.forEach(function(b) {
-            b.classList.remove('active');
-            b.setAttribute('aria-selected', 'false');
-          });
-          btn.classList.add('active');
-          btn.setAttribute('aria-selected', 'true');
-
-          items.forEach(function(item) {
-            var cat = item.getAttribute('data-category') || '';
-            if (filter === 'all' || cat === filter) {
-              item.classList.remove('hidden');
-            } else {
-              item.classList.add('hidden');
-            }
-          });
-        });
+    const filters = document.querySelectorAll('.shop-filter');
+    const cards = document.querySelectorAll('.product-card');
+    filters.forEach(btn => btn.addEventListener('click', () => {
+      filters.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.dataset.filter;
+      cards.forEach(card => {
+        if (cat === 'tutti') { card.classList.remove('hidden'); return; }
+        const cats = (card.dataset.category || '').split(/\s+/);
+        card.classList.toggle('hidden', !cats.includes(cat));
       });
-    })();
-  </script>
-
-  <script>
-    (function initLightbox() {
-      var gallery = document.getElementById('galleryGrid');
-      if (!gallery) return;
-
-      var allItems = Array.from(gallery.querySelectorAll('.gallery-item'));
-      var lightbox = document.getElementById('lightbox');
-      var lightboxImg = document.getElementById('lightboxImg');
-      var counter = document.getElementById('lightboxCounter');
-      var visibleItems = [];
-      var currentIndex = 0;
-
-      function open(clickedItem) {
-        visibleItems = allItems.filter(function(el) { return !el.classList.contains('hidden'); });
-        currentIndex = visibleItems.indexOf(clickedItem);
-        if (currentIndex === -1) return;
-        renderSlide();
-        lightbox.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function renderSlide() {
-        var img = visibleItems[currentIndex].querySelector('img');
-        lightboxImg.src = img.src;
-        lightboxImg.alt = img.alt;
-        counter.textContent = (currentIndex + 1) + ' / ' + visibleItems.length;
-      }
-
-      function close() {
-        lightbox.classList.remove('active');
-        document.body.style.overflow = '';
-      }
-
-      function navigate(delta) {
-        if (!visibleItems.length) return;
-        currentIndex = (currentIndex + delta + visibleItems.length) % visibleItems.length;
-        renderSlide();
-      }
-
-      allItems.forEach(function(item) {
-        item.addEventListener('click', function() { open(item); });
-      });
-
-      document.getElementById('lightboxClose').addEventListener('click', close);
-      document.getElementById('lightboxPrev').addEventListener('click', function() { navigate(-1); });
-      document.getElementById('lightboxNext').addEventListener('click', function() { navigate(1); });
-
-      lightbox.addEventListener('click', function(e) {
-        if (e.target === lightbox) close();
-      });
-
-      document.addEventListener('keydown', function(e) {
-        if (!lightbox.classList.contains('active')) return;
-        if (e.key === 'Escape') close();
-        if (e.key === 'ArrowLeft') navigate(-1);
-        if (e.key === 'ArrowRight') navigate(1);
-      });
-    })();
-  </script>
-
-  <script>
-    (function initCounter() {
-      var el = document.querySelector('.count-num');
-      if (!el) return;
-      var target = parseInt(el.getAttribute('data-count'), 10) || 0;
-      var started = false;
-
-      function animate() {
-        if (started) return;
-        started = true;
-        var start = performance.now();
-        var dur = 1500;
-        function step(now) {
-          var p = Math.min((now - start) / dur, 1);
-          var eased = 1 - Math.pow(1 - p, 3);
-          el.textContent = Math.round(target * eased);
-          if (p < 1) requestAnimationFrame(step);
-        }
-        requestAnimationFrame(step);
-      }
-
-      if ('IntersectionObserver' in window) {
-        var io = new IntersectionObserver(function(entries){
-          entries.forEach(function(e){
-            if (e.isIntersecting) { animate(); io.disconnect(); }
-          });
-        }, { threshold: 0.5 });
-        io.observe(el);
-      } else {
-        animate();
-      }
-    })();
-  </script>
-
-  <script>
-    (function initBackToTop() {
-      var btn = document.getElementById('backToTop');
-      if (!btn) return;
-      var threshold = 600;
-
-      function onScroll() {
-        if (window.scrollY > threshold) btn.classList.add('show');
-        else btn.classList.remove('show');
-      }
-
-      btn.addEventListener('click', function() {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
-
-      window.addEventListener('scroll', onScroll, { passive: true });
-      onScroll();
-    })();
+    }));
+  })();
   </script>
 </body>
 </html>
