@@ -1470,6 +1470,22 @@
   .product-modal-close { top: 0.75rem; right: 0.75rem; }
   .product-modal-body { overflow-y: auto; }
 }
+.product-card { cursor: pointer; }
+@media (max-width: 767px) {
+  .product-modal-img { aspect-ratio: auto; height: 34svh; padding: 1.5rem; }
+  .product-card { padding: 0.75rem; }
+  .product-buy-btn { width: 100%; }
+}
+#pmTotal { white-space: nowrap; }
+@media (max-width: 767px) { .product-modal-add-btn#pmAddBtn { position: sticky; bottom: 1rem; box-shadow: 0 6px 20px rgba(0,0,0,0.25); } }
+.cart-fab { position: fixed; left: 1.25rem; bottom: calc(5.5rem + env(safe-area-inset-bottom)); z-index: 950; background: var(--gold); color: #111; border: none; border-radius: 999px; padding: 0.85rem 1.2rem; font: 700 0.75rem var(--font-sans); letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; box-shadow: 0 8px 22px rgba(0,0,0,0.25); }
+.cart-fab[hidden] { display: none; }
+.cart-panel { position: relative; width: 100%; max-width: 520px; max-height: 85svh; overflow-y: auto; background: var(--bg-cream); border-radius: 12px 12px 0 0; padding: 1.5rem; }
+.cart-panel ul { list-style: none; margin: 1rem 0; }
+.cart-panel li { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; border-bottom: 1px solid var(--border-light); padding: 0.75rem 0; font-size: 0.88rem; }
+.cart-panel li .product-modal-qty { margin: 0; flex-shrink: 0; }
+.cart-total { display: flex; justify-content: space-between; font: 600 1.4rem var(--font-serif); margin-bottom: 1rem; }
+@media (min-width: 768px) { .cart-panel { border-radius: 12px; margin: auto; } }
   </style>
 
   <script type="application/ld+json">
@@ -1584,19 +1600,11 @@
   <div class="drawer" id="siteDrawer" role="dialog" aria-modal="true" aria-label="Menu di navigazione">
     <button class="drawer-close" id="closeMenuBtn" type="button">Chiudi ✕</button>
     <nav class="drawer-nav">
-      <a href="#salone" class="drawer-link">01 — Il Salone</a>
-      <a href="#team" class="drawer-link">02 — Il Team</a>
-      <a href="servizi.html" class="drawer-link">03 — Servizi & Listino</a>
-      <a href="#look" class="drawer-link">04 — Find Your Look</a>
-      <a href="blog.html" class="drawer-link">05 — Journal</a>
-      <a href="#esperienza" class="drawer-link">06 — L'Esperienza</a>
-      <a href="#trasformazioni" class="drawer-link">07 — Prima e Dopo</a>
-      <a href="#lavori" class="drawer-link">08 — I Nostri Lavori</a>
-      <a href="#recensioni" class="drawer-link">09 — Recensioni</a>
-      <a href="#cura" class="drawer-link">10 — Cura a Casa & Gift</a>
-      <a href="#prodotti" class="drawer-link">11 — Boutique Prodotti</a>
-      <a href="#faq" class="drawer-link">12 — FAQ</a>
-      <a href="#prenota" class="drawer-link">13 — Prenota su WhatsApp</a>
+      <a href="#salone" class="drawer-link">Il Salone</a>
+      <a href="servizi.html" class="drawer-link">Servizi &amp; Listino</a>
+      <a href="#lavori" class="drawer-link">I Nostri Lavori</a>
+      <a href="#prodotti" class="drawer-link">Prodotti</a>
+      <a href="#prenota" class="drawer-link">Prenota</a>
     </nav>
     <div class="drawer-info">
       <div style="margin-bottom: 0.75rem; font-weight: 600; color: #FFF; display: flex; align-items: center; gap: 0.5rem;">
@@ -2187,7 +2195,7 @@
       <div class="container reveal">
         <div class="eyebrow">10 — Boutique Home Care</div>
         <h2 class="sec-title">Acquista i prodotti <em class="serif italic">Roverhair.</em></h2>
-        <p class="sec-desc">Linea professionale <strong>Gaudium Rituals</strong> e <strong>Authentic</strong>. Blocca il tuo prodotto su WhatsApp e ritiralo comodamente in atelier a Rho.</p>
+        <p class="sec-desc">Linea professionale <strong>Gaudium Rituals</strong> e <strong>Authentic</strong>. Tocca un prodotto, aggiungilo al carrello, invia l'ordine su WhatsApp e ritiralo comodamente in atelier a Rho.</p>
 
         <div class="shop-filters" role="tablist" aria-label="Filtra prodotti">
           <button class="shop-filter active" type="button" data-shop-filter="all" role="tab" aria-selected="true">Tutti</button>
@@ -2199,7 +2207,7 @@
           <article class="product-card" data-category="cute">
             <div>
               <div class="product-thumb">
-                <img src="prodotti/roverhair-gaudium-rituals-detox-lotion.webp" alt="Roverhair Gaudium Rituals Balance Shampoo" loading="lazy" decoding="async">
+                <img src="prodotti/roverhair-gaudium-rituals-balance-shampoo.webp" alt="Roverhair Gaudium Rituals Balance Shampoo" loading="lazy" decoding="async">
               </div>
               <div class="product-line">Gaudium Rituals</div>
               <h3 class="product-title">Balance Shampoo</h3>
@@ -2207,7 +2215,7 @@
             </div>
             <div class="product-footer">
               <span class="product-price">€ 22</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Balance Shampoo (Gaudium Rituals)', '€ 22')">Acquista / Ritira →</button>
+              <button class="product-buy-btn" type="button">Scopri e acquista →</button>
             </div>
           </article>
 
@@ -2222,7 +2230,7 @@
             </div>
             <div class="product-footer">
               <span class="product-price">€ 22</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Detox Shampoo (Gaudium Rituals)', '€ 22')">Acquista / Ritira →</button>
+              <button class="product-buy-btn" type="button">Scopri e acquista →</button>
             </div>
           </article>
 
@@ -2237,7 +2245,7 @@
             </div>
             <div class="product-footer">
               <span class="product-price">€ 28</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Detox Lotion (Gaudium Rituals)', '€ 28')">Acquista / Ritira →</button>
+              <button class="product-buy-btn" type="button">Scopri e acquista →</button>
             </div>
           </article>
 
@@ -2252,7 +2260,7 @@
             </div>
             <div class="product-footer">
               <span class="product-price">€ 22</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Fortify Shampoo (Gaudium Rituals)', '€ 22')">Acquista / Ritira →</button>
+              <button class="product-buy-btn" type="button">Scopri e acquista →</button>
             </div>
           </article>
 
@@ -2267,7 +2275,7 @@
             </div>
             <div class="product-footer">
               <span class="product-price">€ 32</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Scalp Serum', '€ 32')">Acquista / Ritira →</button>
+              <button class="product-buy-btn" type="button">Scopri e acquista →</button>
             </div>
           </article>
 
@@ -2282,7 +2290,7 @@
             </div>
             <div class="product-footer">
               <span class="product-price">€ 24</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Curl Definer (Authentic)', '€ 24')">Acquista / Ritira →</button>
+              <button class="product-buy-btn" type="button">Scopri e acquista →</button>
             </div>
           </article>
 
@@ -2297,7 +2305,7 @@
             </div>
             <div class="product-footer">
               <span class="product-price">€ 22</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Bodifyer Volume Spray (Authentic)', '€ 22')">Acquista / Ritira →</button>
+              <button class="product-buy-btn" type="button">Scopri e acquista →</button>
             </div>
           </article>
 
@@ -2312,7 +2320,7 @@
             </div>
             <div class="product-footer">
               <span class="product-price">€ 20</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Matt Wax (Authentic)', '€ 20')">Acquista / Ritira →</button>
+              <button class="product-buy-btn" type="button">Scopri e acquista →</button>
             </div>
           </article>
 
@@ -2327,7 +2335,7 @@
             </div>
             <div class="product-footer">
               <span class="product-price">€ 21</span>
-              <button class="product-buy-btn" type="button" onclick="orderProduct('Final Touch Hairspray Limited Edition', '€ 21')">Acquista / Ritira →</button>
+              <button class="product-buy-btn" type="button">Scopri e acquista →</button>
             </div>
           </article>
         </div>
@@ -2752,14 +2760,6 @@
       });
     })();
 
-    window.orderProduct = function(productName, priceStr) {
-      var msg = 'Ciao Aria Salon! Vorrei acquistare / bloccare in salone questo prodotto:\n' +
-                '• Prodotto: ' + productName + '\n' +
-                '• Prezzo indicativo: ' + priceStr + '\n\n' +
-                'È disponibile per il ritiro in Corso Garibaldi 56 a Rho?';
-      goWhatsApp(msg, 'shop-' + productName.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 24));
-    };
-
     let currentEstLength = 'corti';
     let currentEstService = 'airtouch';
     const estimates = {
@@ -2921,7 +2921,7 @@
         '<p>I cookie sono piccoli file di testo che i siti visitati inviano al browser dell\'utente, dove vengono memorizzati per essere poi ritrasmessi al sito alla visita successiva.</p>',
         '<h3>2. Cookie utilizzati</h3>',
         '<p><strong>Cookie tecnici necessari:</strong></p>',
-        '<ul><li><code>aria_cookie_consent</code> — memorizza la tua scelta sul banner cookie (durata: 12 mesi).</li><li><code>aria_cookie_date</code> — data del consenso.</li></ul>',
+        '<ul><li><code>aria_cookie_consent</code> — memorizza la tua scelta sul banner cookie (durata: 12 mesi).</li><li><code>aria_cart</code> — conserva i prodotti nel carrello.</li><li><code>aria_cookie_date</code> — data del consenso.</li></ul>',
         '<p><strong>Cookie di terze parti (solo previo consenso):</strong></p>',
         '<ul><li>Google Fonts — per il caricamento dei font tipografici.</li><li>Unsplash — per il caricamento delle immagini.</li><li>Google Maps — per la visualizzazione della mappa nella sezione Posizione.</li></ul>',
         '<h3>3. Gestione dei cookie</h3>',
@@ -3198,10 +3198,20 @@
         <button type="button" id="pmPlus" aria-label="Aumenta quantità">+</button>
       </div>
       <button class="product-modal-add-btn" id="pmAddBtn" type="button">
-        <span>Aggiungi al carrello su WhatsApp</span>
-        <span>→</span>
+        <span>Aggiungi al carrello</span>
+        <span id="pmTotal"></span>
       </button>
     </div>
+  </div>
+</div>
+<button class="cart-fab" id="cartFab" type="button" hidden>Carrello · <span id="cartCount">0</span></button>
+<div class="product-modal-overlay" id="cartOverlay" role="dialog" aria-modal="true" aria-label="Carrello">
+  <div class="cart-panel">
+    <button class="product-modal-close" id="cartClose" type="button" aria-label="Chiudi">✕</button>
+    <h2 class="product-modal-title">Il tuo carrello</h2>
+    <ul id="cartList"></ul>
+    <div class="cart-total"><span>Totale</span><span id="cartTotal"></span></div>
+    <button class="product-modal-add-btn" id="cartSend" type="button"><span>Invia ordine su WhatsApp</span><span>→</span></button>
   </div>
 </div>
 <script>
@@ -3212,7 +3222,7 @@
       price: '€ 22',
       desc: 'Shampoo sebo-regolatore e calmante formulato per riequilibrare la produzione di sebo della cute, lasciando i capelli puliti e freschi senza appesantirli.',
       features: ['Lavanda biologica certificata', 'Argilla verde purificante', 'Azione sebo-regolatrice', 'Formato: 200 ml', 'Uso: 2–3 volte a settimana'],
-      img: 'prodotti/roverhair-gaudium-rituals-detox-lotion.webp'
+      img: 'prodotti/roverhair-gaudium-rituals-balance-shampoo.webp'
     },
     'Detox Shampoo': {
       line: 'Gaudium Rituals',
@@ -3309,36 +3319,112 @@
     currentProduct = null;
   }
 
+  var cartOverlay = document.getElementById('cartOverlay');
+  var fab = document.getElementById('cartFab');
+  var cart = {};
+  try {
+    var saved = JSON.parse(localStorage.getItem('aria_cart') || '{}');
+    Object.keys(saved || {}).forEach(function(n) {
+      if (PRODUCTS[n] && saved[n] > 0) cart[n] = Math.floor(saved[n]);
+    });
+  } catch(e) {}
+
+  function euro(n) { return '€ ' + n; }
+  function priceOf(n) { return parseInt(PRODUCTS[n].price.replace(/\D/g, ''), 10); }
+  function total() { return Object.keys(cart).reduce(function(t, n) { return t + priceOf(n) * cart[n]; }, 0); }
+
+  function showQty() {
+    document.getElementById('pmQty').textContent = qty;
+    if (currentProduct) document.getElementById('pmTotal').textContent = euro(priceOf(currentProduct) * qty);
+  }
+
+  function button(text, label, fn) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.textContent = text; b.setAttribute('aria-label', label);
+    b.addEventListener('click', fn);
+    return b;
+  }
+
+  function change(name, delta) {
+    cart[name] = (cart[name] || 0) + delta;
+    if (cart[name] <= 0) delete cart[name];
+    renderCart();
+  }
+
+  function renderCart() {
+    try { localStorage.setItem('aria_cart', JSON.stringify(cart)); } catch(e) {}
+    var names = Object.keys(cart);
+    var count = names.reduce(function(t, n) { return t + cart[n]; }, 0);
+    document.getElementById('cartCount').textContent = count;
+    document.getElementById('cartTotal').textContent = euro(total());
+    fab.hidden = count === 0;
+    var list = document.getElementById('cartList');
+    list.innerHTML = '';
+    names.forEach(function(n) {
+      var li = document.createElement('li');
+      var label = document.createElement('span');
+      label.textContent = n + ' · ' + euro(priceOf(n) * cart[n]);
+      var q = document.createElement('span');
+      q.textContent = cart[n];
+      var ctr = document.createElement('div');
+      ctr.className = 'product-modal-qty';
+      ctr.append(button('−', 'Togli un pezzo di ' + n, function() { change(n, -1); }), q,
+                 button('+', 'Aggiungi un pezzo di ' + n, function() { change(n, 1); }));
+      li.append(label, ctr);
+      list.appendChild(li);
+    });
+    if (!count) closeCart();
+  }
+
+  function openCart() { cartOverlay.classList.add('active'); document.body.style.overflow = 'hidden'; }
+  function closeCart() {
+    if (!cartOverlay.classList.contains('active')) return;
+    cartOverlay.classList.remove('active'); document.body.style.overflow = '';
+  }
+
   document.getElementById('pmMinus').addEventListener('click', function() {
-    if (qty > 1) { qty--; document.getElementById('pmQty').textContent = qty; }
+    if (qty > 1) { qty--; showQty(); }
   });
-  document.getElementById('pmPlus').addEventListener('click', function() {
-    qty++; document.getElementById('pmQty').textContent = qty;
-  });
+  document.getElementById('pmPlus').addEventListener('click', function() { qty++; showQty(); });
 
   document.getElementById('pmAddBtn').addEventListener('click', function() {
     if (!currentProduct) return;
-    var p = PRODUCTS[currentProduct];
+    change(currentProduct, qty);
+    closeModal();
+    openCart();
+  });
+
+  document.getElementById('cartSend').addEventListener('click', function() {
+    if (!Object.keys(cart).length) return;
     var msg = 'Ciao Aria Salon! Vorrei ordinare:\n\n'
-      + '• Prodotto: ' + currentProduct + ' (' + p.line + ')\n'
-      + '• Prezzo unitario: ' + p.price + '\n'
-      + '• Quantità: ' + qty + '\n\n'
-      + 'È disponibile per il ritiro in Corso Garibaldi 56 a Rho?';
-    goWhatsApp(msg, 'modal-' + currentProduct.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 24));
+      + Object.keys(cart).map(function(n) {
+          return '• ' + cart[n] + ' x ' + n + ' (' + PRODUCTS[n].line + ') — ' + euro(priceOf(n) * cart[n]);
+        }).join('\n')
+      + '\n\nTotale indicativo: ' + euro(total())
+      + '\n\nÈ disponibile per il ritiro in Corso Garibaldi 56 a Rho?';
+    goWhatsApp(msg, 'cart-order');
   });
 
-  if (closeBtn) closeBtn.addEventListener('click', closeModal);
-  overlay.addEventListener('click', function(e) {
-    if (e.target === overlay) closeModal();
+  // Tutta la card apre la scheda prodotto
+  document.querySelectorAll('.product-card').forEach(function(card) {
+    card.addEventListener('click', function() {
+      openModal(card.querySelector('.product-title').textContent.trim());
+      showQty();
+    });
   });
+
+  fab.addEventListener('click', openCart);
+  document.getElementById('cartClose').addEventListener('click', closeCart);
+  cartOverlay.addEventListener('click', function(e) { if (e.target === cartOverlay) closeCart(); });
+  closeBtn.addEventListener('click', closeModal);
+  overlay.addEventListener('click', function(e) { if (e.target === overlay) closeModal(); });
   document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') closeModal();
+    if (e.key !== 'Escape') return;
+    if (overlay.classList.contains('active')) closeModal();
+    closeCart();
   });
 
-  // Sostituisce la funzione orderProduct — click sulle card apre il modal
-  window.orderProduct = function(productName) {
-    openModal(productName);
-  };
+  renderCart();
 })();
 </script>
 </body>
