@@ -1486,6 +1486,13 @@
 .cart-panel li .product-modal-qty { margin: 0; flex-shrink: 0; }
 .cart-total { display: flex; justify-content: space-between; font: 600 1.4rem var(--font-serif); margin-bottom: 1rem; }
 @media (min-width: 768px) { .cart-panel { border-radius: 12px; margin: auto; } }
+#payBox[hidden], #shipLabel[hidden] { display: none; }
+.delivery { border: 0; margin-bottom: 1rem; font-size: 0.88rem; }
+.delivery legend { font-weight: 700; margin-bottom: 0.35rem; }
+.delivery label { display: block; padding: 0.35rem 0; }
+#cartPay { margin-bottom: 0.6rem; }
+#cartPay:disabled { opacity: 0.5; }
+#payError { color: #B3261E; font-size: 0.8rem; }
   </style>
 
   <script type="application/ld+json">
@@ -3211,7 +3218,16 @@
     <h2 class="product-modal-title">Il tuo carrello</h2>
     <ul id="cartList"></ul>
     <div class="cart-total"><span>Totale</span><span id="cartTotal"></span></div>
-    <button class="product-modal-add-btn" id="cartSend" type="button"><span>Invia ordine su WhatsApp</span><span>→</span></button>
+    <div id="payBox" hidden>
+      <fieldset class="delivery">
+        <legend>Consegna</legend>
+        <label><input type="radio" name="delivery" value="ritiro" checked> Ritiro in salone (gratis)</label>
+        <label id="shipLabel" hidden><input type="radio" name="delivery" value="spedizione"> Spedizione in Italia (<span id="shipCost"></span>)</label>
+      </fieldset>
+      <button class="product-modal-add-btn" id="cartPay" type="button"><span>Paga ora</span><span>→</span></button>
+      <p id="payError" role="alert"></p>
+    </div>
+    <button class="product-modal-add-btn" id="cartSend" type="button"><span>Ordina su WhatsApp (ritiro)</span><span>→</span></button>
   </div>
 </div>
 <script>
@@ -3356,7 +3372,7 @@
     var names = Object.keys(cart);
     var count = names.reduce(function(t, n) { return t + cart[n]; }, 0);
     document.getElementById('cartCount').textContent = count;
-    document.getElementById('cartTotal').textContent = euro(total());
+    showTotal();
     fab.hidden = count === 0;
     var list = document.getElementById('cartList');
     list.innerHTML = '';
@@ -3423,6 +3439,49 @@
     if (overlay.classList.contains('active')) closeModal();
     closeCart();
   });
+
+  // Pagamento online: compare solo se la funzione server è attiva
+  var shipping = null;
+  var payBtn = document.getElementById('cartPay');
+  var payError = document.getElementById('payError');
+  function delivery() { return document.querySelector('input[name="delivery"]:checked').value; }
+  function money(cents) { return '€ ' + (cents / 100).toFixed(2).replace('.', ','); }
+  function showTotal() {
+    var extra = delivery() === 'spedizione' ? shipping : 0;
+    document.getElementById('cartTotal').textContent = extra ? money(total() * 100 + extra) : euro(total());
+  }
+  fetch('/api/checkout')
+    .then(function(r) { return r.ok ? r.json() : {}; })
+    .then(function(info) {
+      if (!info.enabled) return;
+      document.getElementById('payBox').hidden = false;
+      if (typeof info.shipping === 'number') {
+        shipping = info.shipping;
+        document.getElementById('shipCost').textContent = money(shipping);
+        document.getElementById('shipLabel').hidden = false;
+      }
+    })
+    .catch(function() {});
+  document.querySelectorAll('input[name="delivery"]').forEach(function(r) { r.addEventListener('change', showTotal); });
+  payBtn.addEventListener('click', function() {
+    payBtn.disabled = true;
+    payError.textContent = '';
+    fetch('/api/checkout', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ cart: cart, delivery: delivery() })
+    })
+      .then(function(r) { return r.json(); })
+      .then(function(d) {
+        if (!d.url) throw new Error(d.error);
+        window.location.assign(d.url);
+      })
+      .catch(function(e) {
+        payBtn.disabled = false;
+        payError.textContent = e.message || 'Pagamento non disponibile, ordina su WhatsApp.';
+      });
+  });
+  window.addEventListener('pageshow', function() { payBtn.disabled = false; });
 
   renderCart();
 })();
