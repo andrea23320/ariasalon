@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Aria Salon | Atelier & Precision Hairdressing Rho</title>
-  <meta name="description" content="Atelier di bellezza a Rho. Specialisti in Air Touch, Balayage sartoriale e salute del capello. Corso Garibaldi 56, Rho.">
+  <title>Aria Salon | Parrucchiere a Rho — Taglio, Colore, Air Touch</title>
+  <meta name="description" content="Aria Salon, parrucchiere a Rho da oltre 20 anni: taglio, colore, schiariture Air Touch e trattamenti per capelli. Corso Garibaldi 56. Prenota su WhatsApp.">
   <link rel="canonical" href="https://andrea23320.github.io/ariasalon/">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Aria Salon Rho">
@@ -29,7 +29,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <meta property="og:type" content="business.business">
-  <meta property="og:title" content="Aria Salon Rho | Atelier Capelli">
+  <meta property="og:title" content="Aria Salon | Parrucchiere a Rho">
   <meta property="og:description" content="Schiariture graduate Air Touch, taglio visagistico e cura del capello in centro a Rho.">
   <meta property="og:image" content="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80">
   <meta property="og:image:width" content="1200">
@@ -39,7 +39,7 @@
   <meta property="og:locale" content="it_IT">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Aria Salon Rho | Atelier Capelli">
+  <meta name="twitter:title" content="Aria Salon | Parrucchiere a Rho">
   <meta name="twitter:description" content="Schiariture graduate Air Touch, taglio visagistico e cura del capello in centro a Rho.">
   <meta name="twitter:image" content="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80">
 
@@ -1256,6 +1256,60 @@
     .review-text { font-family: var(--font-serif); font-size: 1.0625rem; line-height: 1.55; color: var(--text-dark); }
     @media (max-width: 767px) { .reviews-grid { padding-left: 6vw; scroll-padding-left: 6vw; } .review-card { padding: 1.5rem 0.75rem 0.5rem; } }
     .review-text strong { font-weight: 600; }
+
+    /* =====================================================
+       PRIMA SCHERMATA v2: si capisce subito che siamo un parrucchiere
+       ===================================================== */
+    .hero.hero-v2 { display: block; text-align: left; padding: calc(var(--header-h) + 1.25rem) 6vw 2.5rem; min-height: auto; }
+    .hero-v2::before { display: none; }
+    .hero-v2 .hero-motif { opacity: 0.38; -webkit-mask-image: linear-gradient(180deg, #000 0%, rgba(0,0,0,0.35) 100%); mask-image: linear-gradient(180deg, #000 0%, rgba(0,0,0,0.35) 100%); }
+    .hero-grid { position: relative; z-index: 2; display: flex; flex-direction: column; gap: 1.5rem; max-width: 1240px; margin: 0 auto; }
+    .hero-photos { display: flex; justify-content: center; align-items: flex-start; gap: 3%; }
+    .hp { margin: 0; width: 30%; aspect-ratio: 2 / 3; border-radius: 999px; overflow: hidden; border: 5px solid #FFF; box-shadow: 0 14px 30px rgba(36,27,23,0.18); background: var(--bg-cream-warm); }
+    .hp img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; display: block; }
+    .hp-2 { margin-top: 1.75rem; }
+    .hp-1 { animation: hpIn 0.9s var(--ease-out) both; }
+    .hp-2 { animation: hpIn 0.9s 0.12s var(--ease-out) both; }
+    .hp-3 { animation: hpIn 0.9s 0.24s var(--ease-out) both; }
+    @keyframes hpIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    .hero-logo-small { display: none; }
+    .br-desk { display: none; }
+    .hero-kicker { display: block; font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; color: var(--gold-dark); margin-bottom: 0.6rem; }
+    .hero-title { font-family: var(--font-serif); font-weight: 400; font-size: clamp(2.25rem, 9.5vw, 4.5rem); line-height: 1.02; color: var(--text-dark); margin-bottom: 0.8rem; }
+    .hero-title em { font-style: italic; color: var(--gold-dark); }
+    .hero-sub { font-size: 0.9375rem; line-height: 1.6; color: var(--text-muted); max-width: 34rem; margin-bottom: 1.25rem; }
+    .hero-actions { display: flex; gap: 0.6rem; }
+    .hero-v2 .hero-btn { min-width: 0; flex: 1; justify-content: space-between; padding: 1rem 1.25rem; display: inline-flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+    .hero-btn-ghost { flex: 1; display: inline-flex; align-items: center; justify-content: center; padding: 1rem 1.1rem; border: 1px solid var(--text-dark); border-radius: 2px; color: var(--text-dark); text-decoration: none; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; transition: background 0.25s, color 0.25s; }
+    .hero-btn-ghost:hover { background: var(--text-dark); color: #FFF; }
+    @media (max-width: 767px) {
+      .hero-btn-ghost { font-size: 0.75rem; letter-spacing: 0.08em; padding: 1rem 0.75rem; white-space: nowrap; }
+      .hero-v2 .hero-btn { font-size: 0.75rem; }
+    }
+    @media (max-width: 380px), (max-height: 600px) and (max-width: 767px) {
+      .hero-sub { display: none; }
+      .hp { width: 27%; }
+    }
+    .hero-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; margin-top: 1rem; font-size: 0.8125rem; color: var(--text-muted); }
+    .hero-v2 .hero-status { display: inline-flex; align-items: center; gap: 0.45rem; margin: 0; padding: 0; background: none; border: 0; box-shadow: none; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600; }
+    .hero-v2 .hero-call { margin: 0; font-size: 0.8125rem; letter-spacing: 0.04em; }
+    @media (min-width: 1024px) {
+      .hero.hero-v2 { padding: calc(var(--header-h) + 3rem) 6vw 4rem; min-height: min(100svh, 860px); display: flex; align-items: center; }
+      .hero-grid { flex-direction: row-reverse; align-items: center; gap: 3.5rem; width: 100%; }
+      .hero-text { flex: 1 1 46%; }
+      .hero-photos { flex: 1 1 54%; gap: 3%; }
+      .hp { width: 32%; }
+      .hero-title { font-size: 4rem; text-wrap: wrap; }
+      .br-desk { display: inline; }
+      .hp { border-width: 7px; }
+      .hp-1 { margin-top: 3.5rem; }
+      .hp-2 { margin-top: 0; }
+      .hp-3 { margin-top: 5.5rem; }
+      .hero-logo-small { display: block; width: 150px; height: auto; margin-bottom: 1.75rem; }
+      .hero-actions { max-width: 30rem; }
+      .hero-sub { font-size: 1.0625rem; margin-bottom: 1.75rem; }
+      .hero-v2 .hero-status { display: none; }
+    }
   </style>
   <link rel="stylesheet" href="shop.css">
 
@@ -1389,53 +1443,29 @@
   </div>
 
   <main id="main-content">
-    <section class="hero" id="heroSection">
-      <div class="hero-particles" aria-hidden="true">
-        <span style="left: 8%;  top: 22%; --size: 2px;   --dur: 13s; --delay: 0s;   --tx: 22px;  --ty: -38px;"></span>
-        <span style="left: 16%; top: 68%; --size: 2.5px; --dur: 16s; --delay: 2.1s; --tx: -18px; --ty: -46px;"></span>
-        <span style="left: 25%; top: 15%; --size: 1.5px; --dur: 11s; --delay: 4.3s; --tx: 30px;  --ty: -32px;"></span>
-        <span style="left: 32%; top: 82%; --size: 2px;   --dur: 14s; --delay: 1.2s; --tx: -26px; --ty: -52px;"></span>
-        <span style="left: 44%; top: 8%;  --size: 3px;   --dur: 18s; --delay: 3.4s; --tx: 12px;  --ty: -60px;"></span>
-        <span style="left: 55%; top: 90%; --size: 2px;   --dur: 12s; --delay: 5.1s; --tx: -20px; --ty: -34px;"></span>
-        <span style="left: 64%; top: 12%; --size: 1.5px; --dur: 15s; --delay: 2.7s; --tx: 28px;  --ty: -44px;"></span>
-        <span style="left: 73%; top: 72%; --size: 2.5px; --dur: 17s; --delay: 0.8s; --tx: -34px; --ty: -48px;"></span>
-        <span style="left: 81%; top: 28%; --size: 2px;   --dur: 13s; --delay: 3.9s; --tx: 18px;  --ty: -36px;"></span>
-        <span style="left: 89%; top: 62%; --size: 1.5px; --dur: 14s; --delay: 1.9s; --tx: -22px; --ty: -42px;"></span>
-      </div>
-
+    <section class="hero hero-v2" id="heroSection">
       <div class="hero-motif" aria-hidden="true"></div>
-      <div class="hero-ring" aria-hidden="true"></div>
-
-      <div class="hero-logo-stage" id="logoStage">
-        <div class="hero-logo-wrap" id="logoWrap">
-          <img src="logo-aria.svg" alt="Aria Salon — Hair Atelier Rho" loading="eager" decoding="async">
-          <span class="hero-logo-shine" aria-hidden="true"></span>
+      <div class="hero-grid">
+        <div class="hero-photos" aria-hidden="true">
+          <figure class="hp hp-1"><img src="gallery/gallery-06.jpg" alt="" width="648" height="1020" fetchpriority="high" decoding="async"></figure>
+          <figure class="hp hp-2"><img src="gallery/gallery-09.jpg" alt="" width="765" height="1020" decoding="async"></figure>
+          <figure class="hp hp-3"><img src="gallery/gallery-05.jpg" alt="" width="574" height="1020" decoding="async"></figure>
+        </div>
+        <div class="hero-text">
+          <img class="hero-logo-small" src="logo-aria.svg" alt="Aria Salon" width="360" height="160">
+          <span class="hero-kicker">Parrucchiere &amp; Hair Atelier · Rho (MI)</span>
+          <h1 class="hero-title">Il tuo parrucchiere<br class="br-desk"> a&nbsp;Rho, <em>su misura per&nbsp;te.</em></h1>
+          <p class="hero-sub">Taglio, colore, schiariture Air Touch e trattamenti per capelli. Da oltre 20 anni in Corso Garibaldi&nbsp;56.</p>
+          <div class="hero-actions">
+            <a href="#prenota" class="hero-btn"><span>Prenota</span><span aria-hidden="true">→</span></a>
+            <a href="#lavori" class="hero-btn-ghost">Guarda i lavori</a>
+          </div>
+          <div class="hero-meta">
+            <span class="hero-status"><span class="status-dot" id="heroStatusDot"></span><span id="heroStatusText">Verifica orari…</span></span>
+            <a href="tel:+390299760547" class="hero-call">Tel. <strong>02 99760547</strong></a>
+          </div>
         </div>
       </div>
-
-      <div class="hero-divider">
-        <span>Hair Atelier · Rho Milano</span>
-      </div>
-
-      <div class="hero-wrap">
-        <div class="hero-status">
-          <span class="status-dot" id="heroStatusDot"></span>
-          <span id="heroStatusText">Verifica orari…</span>
-        </div>
-        <h1 class="hero-desc">Taglio, colore e schiariture sartoriali a Rho pensati intorno&nbsp;a&nbsp;te.</h1>
-        <a href="#prenota" class="hero-btn">
-          <span>Prenota Appuntamento</span>
-          <span>→</span>
-        </a>
-        <a href="tel:+390299760547" class="hero-call">
-          oppure chiama ora: <strong>02 99760547</strong>
-        </a>
-      </div>
-
-      <a href="#salone" class="hero-scroll" aria-label="Scorri verso il basso">
-        <span>Scorri</span>
-        <span class="hero-scroll-line"></span>
-      </a>
     </section>
 
     <section class="trust-bar" aria-label="Punti di forza">
