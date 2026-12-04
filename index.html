@@ -1229,6 +1229,7 @@
       font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; box-shadow: none;
     }
     .team-book:hover, .vcard-download-btn:hover { background: var(--text-dark); color: #FFF; }
+    .team-book { white-space: nowrap; letter-spacing: 0.1em; padding-left: 1rem; padding-right: 1rem; }
     .btn-primary-sm { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.85rem 1.2rem; text-decoration: none; font-size: 0.75rem; }
 
     /* Mappa senza cookie: scheda indirizzo invece del riquadro grigio */
@@ -1282,7 +1283,7 @@
     "address": { "@type": "PostalAddress", "streetAddress": "Corso Giuseppe Garibaldi 56", "addressLocality": "Rho", "addressRegion": "MI", "postalCode": "20017", "addressCountry": "IT" },
     "geo": { "@type": "GeoCoordinates", "latitude": 45.529, "longitude": 9.040 },
     "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Friday","Saturday"], "opens": "09:30", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Friday","Saturday"], "opens": "09:00", "closes": "18:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "11:00", "closes": "20:00" }
     ],
     "sameAs": ["https://www.instagram.com/ariasalon.milano/"],
@@ -1299,15 +1300,15 @@
     "employee": [
       { "@type": "Person", "name": "Vince", "jobTitle": "Manager e Stilista" },
       { "@type": "Person", "name": "Annalisa", "jobTitle": "Manager e Receptionist" },
-      { "@type": "Person", "name": "Marcello", "jobTitle": "Colour Director" },
-      { "@type": "Person", "name": "Lisa", "jobTitle": "Stylist" }
+      { "@type": "Person", "name": "Marcello", "jobTitle": "Color Director e Direttore Stilistico" },
+      { "@type": "Person", "name": "Lisa", "jobTitle": "Stilista e Colorista" }
     ],
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "5.0",
       "bestRating": "5",
       "worstRating": "1",
-      "reviewCount": "9"
+      "reviewCount": "88"
     },
     "review": [
       { "@type": "Review", "author": { "@type": "Person", "name": "Erminia Ianni" }, "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "reviewBody": "Un'esperienza di parrucchiere di alto livello. Molta professionalità, rilassante e un risultato favoloso." },
@@ -1392,7 +1393,7 @@
       </div>
       <strong>Aria Salon Rho</strong><br>
       Corso Giuseppe Garibaldi 56 — Rho (MI)<br>
-      Tel: 02 99760547 · Mar-Sab 09:30–18:00 (Gio 11:00–20:00)
+      Tel: 02 99760547 · Mar-Sab 09:00–18:00 (Gio 11:00–20:00)
     </div>
   </div>
 
@@ -1451,17 +1452,12 @@
       <div class="trust-inner">
         <a class="trust-item" href="https://www.google.com/search?q=Aria+Salon+Rho+recensioni" target="_blank" rel="noopener">
           <span class="trust-stars" aria-hidden="true">★★★★★</span>
-          <span><strong>5.0</strong> su Google · 9 recensioni</span>
+          <span><strong>5.0</strong> su Google · 88 recensioni</span>
         </a>
         <span class="trust-sep" aria-hidden="true">·</span>
         <span class="trust-item">
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l2.5 7.5H22l-6 4.5 2.5 7.5-6.5-5-6.5 5L8 14 2 9.5h7.5L12 2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
           <span><strong><span class="count-num" data-count="20">0</span>+</strong> anni a Rho</span>
-        </span>
-        <span class="trust-sep" aria-hidden="true">·</span>
-        <span class="trust-item">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l7 3v6c0 5-3 9-7 11-4-2-7-6-7-11V5l7-3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-          <span>Partner Alfaparf Milano</span>
         </span>
       </div>
     </section>
@@ -1517,9 +1513,9 @@
           </article>
 
           <article class="team-card">
-            <div class="team-avatar has-photo"><img src="team/marcello.jpg" alt="Marcello, Colour Director" width="600" height="600" loading="lazy" decoding="async"></div>
+            <div class="team-avatar has-photo"><img src="team/marcello.jpg" alt="Marcello, Color Director e Direttore Stilistico" width="600" height="600" loading="lazy" decoding="async"></div>
             <h3 class="team-name">Marcello</h3>
-            <span class="team-role">Colour Director</span>
+            <span class="team-role">Color Director e Direttore Stilistico</span>
             <p class="team-bio">Specialista in colore e schiariture. Dalle sue mani nascono Air Touch, balayage e tonalità su misura per ogni incarnato.</p>
             <button class="team-book" type="button" onclick="goWhatsApp('Ciao Aria Salon! Vorrei prenotare un appuntamento con Marcello per un servizio colore.', 'team-marcello')">
               <span>Prenota con Marcello</span>
@@ -1528,9 +1524,9 @@
           </article>
 
           <article class="team-card">
-            <div class="team-avatar has-photo"><img src="team/lisa.jpg" alt="Lisa, Stylist" width="600" height="600" loading="lazy" decoding="async"></div>
+            <div class="team-avatar has-photo"><img src="team/lisa.jpg" alt="Lisa, Stilista e Colorista" width="600" height="600" loading="lazy" decoding="async"></div>
             <h3 class="team-name">Lisa</h3>
-            <span class="team-role">Stylist</span>
+            <span class="team-role">Stilista e Colorista</span>
             <p class="team-bio">Taglio, piega e cura personalizzata. Ascolta, interpreta e costruisce forme che valorizzano ogni tipo di capello.</p>
             <button class="team-book" type="button" onclick="goWhatsApp('Ciao Aria Salon! Vorrei prenotare un appuntamento con Lisa.', 'team-lisa')">
               <span>Prenota con Lisa</span>
@@ -1836,7 +1832,7 @@
              aria-label="Leggi tutte le recensioni su Google">
             <span class="reviews-score">5.0</span>
             <span class="reviews-stars" aria-hidden="true">★★★★★</span>
-            <span class="reviews-count"><strong>Google</strong> · Recensioni</span>
+            <span class="reviews-count"><strong>Google</strong> · 88 recensioni</span>
           </a>
         </div>
 
@@ -2049,11 +2045,11 @@
                 <div class="book-opt" data-stylist="vince" onclick="pickOpt(this, 'stylist', 'Vince (Manager e Stilista)')">
                   <span class="opt-left"><img class="opt-avatar" src="team/vince.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Vince</strong></span><small>Manager e Stilista</small>
                 </div>
-                <div class="book-opt" data-stylist="marcello" onclick="pickOpt(this, 'stylist', 'Marcello (Colour Director)')">
-                  <span class="opt-left"><img class="opt-avatar" src="team/marcello.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Marcello</strong></span><small>Colour Director</small>
+                <div class="book-opt" data-stylist="marcello" onclick="pickOpt(this, 'stylist', 'Marcello (Color Director e Direttore Stilistico)')">
+                  <span class="opt-left"><img class="opt-avatar" src="team/marcello.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Marcello</strong></span><small>Color Director e Direttore Stilistico</small>
                 </div>
-                <div class="book-opt" data-stylist="lisa" onclick="pickOpt(this, 'stylist', 'Lisa (Stylist)')">
-                  <span class="opt-left"><img class="opt-avatar" src="team/lisa.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Lisa</strong></span><small>Stylist</small>
+                <div class="book-opt" data-stylist="lisa" onclick="pickOpt(this, 'stylist', 'Lisa (Stilista e Colorista)')">
+                  <span class="opt-left"><img class="opt-avatar" src="team/lisa.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Lisa</strong></span><small>Stilista e Colorista</small>
                 </div>
                 <div class="book-opt" data-stylist="annalisa" onclick="pickOpt(this, 'stylist', 'Annalisa (Reception)')">
                   <span class="opt-left"><img class="opt-avatar" src="team/annalisa.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Annalisa</strong></span><small>Reception e coordinamento</small>
@@ -2061,7 +2057,7 @@
               </div>
               <span class="book-step-title">3. Fascia oraria preferita</span>
               <div class="time-slot-pills" id="timeSlotPills">
-                <div class="time-pill selected" onclick="pickTimeSlot(this, 'Mattina (09:30 - 13:00)')">Mattina</div>
+                <div class="time-pill selected" onclick="pickTimeSlot(this, 'Mattina (09:00 - 13:00)')">Mattina</div>
                 <div class="time-pill" onclick="pickTimeSlot(this, 'Pomeriggio (14:00 - 18:00)')">Pomeriggio</div>
                 <div class="time-pill" onclick="pickTimeSlot(this, 'Serale Giovedì (fino alle 20:00)')">Serale Giovedì</div>
               </div>
@@ -2141,7 +2137,7 @@
         </div>
         <div class="footer-col">
           <h4>Orari Atelier</h4>
-          <p><strong style="color:#FFF;">Mar – Mer – Ven – Sab:</strong><br>09:30 – 18:00 (Orario Continuato)</p>
+          <p><strong style="color:#FFF;">Mar – Mer – Ven – Sab:</strong><br>09:00 – 18:00 (Orario Continuato)</p>
           <p style="margin-top: 0.5rem;"><strong style="color:#F2BBAE;">Giovedì (Apertura Serale):</strong><br>11:00 – 20:00</p>
           <p style="margin-top: 0.5rem; opacity: 0.75;"><strong>Domenica & Lunedì:</strong><br>Chiuso per riposo settimanale</p>
         </div>
@@ -2163,7 +2159,6 @@
           <a href="#cookie" onclick="openPolicy('cookie'); return false;">Cookie Policy</a>
           <a href="#gestisci-cookie" onclick="resetCookies(); return false;">Gestisci cookie</a>
         </span>
-        <span>Partner Ufficiale Alfaparf Milano Professional</span>
       </div>
     </div>
   </footer>
@@ -2257,13 +2252,13 @@
       const day = now.getDay();
       const timeVal = now.getHours() + now.getMinutes() / 60;
       let isOpen = false, statusString = '';
-      if (day === 0 || day === 1) { statusString = 'Chiuso · Riapre Mar 09:30'; }
+      if (day === 0 || day === 1) { statusString = 'Chiuso · Riapre Mar 09:00'; }
       else if (day === 4) {
         if (timeVal >= 11 && timeVal < 20) { isOpen = true; statusString = 'Aperto fino alle 20:00'; }
-        else { statusString = timeVal < 11 ? 'Apre oggi alle 11:00' : 'Chiuso · Riapre Ven 09:30'; }
+        else { statusString = timeVal < 11 ? 'Apre oggi alle 11:00' : 'Chiuso · Riapre Ven 09:00'; }
       } else {
-        if (timeVal >= 9.5 && timeVal < 18) { isOpen = true; statusString = 'Aperto fino alle 18:00'; }
-        else { statusString = timeVal < 9.5 ? 'Apre oggi alle 09:30' : (day === 6 ? 'Chiuso · Riapre Mar 09:30' : 'Chiuso · Riapre domani 09:30'); }
+        if (timeVal >= 9 && timeVal < 18) { isOpen = true; statusString = 'Aperto fino alle 18:00'; }
+        else { statusString = timeVal < 9 ? 'Apre oggi alle 09:00' : (day === 6 ? 'Chiuso · Riapre Mar 09:00' : 'Chiuso · Riapre domani 09:00'); }
       }
       if (dot && text) { if (isOpen) dot.classList.add('open'); else dot.classList.remove('open'); text.innerText = statusString; }
       if (drawerDot && drawerText) { if (isOpen) drawerDot.classList.add('open'); else drawerDot.classList.remove('open'); drawerText.innerText = statusString; }
@@ -2433,7 +2428,7 @@
 
     let chosenService = 'Prima Volta in Atelier (Diagnosi Visagistica Gratuita)';
     let chosenStylist = 'Primo Disponibile';
-    let chosenTimeSlot = 'Mattina (09:30 - 13:00)';
+    let chosenTimeSlot = 'Mattina (09:00 - 13:00)';
 
     function updateBookingRecap() {
       const recapEl = document.getElementById('bookingRecap');
@@ -2447,8 +2442,8 @@
     var STYLISTS = {
       primo: { name: 'Primo disponibile', role: 'Il team Aria Salon', bio: 'Ti affidiamo allo stylist libero nell\'orario che preferisci: stessa cura e stessa attenzione, senza attese.', imgs: ['vince', 'marcello', 'lisa', 'annalisa'] },
       vince: { name: 'Vince', role: 'Manager e Stilista', bio: 'Guida creativa dell\'atelier. Sguardo internazionale, formazione tra Francia e Inghilterra, attenzione sartoriale su ogni cliente.', imgs: ['vince'] },
-      marcello: { name: 'Marcello', role: 'Colour Director', bio: 'Specialista in colore e schiariture. Dalle sue mani nascono Air Touch, balayage e tonalità su misura per ogni incarnato.', imgs: ['marcello'] },
-      lisa: { name: 'Lisa', role: 'Stylist', bio: 'Taglio, piega e cura personalizzata. Ascolta, interpreta e costruisce forme che valorizzano ogni tipo di capello.', imgs: ['lisa'] },
+      marcello: { name: 'Marcello', role: 'Color Director e Direttore Stilistico', bio: 'Specialista in colore e schiariture. Dalle sue mani nascono Air Touch, balayage e tonalità su misura per ogni incarnato.', imgs: ['marcello'] },
+      lisa: { name: 'Lisa', role: 'Stilista e Colorista', bio: 'Taglio, piega e cura personalizzata. Ascolta, interpreta e costruisce forme che valorizzano ogni tipo di capello.', imgs: ['lisa'] },
       annalisa: { name: 'Annalisa', role: 'Manager e Receptionist', bio: 'Il primo sorriso che accoglie ogni cliente. Coordina l\'agenda dell\'atelier con cura, precisione e gentilezza.', imgs: ['annalisa'] }
     };
     function updateStylistPreview(key) {
