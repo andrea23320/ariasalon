@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="240" viewBox="0 0 200 240">
+  <!-- Motivo ispirato alla carta da parati dell'atelier Aria Salon -->
+  <rect width="200" height="240" fill="#E5C7B9"/>
+  <rect x="44" width="12" height="240" fill="#D9BDA2"/>
+  <rect x="144" width="12" height="240" fill="#D9BDA2"/>
+  <g id="o">
+    <path d="M50 0 A48 60 0 0 0 50 120 Z" fill="#F2EADF"/>
+    <path d="M50 0 A48 60 0 0 1 50 120 Z" fill="#E9DECD"/>
+  </g>
+  <use href="#o" y="120"/>
+  <use href="#o" x="100" y="-60"/>
+  <use href="#o" x="100" y="60"/>
+  <use href="#o" x="100" y="180"/>
+</svg>
