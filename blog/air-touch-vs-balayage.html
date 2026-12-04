@@ -28,7 +28,7 @@
     .container { width: 90%; max-width: 1100px; margin: 0 auto; }
     .container-narrow { width: 90%; max-width: 720px; margin: 0 auto; }
 
-    header { position: fixed; top: 0; left: 0; width: 100%; height: var(--header-h); z-index: 1000; padding: 0 5%; display: flex; justify-content: space-between; align-items: center; background: rgba(248,246,242,0.96); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-light); }
+    body > header { position: fixed; top: 0; left: 0; width: 100%; height: var(--header-h); z-index: 1000; padding: 0 5%; display: flex; justify-content: space-between; align-items: center; background: rgba(248,246,242,0.96); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-light); }
     .brand-logo-wrap { display: flex; align-items: center; text-decoration: none; }
     .header-svg-logo { height: 38px; width: auto; display: block; }
     .desktop-nav { display: none; align-items: center; gap: 1.75rem; list-style: none; }
@@ -135,7 +135,7 @@
     @media (min-width: 1024px) {
       :root { --header-h: 76px; }
       .container { width: 84%; }
-      header { padding: 0 8%; }
+      body > header { padding: 0 8%; }
       .header-svg-logo { height: 42px; }
       .desktop-nav { display: flex; }
       .header-book-btn { display: inline-block; }
@@ -281,7 +281,7 @@
 
         <ul>
           <li><strong>La mano dello stylist:</strong> un professionista sa adattare la tecnica al tuo capello.</li>
-          <li><strong>I prodotti utilizzati:</strong> noi usiamo Alfaparf Milano con formulazioni delicate e pigmenti di alta qualità.</li>
+          <li><strong>I prodotti utilizzati:</strong> usiamo prodotti professionali con formulazioni delicate e pigmenti di alta qualità.</li>
           <li><strong>La cura a casa:</strong> shampoo delicati, trattamento ricostruttivo, attenzione al sole e al cloro.</li>
         </ul>
 
