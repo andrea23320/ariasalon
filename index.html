@@ -937,6 +937,33 @@
     .book-opt strong { font-family: var(--font-serif); font-size: 1.22rem; font-weight: 500; }
     .book-opt small { font-size: 0.72rem; opacity: 0.8; text-align: right; }
 
+    /* Foto team: card e prenotazione */
+    .team-avatar.has-photo { background: var(--bg-cream); overflow: visible; }
+    .team-avatar.has-photo img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
+    .opt-left { display: flex; align-items: center; gap: 0.8rem; min-width: 0; }
+    .opt-avatar { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 2px solid #FFF; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+    .book-opt.selected .opt-avatar { border-color: var(--gold); }
+    .opt-stack { display: flex; flex-shrink: 0; }
+    .opt-stack img { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; border: 2px solid var(--bg-cream); margin-left: -10px; }
+    .opt-stack img:first-child { margin-left: 0; }
+    .book-opt.selected .opt-stack img { border-color: var(--bg-dark); }
+
+    /* Scheda stylist nello spazio libero (solo da tablet orizzontale in su) */
+    .stylist-preview { display: none; }
+    @media (min-width: 1024px) {
+      .stylist-preview { display: grid; grid-template-columns: 200px 1fr; gap: 1.5rem; align-items: center; margin-top: 0.5rem; padding: 1.25rem; background: var(--bg-cream); border: 1px solid var(--border-light); border-radius: 4px; }
+      .sp-photos img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 3px; display: block; box-shadow: 0 10px 24px rgba(0,0,0,0.12); }
+      .sp-photos.sp-group { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; }
+      .sp-photos.sp-group img { box-shadow: none; }
+      .sp-kicker { font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: var(--gold-dark); }
+      .sp-name { font-family: var(--font-serif); font-size: 2rem; font-weight: 500; line-height: 1.05; margin: 0.35rem 0 0.2rem; }
+      .sp-role { font-size: 0.78rem; color: var(--text-muted); display: block; margin-bottom: 0.8rem; }
+      .sp-bio { font-size: 0.86rem; line-height: 1.6; color: var(--text-muted); margin: 0; }
+      .stylist-preview.sp-in .sp-photos, .stylist-preview.sp-in .sp-body { animation: spIn 0.45s var(--ease-out) both; }
+      .stylist-preview.sp-in .sp-body { animation-delay: 0.06s; }
+    }
+    @keyframes spIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
     .time-slot-pills { display: flex; gap: 0.5rem; margin-bottom: 1.6rem; flex-wrap: wrap; }
     .time-pill { background: var(--bg-cream); border: 1px solid var(--border-light); padding: 0.6rem 0.9rem; font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600; border-radius: 999px; cursor: pointer; font-family: inherit; color: var(--text-dark); transition: all 0.2s ease; }
     .time-pill:hover { border-color: var(--gold-dark); }
@@ -1390,7 +1417,7 @@
 
         <div class="team-grid">
           <article class="team-card">
-            <div class="team-avatar" aria-hidden="true">V</div>
+            <div class="team-avatar has-photo"><img src="team/vince.jpg" alt="Vince, Manager e Stilista" width="600" height="600" loading="lazy" decoding="async"></div>
             <h3 class="team-name">Vince</h3>
             <span class="team-role">Manager e Stilista</span>
             <p class="team-bio">Guida creativa dell'atelier. Sguardo internazionale, formazione tra Francia e Inghilterra, attenzione sartoriale su ogni cliente.</p>
@@ -1401,7 +1428,7 @@
           </article>
 
           <article class="team-card">
-            <div class="team-avatar" aria-hidden="true">A</div>
+            <div class="team-avatar has-photo"><img src="team/annalisa.jpg" alt="Annalisa, Manager e Receptionist" width="600" height="600" loading="lazy" decoding="async"></div>
             <h3 class="team-name">Annalisa</h3>
             <span class="team-role">Manager e Receptionist</span>
             <p class="team-bio">Il primo sorriso che accoglie ogni cliente. Coordina l'agenda dell'atelier con cura, precisione e gentilezza.</p>
@@ -1412,7 +1439,7 @@
           </article>
 
           <article class="team-card">
-            <div class="team-avatar" aria-hidden="true">M</div>
+            <div class="team-avatar has-photo"><img src="team/marcello.jpg" alt="Marcello, Colour Director" width="600" height="600" loading="lazy" decoding="async"></div>
             <h3 class="team-name">Marcello</h3>
             <span class="team-role">Colour Director</span>
             <p class="team-bio">Specialista in colore e schiariture. Dalle sue mani nascono Air Touch, balayage e tonalità su misura per ogni incarnato.</p>
@@ -1423,7 +1450,7 @@
           </article>
 
           <article class="team-card">
-            <div class="team-avatar" aria-hidden="true">L</div>
+            <div class="team-avatar has-photo"><img src="team/lisa.jpg" alt="Lisa, Stylist" width="600" height="600" loading="lazy" decoding="async"></div>
             <h3 class="team-name">Lisa</h3>
             <span class="team-role">Stylist</span>
             <p class="team-bio">Taglio, piega e cura personalizzata. Ascolta, interpreta e costruisce forme che valorizzano ogni tipo di capello.</p>
@@ -1925,24 +1952,33 @@
                   <strong>Trattamento Gold20</strong><small>€ 40 · Rigenerazione</small>
                 </div>
               </div>
+              <div class="stylist-preview" id="stylistPreview" aria-live="polite">
+                <div class="sp-photos" id="spPhotos"></div>
+                <div class="sp-body">
+                  <span class="sp-kicker">Ti accoglierà</span>
+                  <h4 class="sp-name" id="spName"></h4>
+                  <span class="sp-role" id="spRole"></span>
+                  <p class="sp-bio" id="spBio"></p>
+                </div>
+              </div>
             </div>
             <div>
               <span class="book-step-title">2. Stylist di riferimento</span>
               <div class="book-options-grid" id="stylistOptions">
-                <div class="book-opt selected" onclick="pickOpt(this, 'stylist', 'Primo Disponibile')">
-                  <strong>Primo Disponibile</strong><small>Migliore orario per te</small>
+                <div class="book-opt selected" data-stylist="primo" onclick="pickOpt(this, 'stylist', 'Primo Disponibile')">
+                  <span class="opt-left"><span class="opt-stack" aria-hidden="true"><img src="team/vince.jpg" alt="" loading="lazy"><img src="team/marcello.jpg" alt="" loading="lazy"><img src="team/lisa.jpg" alt="" loading="lazy"></span><strong>Primo Disponibile</strong></span><small>Migliore orario per te</small>
                 </div>
-                <div class="book-opt" onclick="pickOpt(this, 'stylist', 'Vince (Manager e Stilista)')">
-                  <strong>Vince</strong><small>Manager e Stilista</small>
+                <div class="book-opt" data-stylist="vince" onclick="pickOpt(this, 'stylist', 'Vince (Manager e Stilista)')">
+                  <span class="opt-left"><img class="opt-avatar" src="team/vince.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Vince</strong></span><small>Manager e Stilista</small>
                 </div>
-                <div class="book-opt" onclick="pickOpt(this, 'stylist', 'Marcello (Colour Director)')">
-                  <strong>Marcello</strong><small>Colour Director</small>
+                <div class="book-opt" data-stylist="marcello" onclick="pickOpt(this, 'stylist', 'Marcello (Colour Director)')">
+                  <span class="opt-left"><img class="opt-avatar" src="team/marcello.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Marcello</strong></span><small>Colour Director</small>
                 </div>
-                <div class="book-opt" onclick="pickOpt(this, 'stylist', 'Lisa (Stylist)')">
-                  <strong>Lisa</strong><small>Stylist</small>
+                <div class="book-opt" data-stylist="lisa" onclick="pickOpt(this, 'stylist', 'Lisa (Stylist)')">
+                  <span class="opt-left"><img class="opt-avatar" src="team/lisa.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Lisa</strong></span><small>Stylist</small>
                 </div>
-                <div class="book-opt" onclick="pickOpt(this, 'stylist', 'Annalisa (Reception)')">
-                  <strong>Annalisa</strong><small>Reception e coordinamento</small>
+                <div class="book-opt" data-stylist="annalisa" onclick="pickOpt(this, 'stylist', 'Annalisa (Reception)')">
+                  <span class="opt-left"><img class="opt-avatar" src="team/annalisa.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Annalisa</strong></span><small>Reception e coordinamento</small>
                 </div>
               </div>
               <span class="book-step-title">3. Fascia oraria preferita</span>
@@ -2325,11 +2361,37 @@
       recapEl.innerHTML = 'Riepilogo: <strong>' + shortService + '</strong> · <strong>' + shortStylist + '</strong> · <strong>' + shortSlot + '</strong>';
     }
 
+    var STYLISTS = {
+      primo: { name: 'Primo disponibile', role: 'Il team Aria Salon', bio: 'Ti affidiamo allo stylist libero nell\'orario che preferisci: stessa cura e stessa attenzione, senza attese.', imgs: ['vince', 'marcello', 'lisa', 'annalisa'] },
+      vince: { name: 'Vince', role: 'Manager e Stilista', bio: 'Guida creativa dell\'atelier. Sguardo internazionale, formazione tra Francia e Inghilterra, attenzione sartoriale su ogni cliente.', imgs: ['vince'] },
+      marcello: { name: 'Marcello', role: 'Colour Director', bio: 'Specialista in colore e schiariture. Dalle sue mani nascono Air Touch, balayage e tonalità su misura per ogni incarnato.', imgs: ['marcello'] },
+      lisa: { name: 'Lisa', role: 'Stylist', bio: 'Taglio, piega e cura personalizzata. Ascolta, interpreta e costruisce forme che valorizzano ogni tipo di capello.', imgs: ['lisa'] },
+      annalisa: { name: 'Annalisa', role: 'Manager e Receptionist', bio: 'Il primo sorriso che accoglie ogni cliente. Coordina l\'agenda dell\'atelier con cura, precisione e gentilezza.', imgs: ['annalisa'] }
+    };
+    function updateStylistPreview(key) {
+      var box = document.getElementById('stylistPreview');
+      var st = STYLISTS[key]; if (!box || !st) return;
+      box.classList.remove('sp-in'); void box.offsetWidth;
+      var ph = document.getElementById('spPhotos');
+      ph.className = 'sp-photos' + (st.imgs.length > 1 ? ' sp-group' : '');
+      ph.innerHTML = '';
+      st.imgs.forEach(function(n) {
+        var im = document.createElement('img');
+        im.src = 'team/' + n + '-ritratto.jpg'; im.alt = STYLISTS[n] ? STYLISTS[n].name : ''; im.width = 640; im.height = 800;
+        ph.appendChild(im);
+      });
+      document.getElementById('spName').textContent = st.name;
+      document.getElementById('spRole').textContent = st.role;
+      document.getElementById('spBio').textContent = st.bio;
+      box.classList.add('sp-in');
+    }
+    updateStylistPreview('primo');
+
     window.pickOpt = function(el, type, val) {
       el.parentElement.querySelectorAll('.book-opt').forEach(opt => opt.classList.remove('selected'));
       el.classList.add('selected');
       if (type === 'service') chosenService = val;
-      if (type === 'stylist') chosenStylist = val;
+      if (type === 'stylist') { chosenStylist = val; updateStylistPreview(el.getAttribute('data-stylist')); }
       updateBookingRecap();
     };
     window.pickTimeSlot = function(el, val) {
