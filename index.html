@@ -2843,7 +2843,7 @@
               revObserver.unobserve(entry.target);
             }
           });
-        }, { threshold: 0.12 });
+        }, { threshold: 0, rootMargin: '0px 0px -10% 0px' });
         document.querySelectorAll('.reveal').forEach(el => revObserver.observe(el));
       } else {
         document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
