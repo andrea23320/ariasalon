@@ -990,6 +990,8 @@
     .vcard-download-btn { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--bg-cream); color: var(--text-dark); border: 1px solid var(--border-light); padding: 0.65rem 1rem; border-radius: 2px; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; cursor: pointer; margin-top: 0.75rem; font-family: inherit; transition: all 0.2s ease; }
     .vcard-download-btn:hover { background: var(--text-dark); color: #FFF; border-color: var(--text-dark); }
 
+    .logistics-map { grid-column: 1 / -1; }
+    @media (max-width: 767px) { .logistics-map .map-embed { aspect-ratio: auto; min-height: 340px; } }
     .map-embed { width: 100%; aspect-ratio: 4 / 3; border-radius: 2px; overflow: hidden; margin-top: 0.85rem; border: 1px solid var(--border-light); background: var(--bg-cream); }
     .map-embed iframe { width: 100%; height: 100%; border: 0; display: block; filter: grayscale(0.15) contrast(1.02); transition: filter 0.3s ease; }
     .map-embed:hover iframe { filter: grayscale(0) contrast(1); }
@@ -1169,7 +1171,8 @@
       .review-card { min-width: 0; max-width: 100%; padding: 1.75rem 1.6rem 1.5rem; }
 
       .features-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
-      .logistics-card { grid-template-columns: 1.6fr 1fr 1fr; gap: 2rem; }
+      .logistics-card { grid-template-columns: 1fr 1fr 1fr; gap: 2rem; }
+      .logistics-map .map-embed { aspect-ratio: auto; height: 360px; }
       .book-card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
       .dock { display: none; }
 
@@ -2102,19 +2105,6 @@
             <span class="eyebrow">Posizione</span>
             <h4>In Pieno Centro a Rho</h4>
             <p>Corso Giuseppe Garibaldi 56, nel cuore del centro storico, a fianco delle principali attività cittadine.</p>
-            <div class="map-embed" id="mapContainer">
-              <div id="mapConsentGate" class="map-gate">
-                <div class="map-gate-card">
-                  <span class="map-gate-kicker">Come raggiungerci</span>
-                  <strong class="map-gate-address">Corso Giuseppe Garibaldi&nbsp;56<br>20017 Rho (MI)</strong>
-                  <a class="btn-primary-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Aria+Salon+Corso+Giuseppe+Garibaldi+56+Rho" target="_blank" rel="noopener">Apri in Google Maps <span aria-hidden="true">↗</span></a>
-                  <button type="button" class="map-gate-load" onclick="cookieChoice('all')">Mostra la mappa qui (usa cookie di Google)</button>
-                </div>
-              </div>
-            </div>
-            <button class="vcard-download-btn" type="button" onclick="downloadVCard()">
-              <span>Salva in rubrica</span><span>↓</span>
-            </button>
           </div>
           <div class="logistics-box">
             <svg class="ico ico-box" aria-hidden="true"><use href="#ico-treno"/></svg>
@@ -2127,6 +2117,21 @@
             <span class="eyebrow">In Auto</span>
             <h4>Parcheggi Comodi</h4>
             <p>Posti auto gratuiti e disco orario direttamente lungo Corso Garibaldi e nelle adiacenti Via Meda e Piazza Visconti.</p>
+          </div>
+          <div class="logistics-map">
+              <div class="map-embed" id="mapContainer">
+                <div id="mapConsentGate" class="map-gate">
+                  <div class="map-gate-card">
+                    <span class="map-gate-kicker">Come raggiungerci</span>
+                    <strong class="map-gate-address">Corso Giuseppe Garibaldi&nbsp;56<br>20017 Rho (MI)</strong>
+                    <a class="btn-primary-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Aria+Salon+Corso+Giuseppe+Garibaldi+56+Rho" target="_blank" rel="noopener">Apri in Google Maps <span aria-hidden="true">↗</span></a>
+                    <button type="button" class="map-gate-load" onclick="cookieChoice('all')">Mostra la mappa qui (usa cookie di Google)</button>
+                  </div>
+                </div>
+              </div>
+              <button class="vcard-download-btn" type="button" onclick="downloadVCard()">
+                <span>Salva in rubrica</span><span>↓</span>
+              </button>
           </div>
         </div>
       </div>
