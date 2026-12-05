@@ -268,7 +268,7 @@
     .blog-card-title { font-family: var(--font-serif); font-size: clamp(1.3rem, 4.5vw, 1.65rem); line-height: 1.15; font-weight: 500; margin-bottom: 0.6rem; color: var(--text-dark); }
     .blog-card-excerpt { font-size: 0.9375rem; line-height: 1.6; color: var(--text-muted); flex: 1; margin-bottom: 1.15rem; }
     .blog-card-meta { font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-dark); font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
-    .blog-card-meta::after { content: '→'; transition: transform 0.25s ease; color: var(--gold-dark); }
+    .blog-card-meta::after { content: ''; transition: transform 0.25s ease; color: var(--gold-dark); }
     .blog-card:hover .blog-card-meta::after { transform: translateX(5px); }
 
     footer { background: #0f0e0d; color: var(--text-light-muted); padding: 3.5rem 0 2rem; border-top: 1px solid rgba(255, 255, 255, 0.08); font-size: 0.8125rem; line-height: 1.8; }
@@ -373,6 +373,7 @@
       .back-to-top { bottom: 2rem; right: 2rem; width: 50px; height: 50px; }
     }
   </style>
+  <link rel="stylesheet" href="aria-a.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Salta al contenuto principale</a>
@@ -434,7 +435,6 @@
           <span class="breadcrumb-sep">·</span>
           <span>Journal</span>
         </div>
-        <div class="eyebrow" style="justify-content:center;">Journal</div>
         <h1>Consigli, guide e <em>ispirazione.</em></h1>
         <p>Il diario dell'atelier: piccole guide pratiche per prenderti cura dei tuoi capelli a casa, tra un appuntamento e l'altro.</p>
       </div>

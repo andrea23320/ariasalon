@@ -1,0 +1,57 @@
+/* =====================================================================
+   Aria Salon — stile "Proposta A" (dicembre 2026)
+   Colori presi dalla carta da parati dell'atelier, titoli semplici,
+   niente etichette in maiuscolo né frecce nei pulsanti.
+   Caricato dopo gli stili di ogni pagina.
+   ===================================================================== */
+:root {
+  --bg-cream: #F3ECE4;        /* crema rosata */
+  --bg-cream-warm: #EFE4D9;
+  --bg-card: #EADFD3;
+  --text-dark: #241B17;       /* espresso */
+  --text-muted: #5A4D45;
+  --bg-dark: #241B17;
+  --border-light: rgba(36, 27, 23, 0.10);
+  --gold: #C5A059;
+  --gold-dark: #A87932;       /* oro */
+  --rosa: #E5C7B9;            /* rosa cipria */
+  --sabbia: #D9BDA2;          /* sabbia */
+}
+html, body { background-color: var(--bg-cream); }
+.team-sec, .shop-sec, section.alt { background: var(--bg-cream) !important; }
+
+/* Titoli: niente parola evidenziata in corsivo dorato */
+.sec-title em, h1 em, h2 em, .page-hero h1 em, .cta-banner h2 em, .article-hero h1 em { font-style: normal !important; color: inherit !important; }
+
+/* Fascia della carta da parati come separatore tra i blocchi principali */
+.p-band { height: 34px; background: url(img/motivo-aria.svg) left center / 124px auto repeat-x; }
+
+/* Etichette e pulsanti in maiuscolo/minuscolo normale */
+.hero-btn, .header-book-btn, .book-submit-btn, .shop-all-btn, .reviews-cta, .gallery-ig-btn,
+.btn-primary-sm, .team-book, .vcard-download-btn, .look-cta, .cta-btn, .product-modal-add-btn,
+.cart-fab, .service-panel-bar, .service-panel-bar a, .est-metric-label, .estimator-col h4,
+.book-step-title, .team-role, .exp-item-num, .logistics-box .eyebrow, .feature-card .eyebrow,
+.feature-card a, .product-line, .shop-filter, .time-pill, .reviews-count, .review-source,
+.map-gate-kicker, .sp-kicker, .trust-item, .dock-pill, .service-card-meta, .products-count {
+  text-transform: none !important;
+  letter-spacing: 0.01em !important;
+}
+.hero-btn, .header-book-btn, .book-submit-btn, .shop-all-btn, .reviews-cta, .gallery-ig-btn,
+.btn-primary-sm, .team-book, .vcard-download-btn, .look-cta, .cta-btn, .product-modal-add-btn,
+.cart-fab, .dock-pill { font-size: 0.9375rem !important; font-weight: 600 !important; }
+.book-step-title, .estimator-col h4 { font-size: 0.9375rem !important; color: var(--text-dark) !important; font-weight: 600 !important; }
+.logistics-box .eyebrow::before, .feature-card .eyebrow::before { display: none !important; }
+.logistics-box .eyebrow, .feature-card .eyebrow, .exp-item-num, .product-line, .sp-kicker, .map-gate-kicker {
+  font-size: 0.875rem !important; font-weight: 600 !important; font-style: italic; color: var(--gold-dark) !important;
+}
+.team-role { font-size: 0.9375rem !important; font-weight: 500 !important; font-style: italic; color: var(--gold-dark) !important; }
+
+/* Team: niente scatole, le foto sono le protagoniste */
+.team-card { background: transparent !important; border: 0 !important; box-shadow: none !important; padding: 0.5rem 0.5rem 0 !important; }
+.team-card:hover { transform: none !important; box-shadow: none !important; }
+.team-avatar.has-photo { width: 150px !important; height: 150px !important; box-shadow: none !important; }
+.team-avatar.has-photo::after { border-color: rgba(168, 121, 50, 0.45) !important; }
+
+/* Calcolatore servizi più leggero */
+.estimator-box { border: 0 !important; box-shadow: none !important; background: #FBF7F2 !important; }
+.service-idx { display: none !important; }

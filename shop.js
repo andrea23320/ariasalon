@@ -357,7 +357,7 @@ var PRODUCTS = [
     '<button class="product-modal-close" id="cartClose" type="button" aria-label="Chiudi">✕</button>' +
     '<h2 class="product-modal-title">Il tuo carrello</h2><ul id="cartList"></ul>' +
     '<div class="cart-total"><span>Totale</span><span id="cartTotal"></span></div>' +
-    '<button class="product-modal-add-btn" id="cartSend" type="button"><span>Invia ordine su WhatsApp</span><span>→</span></button>' +
+    '<button class="product-modal-add-btn" id="cartSend" type="button"><span>Invia ordine su WhatsApp</span></button>' +
     '</div></div>' +
     '<div class="shop-toast" id="shopToast" role="status" aria-live="polite"></div>');
 

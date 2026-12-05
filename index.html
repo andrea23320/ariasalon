@@ -1340,6 +1340,7 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="aria-a.css">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
@@ -1469,8 +1470,7 @@
         <h1 class="hero-title-main">Il tuo parrucchiere a&nbsp;Rho</h1>
         <p class="hero-desc">Taglio, colore e schiariture sartoriali pensati intorno&nbsp;a&nbsp;te.</p>
         <a href="#prenota" class="hero-btn">
-          <span>Prenota Appuntamento</span>
-          <span>→</span>
+          <span>Prenota un appuntamento</span>
         </a>
         <a href="tel:+390299760547" class="hero-call">
           oppure chiama ora: <strong>02 99760547</strong>
@@ -1499,7 +1499,6 @@
     <section id="salone" class="manifesto">
       <div class="container manifesto-grid reveal">
         <div>
-          <div class="eyebrow">01 — Il Salone</div>
           <h2 class="sec-title" style="margin-bottom: 1.25rem;">
             Non cambiamo semplicemente i tuoi capelli. <em class="serif italic">Creiamo il modo in cui vuoi sentirti.</em>
           </h2>
@@ -1514,11 +1513,11 @@
     </section>
 
     <!-- 02 — IL TEAM -->
+    <div class="p-band" aria-hidden="true"></div>
     <section id="team" class="team-sec">
       <div class="container reveal">
-        <div class="eyebrow">02 — Il Team</div>
-        <h2 class="sec-title">Le mani e i volti <em class="serif italic">dell'atelier.</em></h2>
-        <p class="sec-desc">Un gruppo affiatato che unisce tecnica, ascolto e cura del dettaglio. Scegli con chi vuoi iniziare il tuo percorso.</p>
+        <h2 class="sec-title">Il team</h2>
+        <p class="sec-desc">Quattro persone, ognuna con il suo mestiere. Puoi scegliere con chi prenotare.</p>
 
         <div class="team-grid">
           <article class="team-card">
@@ -1528,7 +1527,6 @@
             <p class="team-bio">Guida creativa dell'atelier. Sguardo internazionale, formazione tra Francia e Inghilterra, attenzione sartoriale su ogni cliente.</p>
             <button class="team-book" type="button" onclick="goWhatsApp('Ciao Aria Salon! Vorrei prenotare un appuntamento con Vince.', 'team-vince')">
               <span>Prenota con Vince</span>
-              <span>→</span>
             </button>
           </article>
 
@@ -1538,8 +1536,7 @@
             <span class="team-role">Manager e Receptionist</span>
             <p class="team-bio">Il primo sorriso che accoglie ogni cliente. Coordina l'agenda dell'atelier con cura, precisione e gentilezza.</p>
             <button class="team-book" type="button" onclick="goWhatsApp('Ciao Aria Salon! Vorrei fissare un appuntamento.', 'team-annalisa')">
-              <span>Contatta Annalisa</span>
-              <span>→</span>
+              <span>Scrivi ad Annalisa</span>
             </button>
           </article>
 
@@ -1550,7 +1547,6 @@
             <p class="team-bio">Specialista in colore e schiariture. Dalle sue mani nascono Air Touch, balayage e tonalità su misura per ogni incarnato.</p>
             <button class="team-book" type="button" onclick="goWhatsApp('Ciao Aria Salon! Vorrei prenotare un appuntamento con Marcello per un servizio colore.', 'team-marcello')">
               <span>Prenota con Marcello</span>
-              <span>→</span>
             </button>
           </article>
 
@@ -1561,29 +1557,28 @@
             <p class="team-bio">Taglio, piega e cura personalizzata. Ascolta, interpreta e costruisce forme che valorizzano ogni tipo di capello.</p>
             <button class="team-book" type="button" onclick="goWhatsApp('Ciao Aria Salon! Vorrei prenotare un appuntamento con Lisa.', 'team-lisa')">
               <span>Prenota con Lisa</span>
-              <span>→</span>
             </button>
           </article>
         </div>
       </div>
     </section>
 
+    <div class="p-band" aria-hidden="true"></div>
     <section id="servizi">
       <div class="container reveal">
-        <div class="eyebrow">03 — Servizi & Trasparenza</div>
-        <h2 class="sec-title">Ogni servizio parte da te.</h2>
-        <p class="sec-desc">Stima in tempo reale tempi in poltrona e fascia di prezzo prima di iniziare.</p>
+        <h2 class="sec-title">Servizi e prezzi</h2>
+        <p class="sec-desc">Scegli lunghezza e obiettivo: vedi subito tempo e prezzo indicativi, prima di prenotare.</p>
 
         <div class="estimator-box">
           <div class="estimator-grid">
             <div class="estimator-col">
-              <h4>1. Lunghezza attuale dei capelli</h4>
+              <h4>1. Quanto sono lunghi i tuoi capelli?</h4>
               <div class="estimator-options" id="estLengthOpts">
                 <button class="est-btn active" type="button" onclick="selectEstLength(this, 'corti')">Corti (Sopra le spalle)</button>
                 <button class="est-btn" type="button" onclick="selectEstLength(this, 'medi')">Medi (Alle spalle)</button>
                 <button class="est-btn" type="button" onclick="selectEstLength(this, 'lunghi')">Lunghi (Oltre le spalle)</button>
               </div>
-              <h4 style="margin-top: 1.5rem;">2. Obiettivo principale</h4>
+              <h4 style="margin-top: 1.5rem;">2. Cosa vuoi fare?</h4>
               <div class="estimator-options" id="estServiceOpts">
                 <button class="est-btn active" type="button" onclick="selectEstService(this, 'airtouch')">Air Touch / Schiaritura</button>
                 <button class="est-btn" type="button" onclick="selectEstService(this, 'taglio')">Taglio + Piega</button>
@@ -1594,16 +1589,15 @@
             <div class="estimator-col">
               <div class="estimator-result">
                 <div class="est-metric-row">
-                  <span class="est-metric-label">Tempo Stimato in Poltrona</span>
+                  <span class="est-metric-label">Tempo in poltrona</span>
                   <span class="est-metric-val" id="estTimeVal">~2h 15m</span>
                 </div>
                 <div class="est-metric-row">
-                  <span class="est-metric-label">Fascia Indicativa</span>
+                  <span class="est-metric-label">Prezzo indicativo</span>
                   <span class="est-metric-val" id="estPriceVal">da 120 €</span>
                 </div>
                 <button class="book-submit-btn" type="button" style="margin-top: 0.5rem;" onclick="bookEstimatedService()">
-                  <span>Blocca disponibilità per questa stima</span>
-                  <span>→</span>
+                  <span>Prenota questo servizio</span>
                 </button>
               </div>
               <small style="color: var(--text-muted); font-size: 0.8125rem; display: block; margin-top: 0.75rem; line-height: 1.4;">
@@ -1625,7 +1619,7 @@
                 <p class="service-panel-desc">Forma, proporzioni e rispetto dei volumi naturali per valorizzare il viso.</p>
                 <div class="service-panel-bar">
                   <span>Da € 40 · 45 min</span>
-                  <a href="#prenota" onclick="setQuickService('Taglio Sartoriale (40 €)')">Scegli per WhatsApp →</a>
+                  <a href="#prenota" onclick="setQuickService('Taglio Sartoriale (40 €)')">Prenota su WhatsApp</a>
                 </div>
               </div>
             </div>
@@ -1639,7 +1633,7 @@
                 <p class="service-panel-desc">Sfumature graduate senza stacchi netti che ricrescono dolcemente nel tempo.</p>
                 <div class="service-panel-bar">
                   <span>Da € 90 · 150 min</span>
-                  <a href="#prenota" onclick="setQuickService('Air Touch / Balayage (da 90 €)')">Scegli per WhatsApp →</a>
+                  <a href="#prenota" onclick="setQuickService('Air Touch / Balayage (da 90 €)')">Prenota su WhatsApp</a>
                 </div>
               </div>
             </div>
@@ -1653,7 +1647,7 @@
                 <p class="service-panel-desc">Definizione a lunga tenuta con termoprotettori vegetali e lucidatura a specchio.</p>
                 <div class="service-panel-bar">
                   <span>Da € 25 · 35 min</span>
-                  <a href="#prenota" onclick="setQuickService('Piega & Styling (da 25 €)')">Scegli per WhatsApp →</a>
+                  <a href="#prenota" onclick="setQuickService('Piega & Styling (da 25 €)')">Prenota su WhatsApp</a>
                 </div>
               </div>
             </div>
@@ -1667,7 +1661,7 @@
                 <p class="service-panel-desc">Rigenerazione profonda della fibra per steli disidratati, spenti o decolorati.</p>
                 <div class="service-panel-bar">
                   <span>Da € 40 · 40 min</span>
-                  <a href="#prenota" onclick="setQuickService('Ricostruzione Gold20 (40 €)')">Scegli per WhatsApp →</a>
+                  <a href="#prenota" onclick="setQuickService('Ricostruzione Gold20 (40 €)')">Prenota su WhatsApp</a>
                 </div>
               </div>
             </div>
@@ -1690,8 +1684,7 @@
     <section id="look" class="look-sec">
       <div class="container look-split reveal">
         <div>
-          <div class="eyebrow" style="color: var(--gold);">04 — Signature Experience</div>
-          <h2 class="sec-title" style="color: #FFF;">Find your <em class="serif italic">look.</em></h2>
+          <h2 class="sec-title" style="color: #FFF;">Trova il tuo stile</h2>
           <p style="font-size: 0.9375rem; color: var(--text-light-muted); line-height: 1.6;">
             Scegli il mood che ti rappresenta. Nessun algoritmo: solo le tue sensazioni e una consulenza d'immagine su misura con i nostri stylist in atelier.
           </p>
@@ -1701,7 +1694,7 @@
             <button class="look-pill" type="button" onclick="switchMood('Elegant', 'Lucentezza classica e morbidezza senza tempo.', 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80', this)"><span>Elegant</span><span>03</span></button>
             <button class="look-pill" type="button" onclick="switchMood('Natural', 'Movimento libero, sfumature baciate dal sole.', 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=1000&q=80', this)"><span>Natural</span><span>04</span></button>
           </div>
-          <a href="#prenota" id="moodActionBtn" class="look-cta"><span>Richiedi questo Mood su WhatsApp</span><span>→</span></a>
+          <a href="#prenota" id="moodActionBtn" class="look-cta"><span>Chiedi questo stile su WhatsApp</span></a>
         </div>
         <div>
           <div class="look-stage">
@@ -1717,31 +1710,30 @@
 
     <section id="esperienza">
       <div class="container reveal">
-        <div class="eyebrow">05 — L'Esperienza</div>
-        <h2 class="sec-title">Più di un <em class="serif italic">appuntamento.</em></h2>
+        <h2 class="sec-title">Com'è un appuntamento da noi</h2>
         <p class="sec-desc">Dal momento in cui entri in Corso Garibaldi 56, tutto è pensato per farti rallentare.</p>
         <div class="exp-track">
           <div class="exp-item">
             <div class="exp-icon"><svg class="ico" aria-hidden="true"><use href="#ico-accoglienza"/></svg></div>
-            <span class="exp-item-num">01 — ACCOGLIENZA</span>
+            <span class="exp-item-num">1. Accoglienza</span>
             <h3>Ingresso</h3>
             <p>Un momento per staccare dal ritmo quotidiano e respirare l'atmosfera del nostro atelier.</p>
           </div>
           <div class="exp-item">
             <div class="exp-icon"><svg class="ico" aria-hidden="true"><use href="#ico-consulenza"/></svg></div>
-            <span class="exp-item-num">02 — DIAGNOSI</span>
+            <span class="exp-item-num">2. Diagnosi</span>
             <h3>Consulenza</h3>
             <p>Prima delle forbici: diagnosi della struttura del capello e studio morfologico del viso.</p>
           </div>
           <div class="exp-item">
             <div class="exp-icon"><svg class="ico" aria-hidden="true"><use href="#ico-hairspa"/></svg></div>
-            <span class="exp-item-num">03 — HAIR SPA</span>
+            <span class="exp-item-num">3. Hair spa</span>
             <h3>Lavaggio & Cura</h3>
             <p>Detersione botanica, trattamento protettivo e massaggio distensivo.</p>
           </div>
           <div class="exp-item">
             <div class="exp-icon"><svg class="ico" aria-hidden="true"><use href="#ico-risultato"/></svg></div>
-            <span class="exp-item-num">04 — FINISH</span>
+            <span class="exp-item-num">4. Finish</span>
             <h3>Risultato</h3>
             <p>Asciugatura sartoriale e lucentezza naturale che senti subito tua.</p>
           </div>
@@ -1751,8 +1743,7 @@
 
     <section id="trasformazioni">
       <div class="container reveal">
-        <div class="eyebrow">06 — Prima e Dopo</div>
-        <h2 class="sec-title">Il risultato parla da sé.</h2>
+        <h2 class="sec-title">Prima e dopo</h2>
         <p class="sec-desc">Trascina per osservare il passaggio dal colore piatto a una schiaritura Air Touch fluida.</p>
         <div class="slider-box" id="touchSlider">
           <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1400&q=85" alt="Risultato finale" loading="lazy" decoding="async">
@@ -1769,12 +1760,12 @@
     </section>
 
     <!-- 07 — GALLERY LAVORI -->
+    <div class="p-band" aria-hidden="true"></div>
     <section id="lavori" class="gallery-sec">
       <div class="container reveal">
         <div class="gallery-intro">
           <div>
-            <div class="eyebrow">07 — I Nostri Lavori</div>
-            <h2 class="sec-title" style="margin-bottom: 0.75rem;">Ogni cliente, <em class="serif italic">un'opera.</em></h2>
+            <h2 class="sec-title" style="margin-bottom: 0.75rem;">I nostri lavori</h2>
             <p class="sec-desc" style="margin-bottom: 0;">Una selezione di tagli, colori e trattamenti realizzati nel nostro atelier a Rho.</p>
           </div>
         </div>
@@ -1834,7 +1825,6 @@
               <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
             </svg>
             <span>Seguici su Instagram</span>
-            <span>→</span>
           </a>
         </div>
       </div>
@@ -1853,8 +1843,7 @@
       <div class="container reveal">
         <div class="reviews-header">
           <div>
-            <div class="eyebrow">08 — Dicono di noi</div>
-            <h2 class="sec-title" style="margin-bottom: 0.75rem;">Le voci dei nostri <em class="serif italic">clienti.</em></h2>
+            <h2 class="sec-title" style="margin-bottom: 0.75rem;">Cosa dicono le clienti</h2>
             <p class="sec-desc" style="margin-bottom: 0;">Recensioni verificate direttamente dal profilo Google di Aria Salon Rho.</p>
           </div>
           <a class="reviews-aggregate"
@@ -1964,7 +1953,6 @@
              href="https://www.google.com/search?q=Aria+Salon+Rho+recensioni"
              target="_blank" rel="noopener">
             <span>Leggi tutte le recensioni su Google</span>
-            <span>→</span>
           </a>
         </div>
       </div>
@@ -1972,8 +1960,7 @@
 
     <section id="cura">
       <div class="container reveal">
-        <div class="eyebrow">09 — Filosofia & Regali</div>
-        <h2 class="sec-title">La bellezza continua dopo il salone.</h2>
+        <h2 class="sec-title">Dopo il salone</h2>
         <p class="sec-desc">I nostri consigli per mantenere la lucentezza nel tempo e l'opzione regalo su misura.</p>
         <div class="features-grid">
           <div class="feature-card">
@@ -1984,40 +1971,39 @@
             <a href="https://wa.me/390299760547?text=Ciao%20Aria%20Salon%2C%20vorrei%20informazioni%20sui%20prodotti%20Roverhair%20per%20la%20cura%20a%20casa."
                onclick="event.preventDefault(); goWhatsApp('Ciao Aria Salon, vorrei informazioni sui prodotti Roverhair per la cura a casa.', 'cura-roverhair');"
                target="_blank" rel="noopener"
-               style="color: var(--gold-dark); font-weight: 700; text-transform: uppercase; font-size: 0.8125rem; letter-spacing: 0.12em; text-decoration: none;">Richiedi consigli prodotto →</a>
+               style="color: var(--gold-dark); font-weight: 700; text-transform: uppercase; font-size: 0.8125rem; letter-spacing: 0.12em; text-decoration: none;">Chiedi un consiglio sui prodotti</a>
           </div>
           <div class="feature-card">
             <svg class="ico ico-box" aria-hidden="true"><use href="#ico-regalo"/></svg>
-            <span class="eyebrow">Special Gift</span>
+            <span class="eyebrow">Voucher regalo</span>
             <h3>Regala un'Esperienza</h3>
             <p>Desideri donare un cambio look, una seduta Air Touch o un rituale rigenerante Gold20 a una persona speciale? Prepariamo un voucher regalo elegante ritirabile in atelier o inviabile in digitale.</p>
             <a href="https://wa.me/390299760547?text=Ciao%20Aria%20Salon%2C%20vorrei%20regalare%20un%20voucher%20esperienza%20ad%20una%20persona%20speciale.%20Come%20funziona%3F"
                onclick="event.preventDefault(); goWhatsApp('Ciao Aria Salon, vorrei regalare un voucher esperienza ad una persona speciale. Come funziona?', 'voucher-regalo');"
                target="_blank" rel="noopener"
-               style="color: var(--gold-dark); font-weight: 700; text-transform: uppercase; font-size: 0.8125rem; letter-spacing: 0.12em; text-decoration: none;">Richiedi un Voucher Regalo →</a>
+               style="color: var(--gold-dark); font-weight: 700; text-transform: uppercase; font-size: 0.8125rem; letter-spacing: 0.12em; text-decoration: none;">Chiedi un voucher regalo</a>
           </div>
         </div>
       </div>
     </section>
 
     <!-- 10 — BOUTIQUE PRODOTTI ROVERHAIR -->
+    <div class="p-band" aria-hidden="true"></div>
     <section id="prodotti" class="shop-sec">
       <div class="container reveal">
-        <div class="eyebrow">10 — Boutique Home Care</div>
-        <h2 class="sec-title">Acquista i prodotti <em class="serif italic">Roverhair.</em></h2>
+        <h2 class="sec-title">I prodotti Roverhair</h2>
         <p class="sec-desc">Linee professionali <strong>Gaudium Rituals</strong>, <strong>Authentic</strong>, <strong>Curl On</strong>, <strong>Blonder</strong>, <strong>pH Saver</strong> e <strong>Smoother</strong>. Ecco alcuni dei preferiti dalle nostre clienti: aggiungili al carrello, invia l'ordine su WhatsApp e ritirali in atelier a Rho.</p>
 
         <div class="featured-scroller" id="featuredProducts" aria-label="Prodotti in evidenza"></div>
         <div class="shop-all-wrap">
-          <a href="prodotti.html" class="shop-all-btn">Vedi tutti i prodotti <span aria-hidden="true">→</span></a>
+          <a href="prodotti.html" class="shop-all-btn">Vedi tutti i prodotti</a>
         </div>
       </div>
     </section>
 
     <section id="faq">
       <div class="container reveal">
-        <div class="eyebrow">11 — Domande Frequenti</div>
-        <h2 class="sec-title">Dettagli Utili</h2>
+        <h2 class="sec-title">Domande frequenti</h2>
         <p class="sec-desc">Tutto quello che è utile sapere prima di accomodarti in salone.</p>
         <div class="faq-mini-list">
           <div class="faq-mini-item">
@@ -2036,11 +2022,11 @@
       </div>
     </section>
 
+    <div class="p-band" aria-hidden="true"></div>
     <section id="prenota">
       <div class="container reveal">
-        <div class="eyebrow">12 — Prenota Subito</div>
-        <h2 class="sec-title">Fissa la tua poltrona.</h2>
-        <p class="sec-desc">Scegli il servizio e componi la richiesta direttamente per WhatsApp.</p>
+        <h2 class="sec-title">Prenota un appuntamento</h2>
+        <p class="sec-desc">Scegli servizio, stylist e orario: prepariamo noi il messaggio WhatsApp da inviare.</p>
         <div class="book-card">
           <div class="book-card-grid">
             <div>
@@ -2095,7 +2081,7 @@
                 <div class="time-pill" onclick="pickTimeSlot(this, 'Serale Giovedì (fino alle 20:00)')">Serale Giovedì</div>
               </div>
               
-              <label for="clientName" class="book-step-title">4. Il tuo Nome</label>
+              <label for="clientName" class="book-step-title">4. Il tuo nome</label>
               <input type="text" id="clientName" placeholder="Es. Maria Rossi" style="width: 100%; padding: 0.85rem 1rem; background: var(--bg-cream); border: 1px solid var(--border-light); border-radius: 2px; font-family: inherit; font-size: 0.9375rem; margin-bottom: 0.4rem; outline: none; transition: border-color 0.2s;" oninput="document.getElementById('nameError').style.display='none'; this.style.borderColor='var(--border-light)'">
               <small id="nameError" style="display: none; color: #B3261E; font-size: 0.8125rem; margin-bottom: 1.2rem; font-weight: 500;">Inserisci il tuo nome per preparare il messaggio WhatsApp.</small>
               <div style="margin-bottom: 1rem;"></div>
@@ -2105,7 +2091,7 @@
               </div>
 
               <button class="book-submit-btn" type="button" onclick="launchWhatsApp()">
-                <span>Invia Richiesta su WhatsApp</span><span>→</span>
+                <span>Invia richiesta su WhatsApp</span>
               </button>
             </div>
           </div>
@@ -2127,7 +2113,7 @@
               </div>
             </div>
             <button class="vcard-download-btn" type="button" onclick="downloadVCard()">
-              <span>Salva in Rubrica</span><span>↓</span>
+              <span>Salva in rubrica</span><span>↓</span>
             </button>
           </div>
           <div class="logistics-box">
