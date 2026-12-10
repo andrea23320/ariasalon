@@ -595,7 +595,7 @@
         <div class="footer-contacts">
           <a href="tel:+390299760547">Tel. 02 99760547</a>
           <a href="https://wa.me/390299760547" target="_blank" rel="noopener">WhatsApp</a>
-          <span>Mar, Mer, Ven, Sab <span style="white-space:nowrap">09:00–18:00</span> · Gio <span style="white-space:nowrap">11:00–20:00</span></span>
+          <span>Mar, Mer, Ven, Sab <span style="white-space:nowrap">09:00–18:00</span> · Gio <span style="white-space:nowrap">11:00–20:00</span> con aperitivo</span>
           <span>Corso Giuseppe Garibaldi 56, Rho (MI)</span>
         </div>
         <div class="footer-copy">
@@ -679,11 +679,11 @@
         let isOpen = false, statusString = '';
         if (day === 0 || day === 1) { statusString = 'Chiuso · Riapre Mar 09:00'; }
         else if (day === 4) {
-          if (timeVal >= 11 && timeVal < 20) { isOpen = true; statusString = 'Aperto fino alle 20:00'; }
-          else { statusString = timeVal < 11 ? 'Apre oggi alle 11:00' : 'Chiuso · Riapre Ven 09:00'; }
+          if (timeVal >= 11 && timeVal < 20) { isOpen = true; statusString = 'Aperto fino alle 20:00 · aperitivo'; }
+          else { statusString = timeVal < 11 ? 'Apre alle 11:00 · aperitivo la sera' : 'Chiuso · Riapre Ven 09:00'; }
         } else {
           if (timeVal >= 9 && timeVal < 18) { isOpen = true; statusString = 'Aperto fino alle 18:00'; }
-          else { statusString = timeVal < 9 ? 'Apre oggi alle 09:00' : (day === 6 ? 'Chiuso · Riapre Mar 09:00' : 'Chiuso · Riapre domani 09:00'); }
+          else { statusString = timeVal < 9 ? 'Apre oggi alle 09:00' : (day === 6 ? 'Chiuso · Riapre Mar 09:00' : (day === 3 ? 'Chiuso · Riapre domani alle 11:00' : 'Chiuso · Riapre domani 09:00')); }
         }
         if (isOpen) dot.classList.add('open');
         text.innerText = statusString;
