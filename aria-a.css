@@ -90,3 +90,18 @@ footer { background: var(--bg-dark) !important; border-top: 0 !important; }
 
 /* Le dimensioni nelle immagini servono solo a riservare lo spazio: le proporzioni restano quelle vere */
 :where(img) { height: auto; }
+
+/* Foto: il ritaglio tiene in vista viso e capelli (punto focale per ogni foto) */
+img[src$="vince-ritratto.jpg"] { object-position: 50% 12%; }
+img[src$="gallery-01.jpg"] { object-position: 50% 35%; }
+img[src$="gallery-02.jpg"] { object-position: 50% 30%; }
+img[src$="gallery-03.jpg"] { object-position: 50% 30%; }
+img[src$="gallery-04.jpg"] { object-position: 50% 35%; }
+img[src$="gallery-05.jpg"] { object-position: 50% 25%; }
+img[src$="gallery-06.jpg"] { object-position: 50% 15%; }
+img[src$="gallery-07.jpg"] { object-position: 50% 30%; }
+img[src$="gallery-08.jpg"] { object-position: 50% 20%; }
+img[src$="gallery-09.jpg"] { object-position: 50% 22%; }
+/* Riquadri meno schiacciati: servizi su telefono e card del Journal */
+.service-panel-img { height: auto !important; aspect-ratio: 1 / 1; }
+.blog-card-img-wrap { aspect-ratio: 1 / 1 !important; }
