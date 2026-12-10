@@ -118,3 +118,14 @@ img[src$="gallery-09.jpg"] { object-position: 50% 22%; }
 .gallery-item.hidden { display: none !important; }
 .gallery-item img { height: auto !important; object-fit: contain !important; }
 @media (min-width: 768px) { .gallery-grid { columns: 3; column-gap: 1rem; } .gallery-item { margin-bottom: 1rem; } }
+
+/* Prenotazione su telefono: descrizione sotto il nome, niente sovrapposizioni */
+@media (max-width: 767px) {
+  .book-opt { display: grid !important; grid-template-columns: auto 1fr; column-gap: 0.85rem; row-gap: 0.15rem; align-items: center; justify-content: stretch; }
+  .book-opt .opt-left { display: contents; }
+  .book-opt .opt-avatar, .book-opt .opt-stack { grid-row: 1 / span 2; grid-column: 1; }
+  .book-opt strong { grid-column: 2; line-height: 1.15; }
+  .book-opt small { grid-column: 2; text-align: left !important; line-height: 1.35; }
+  .book-opt > strong:first-child { grid-column: 1 / -1; }
+  .book-opt > strong:first-child + small { grid-column: 1 / -1; }
+}
