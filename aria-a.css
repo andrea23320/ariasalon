@@ -129,3 +129,79 @@ img[src$="gallery-09.jpg"] { object-position: 50% 22%; }
   .book-opt > strong:first-child { grid-column: 1 / -1; }
   .book-opt > strong:first-child + small { grid-column: 1 / -1; }
 }
+
+/* =====================================================================
+   TEMA SCURO (attivato da tema.js con data-theme="dark" su <html>)
+   ===================================================================== */
+.theme-toggle { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border-light); background: transparent; color: var(--text-dark);
+  display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; flex-shrink: 0; transition: background 0.2s, border-color 0.2s; }
+.theme-toggle:hover { border-color: var(--gold-dark); }
+.theme-toggle svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.theme-toggle .ico-sun { display: none; }
+[data-theme="dark"] .theme-toggle .ico-sun { display: block; }
+[data-theme="dark"] .theme-toggle .ico-moon { display: none; }
+@media (max-width: 767px) { .theme-toggle { width: 44px; height: 44px; } }
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-cream: #1A1411;
+  --bg-cream-warm: #211915;
+  --bg-card: #2A201B;
+  --text-dark: #F3ECE4;
+  --text-muted: #C9BCAF;
+  --bg-dark: #120D0B;
+  --border-light: rgba(243, 236, 228, 0.12);
+  --gold: #D4AE6A;
+  --gold-dark: #D4AE6A;
+  --shadow-soft: 0 12px 32px -8px rgba(0, 0, 0, 0.5);
+  --shadow-hover: 0 20px 40px -12px rgba(0, 0, 0, 0.6);
+}
+[data-theme="dark"] body { background-color: var(--bg-cream); color: var(--text-dark); }
+
+/* --- Tema scuro: superfici --- */
+[data-theme="dark"] #siteHeader, [data-theme="dark"] body > header { background: rgba(26, 20, 17, 0.88) !important; border-bottom-color: var(--border-light) !important; }
+[data-theme="dark"] .trust-bar, [data-theme="dark"] .estimator-box, [data-theme="dark"] .exp-icon, [data-theme="dark"] .reviews-aggregate,
+[data-theme="dark"] .feature-card, [data-theme="dark"] .faq-mini-item, [data-theme="dark"] .book-card, [data-theme="dark"] .logistics-card,
+[data-theme="dark"] .blog-grid, [data-theme="dark"] .product-modal-details, [data-theme="dark"] .salon-status-badge, [data-theme="dark"] .drawer,
+[data-theme="dark"] .cart-panel, [data-theme="dark"] .product-modal, [data-theme="dark"] .policy-modal-box, [data-theme="dark"] .service-card,
+[data-theme="dark"] .blog-card, [data-theme="dark"] .product-card, [data-theme="dark"] section.alt, [data-theme="dark"] .team-sec, [data-theme="dark"] .shop-sec {
+  background: var(--bg-cream-warm) !important; border-color: var(--border-light) !important; color: var(--text-dark);
+}
+[data-theme="dark"] .estimator-box, [data-theme="dark"] .book-card, [data-theme="dark"] .logistics-card, [data-theme="dark"] .blog-grid { background: #211915 !important; }
+[data-theme="dark"] .team-sec, [data-theme="dark"] .shop-sec, [data-theme="dark"] section.alt { background: var(--bg-cream) !important; }
+[data-theme="dark"] .map-gate-card { background: rgba(26, 20, 17, 0.94) !important; }
+[data-theme="dark"] .gallery-item { background: #2A201B !important; }
+[data-theme="dark"] .product-thumb, [data-theme="dark"] .product-modal-img { background: #FFFFFF !important; }
+[data-theme="dark"] .book-opt, [data-theme="dark"] .est-btn, [data-theme="dark"] .time-pill, [data-theme="dark"] .shop-filter, [data-theme="dark"] .filter-btn,
+[data-theme="dark"] .gallery-filter, [data-theme="dark"] .stylist-preview, [data-theme="dark"] .est-result, [data-theme="dark"] .booking-recap,
+[data-theme="dark"] input, [data-theme="dark"] textarea, [data-theme="dark"] .product-modal-qty button, [data-theme="dark"] #pmMinus, [data-theme="dark"] #pmPlus {
+  background: #2A201B !important; color: var(--text-dark) !important; border-color: var(--border-light) !important;
+}
+
+/* --- Tema scuro: pulsanti principali e scelte attive in oro --- */
+[data-theme="dark"] .hero-btn, [data-theme="dark"] .header-book-btn, [data-theme="dark"] .book-submit-btn, [data-theme="dark"] .shop-all-btn,
+[data-theme="dark"] .reviews-cta, [data-theme="dark"] .gallery-ig-btn, [data-theme="dark"] .btn-primary-sm, [data-theme="dark"] .product-modal-add-btn,
+[data-theme="dark"] .service-card-cta, [data-theme="dark"] .look-cta, [data-theme="dark"] .cta-btn:not(.cta-btn-ghost), [data-theme="dark"] .product-add-btn, [data-theme="dark"] .back-to-top,
+[data-theme="dark"] .service-arrow, [data-theme="dark"] .est-btn.active, [data-theme="dark"] .time-pill.selected, [data-theme="dark"] .gallery-filter.active,
+[data-theme="dark"] .shop-filter.active, [data-theme="dark"] .filter-btn.active, [data-theme="dark"] .giovedi-btn, [data-theme="dark"] .cart-fab {
+  background: #D4AE6A !important; color: #1A1411 !important; border-color: #D4AE6A !important;
+}
+[data-theme="dark"] .hero-btn *, [data-theme="dark"] .header-book-btn *, [data-theme="dark"] .book-submit-btn *, [data-theme="dark"] .product-modal-add-btn *,
+[data-theme="dark"] .est-btn.active *, [data-theme="dark"] .service-card-cta * { color: #1A1411 !important; }
+[data-theme="dark"] .hero-btn:hover, [data-theme="dark"] .header-book-btn:hover, [data-theme="dark"] .book-submit-btn:hover, [data-theme="dark"] .shop-all-btn:hover,
+[data-theme="dark"] .product-modal-add-btn:hover, [data-theme="dark"] .service-card-cta:hover, [data-theme="dark"] .btn-primary-sm:hover { background: #E2C07E !important; }
+[data-theme="dark"] .book-opt.selected { background: #120D0B !important; border-color: #D4AE6A !important; color: #F3ECE4 !important; }
+[data-theme="dark"] .team-book, [data-theme="dark"] .vcard-download-btn, [data-theme="dark"] .cta-btn-ghost { border-color: var(--text-dark) !important; color: var(--text-dark) !important; background: transparent !important; }
+[data-theme="dark"] .team-book:hover, [data-theme="dark"] .vcard-download-btn:hover { background: var(--text-dark) !important; color: #1A1411 !important; }
+
+/* --- Tema scuro: prima schermata e motivo della carta da parati attenuato --- */
+[data-theme="dark"] .hero { background: radial-gradient(ellipse at 50% 35%, #2A201B 0%, #1A1411 60%, #140F0D 100%) !important; }
+[data-theme="dark"] .hero::before { opacity: 0.6; }
+[data-theme="dark"] .hero-motif { opacity: 0.07 !important; }
+[data-theme="dark"] .p-band, [data-theme="dark"] .motif-band { opacity: 0.35; }
+[data-theme="dark"] .map-gate { background-blend-mode: multiply; background-color: #3A2C25; }
+[data-theme="dark"] .page-hero, [data-theme="dark"] .article-hero { background: var(--bg-cream) !important; }
+[data-theme="dark"] .page-hero::before { opacity: 0.4; }
+[data-theme="dark"] .ico { filter: brightness(1.15); }
+[data-theme="dark"] .footer-svg-logo, [data-theme="dark"] .header-svg-logo { filter: brightness(1.1); }
+[data-theme="dark"] .look-pill.active, [data-theme="dark"] .look-pill.active * { color: #1A1411 !important; }
