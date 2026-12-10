@@ -102,6 +102,19 @@ img[src$="gallery-06.jpg"] { object-position: 50% 15%; }
 img[src$="gallery-07.jpg"] { object-position: 50% 30%; }
 img[src$="gallery-08.jpg"] { object-position: 50% 20%; }
 img[src$="gallery-09.jpg"] { object-position: 50% 22%; }
-/* Riquadri meno schiacciati: servizi su telefono e card del Journal */
-.service-panel-img { height: auto !important; aspect-ratio: 1 / 1; }
-.blog-card-img-wrap { aspect-ratio: 1 / 1 !important; }
+/* Foto intere: nessun ritaglio, ogni foto con le sue proporzioni */
+.service-panel-img, .manifesto-img, .blog-card-img, .services-desktop-preview img {
+  height: auto !important; aspect-ratio: auto !important; object-fit: contain !important;
+}
+.blog-card-img-wrap { aspect-ratio: auto !important; }
+.blog-card:hover .blog-card-img { transform: none !important; }
+.services-desktop-preview { height: auto !important; }
+/* Trova il tuo stile: cornice con le proporzioni delle foto, foto sempre intera */
+.look-stage { aspect-ratio: 3 / 4 !important; background: #1A1411 !important; }
+.look-stage-img { object-fit: contain !important; }
+/* Galleria lavori a colonne: ogni foto intera */
+.gallery-grid { display: block !important; columns: 2; column-gap: 0.75rem; }
+.gallery-item { display: block !important; width: 100%; aspect-ratio: auto !important; break-inside: avoid; margin: 0 0 0.75rem; }
+.gallery-item.hidden { display: none !important; }
+.gallery-item img { height: auto !important; object-fit: contain !important; }
+@media (min-width: 768px) { .gallery-grid { columns: 3; column-gap: 1rem; } .gallery-item { margin-bottom: 1rem; } }
