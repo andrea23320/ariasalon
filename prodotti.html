@@ -16,19 +16,17 @@
   <link rel="apple-touch-icon" href="icon.svg">
   <link rel="mask-icon" href="icon.svg" color="#C5A059">
   <link rel="dns-prefetch" href="https://wa.me">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fonts.css">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Prodotti Roverhair | Aria Salon Rho">
   <meta property="og:description" content="Prodotti professionali Roverhair: ordina su WhatsApp e ritira in atelier a Rho.">
   <meta property="og:url" content="https://andrea23320.github.io/ariasalon/prodotti.html">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:image" content="https://andrea23320.github.io/ariasalon/img/og-aria.jpg">
   <meta property="og:locale" content="it_IT">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Prodotti Roverhair | Aria Salon Rho">
   <meta name="twitter:description" content="Prodotti professionali Roverhair: ordina su WhatsApp e ritira in atelier a Rho.">
-  <meta name="twitter:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80">
+  <meta name="twitter:image" content="https://andrea23320.github.io/ariasalon/img/og-aria.jpg">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='240 215 360 165'><g fill='%23C5A059'><path d='M 254.89 321.33 L 250.37 321.33 L 342.62 224.57 L 346.01 224.57 L 346.01 321.61 L 342.91 321.61 L 342.91 230.01 Z'/><path d='M 416.08 296.16 L 415.8 296.16 C 414.1 296.43 412.39 296.72 410.64 297.04 C 408.9 297.36 407.13 297.52 405.35 297.52 L 405.35 294.25 C 411.28 293.89 416.67 292.44 421.52 289.9 C 426.37 287.36 430.3 284.04 433.32 279.96 C 436.33 275.88 438.24 271.23 439.04 266.01 C 439.84 260.79 439.2 255.37 437.13 249.75 C 435.25 244.94 432.31 240.74 428.3 237.16 C 424.3 233.57 419.76 231.1 414.67 229.74 L 378.64 228.65 L 378.64 321.33 L 374.97 321.33 L 374.97 225.11 L 407.04 225.11 C 410.71 225.11 414.36 225.77 417.99 227.08 C 421.61 228.4 424.84 230.1 427.66 232.19 C 431.9 235.18 435.27 238.83 437.77 243.14 C 440.26 247.45 441.82 251.99 442.43 256.75 C 443.04 261.52 442.69 266.3 441.37 271.11 C 440.05 275.92 437.7 280.28 434.3 284.18 C 432.33 286.54 430.12 288.56 427.66 290.24 C 425.21 291.92 422.58 293.44 419.76 294.8 L 419.76 295.07 L 440.24 321.33 L 436 321.33 Z'/><path d='M 473.44 321.34 L 470.05 321.34 L 470.05 224.3 L 473.44 224.3 Z'/><path d='M 500.28 321.33 L 495.76 321.33 L 588.01 224.57 L 591.4 224.57 L 591.4 321.61 L 588.29 321.61 L 588.29 230.01 Z'/></g></svg>">
 
   <script type="application/ld+json">
@@ -499,9 +497,9 @@
       <li><a href="index.html#team">Team</a></li>
       <li><a href="servizi.html">Servizi</a></li>
       <li><a href="prodotti.html" class="active">Prodotti</a></li>
-      <li><a href="blog.html">Journal</a></li>
       <li><a href="index.html#lavori">Lavori</a></li>
-      <li><a href="index.html#prenota">Prenota</a></li>
+      <li><a href="index.html#recensioni">Recensioni</a></li>
+      <li><a href="blog.html">Journal</a></li>
     </ul>
     <div class="header-actions">
       <div class="salon-status-badge" id="salonLiveBadge">
@@ -516,15 +514,15 @@
   <div class="drawer" id="siteDrawer" role="dialog" aria-modal="true" aria-label="Menu">
     <button class="drawer-close" id="closeMenuBtn" type="button">Chiudi ✕</button>
     <nav class="drawer-nav">
-      <a href="index.html#salone" class="drawer-link">01 — Il Salone</a>
-      <a href="index.html#team" class="drawer-link">02 — Il Team</a>
-      <a href="servizi.html" class="drawer-link">03 — Servizi & Listino</a>
-      <a href="prodotti.html" class="drawer-link">— Prodotti Roverhair</a>
-      <a href="blog.html" class="drawer-link">04 — Journal</a>
-      <a href="index.html#lavori" class="drawer-link">05 — I Nostri Lavori</a>
-      <a href="index.html#recensioni" class="drawer-link">06 — Recensioni</a>
-      <a href="index.html#faq" class="drawer-link">07 — FAQ</a>
-      <a href="index.html#prenota" class="drawer-link">08 — Prenota su WhatsApp</a>
+      <a href="index.html#salone" class="drawer-link">Il salone</a>
+      <a href="index.html#team" class="drawer-link">Il team</a>
+      <a href="servizi.html" class="drawer-link">Servizi e prezzi</a>
+      <a href="prodotti.html" class="drawer-link">Prodotti</a>
+      <a href="index.html#lavori" class="drawer-link">I nostri lavori</a>
+      <a href="index.html#recensioni" class="drawer-link">Recensioni</a>
+      <a href="blog.html" class="drawer-link">Journal</a>
+      <a href="index.html#faq" class="drawer-link">Domande frequenti</a>
+      <a href="index.html#prenota" class="drawer-link">Prenota su WhatsApp</a>
     </nav>
     <div class="drawer-info">
       <strong>Aria Salon Rho</strong><br>
@@ -589,10 +587,16 @@
         </svg>
         <div class="footer-links">
           <a href="index.html">Home</a>
-          <a href="index.html#team">Team</a>
           <a href="servizi.html">Servizi</a>
+          <a href="prodotti.html">Prodotti</a>
           <a href="blog.html">Journal</a>
           <a href="index.html#prenota">Prenota</a>
+        </div>
+        <div class="footer-contacts">
+          <a href="tel:+390299760547">Tel. 02 99760547</a>
+          <a href="https://wa.me/390299760547" target="_blank" rel="noopener">WhatsApp</a>
+          <span>Mar, Mer, Ven, Sab <span style="white-space:nowrap">09:00–18:00</span> · Gio <span style="white-space:nowrap">11:00–20:00</span></span>
+          <span>Corso Giuseppe Garibaldi 56, Rho (MI)</span>
         </div>
         <div class="footer-copy">
           © 2026 Aria Salon Milano · Corso Giuseppe Garibaldi 56, Rho (MI)
@@ -617,7 +621,7 @@
   <div class="cookie-banner" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Informativa cookie">
     <div class="cookie-inner">
       <p class="cookie-text">
-        Questo sito utilizza cookie tecnici necessari al funzionamento e cookie di terze parti (Google Fonts, Unsplash, Google Maps) per migliorare l'esperienza. Puoi accettare tutti i cookie o solo quelli necessari.
+        Questo sito utilizza cookie tecnici necessari al funzionamento e l'unico servizio esterno è Google Maps, che si carica solo se lo accetti. Puoi accettare tutti i cookie o solo quelli necessari.
         <a href="#privacy" onclick="openPolicy('privacy'); return false;">Privacy Policy</a> ·
         <a href="#cookie" onclick="openPolicy('cookie'); return false;">Cookie Policy</a>
       </p>
@@ -754,7 +758,7 @@
         '<h3>6. Diritti dell\'interessato</h3>',
         '<p>È possibile richiedere accesso, rettifica, cancellazione, limitazione o portabilità dei dati (Artt. 15-22 GDPR).</p>',
         '<h3>7. Trasferimento a terzi</h3>',
-        '<p>I dati non vengono ceduti a terzi. Il sito si appoggia a GitHub Pages, Google Fonts, Unsplash e Google Maps.</p>'
+        '<p>I dati non vengono ceduti a terzi. Il sito è ospitato su GitHub Pages; font e immagini sono serviti dal sito stesso. Google Maps viene caricata solo previo consenso.</p>'
       ],
       cookie: [
         '<h3>1. Cosa sono i cookie</h3>',
@@ -763,7 +767,7 @@
         '<p><strong>Cookie tecnici necessari:</strong></p>',
         '<ul><li><code>aria_cookie_consent</code> — memorizza la tua scelta (durata: 12 mesi).</li><li><code>aria_cookie_date</code> — data del consenso.</li></ul>',
         '<p><strong>Cookie di terze parti (solo previo consenso):</strong></p>',
-        '<ul><li>Google Fonts — font tipografici.</li><li>Unsplash — immagini.</li><li>Google Maps — mappa nella sezione Posizione.</li></ul>',
+        '<ul><li>Google Maps — mappa nella sezione Posizione.</li></ul>',
         '<h3>3. Gestione dei cookie</h3>',
         '<p>Puoi modificare la tua scelta cliccando su "Gestisci cookie" nel footer, oppure dalle impostazioni del browser.</p>',
         '<h3>4. Disabilitazione cookie</h3>',

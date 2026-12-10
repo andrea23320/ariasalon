@@ -55,3 +55,38 @@ html, body { background-color: var(--bg-cream); }
 /* Calcolatore servizi più leggero */
 .estimator-box { border: 0 !important; box-shadow: none !important; background: #FBF7F2 !important; }
 .service-idx { display: none !important; }
+
+/* Banner "Il tuo prossimo look" senza foto: compatto */
+.mirror-break { height: auto !important; min-height: 0 !important; padding: 4.5rem 6% !important; align-items: center !important; }
+.mirror-break::after { display: none !important; }
+
+/* Piè di pagina delle pagine interne: stessi colori e contatti visibili */
+footer { background: var(--bg-dark) !important; border-top: 0 !important; }
+.footer-contacts { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.5rem; font-size: 0.9375rem; color: #CFC4B8; }
+.footer-contacts a { color: #FFFFFF; font-weight: 600; text-decoration: none; }
+.footer-contacts a:hover { color: var(--gold); text-decoration: underline; }
+.footer-links { text-transform: none !important; letter-spacing: 0.01em !important; font-size: 0.875rem !important; }
+.drawer-link { text-transform: none !important; letter-spacing: 0 !important; }
+
+/* Mobile: area di tocco minima 48px (linee guida Google) */
+@media (max-width: 767px) {
+  .est-btn, .shop-filter, .time-pill, .filter-btn, .gallery-filter, .look-pill, .faq-mini-item summary,
+  .book-opt, .team-book, .vcard-download-btn, .btn-primary-sm, .map-gate-load, .breadcrumb a,
+  .footer-links a, .footer-contacts a, .footer-legal-links a, .hero-call, .header-book-btn, .nav-toggle,
+  .brand-logo-wrap, .cart-panel .product-modal-qty button, .product-modal-qty button, .product-modal-close,
+  .blog-back, .trust-item, .service-panel-bar a, .feature-card a, .drawer-link, .drawer-close {
+    min-height: 48px;
+  }
+  .est-btn, .shop-filter, .time-pill, .look-pill, .btn-primary-sm, .map-gate-load, .footer-links a,
+  .footer-contacts a, .footer-legal-links a, .hero-call, .breadcrumb a, .service-panel-bar a, .feature-card a, .trust-item {
+    display: inline-flex; align-items: center;
+  }
+  .service-card-cta, .back-link { min-height: 48px; display: inline-flex; align-items: center; }
+  .breadcrumb a, .footer-links a { min-width: 48px; justify-content: center; }
+  .product-add-btn { width: 48px; height: 48px; }
+  .product-modal-close, .nav-toggle { min-width: 48px; }
+  .product-modal-qty button { min-width: 48px; }
+}
+
+/* Le dimensioni nelle immagini servono solo a riservare lo spazio: le proporzioni restano quelle vere */
+:where(img) { height: auto; }

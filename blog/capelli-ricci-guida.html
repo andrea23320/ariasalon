@@ -10,9 +10,7 @@
   <meta name="theme-color" content="#F8F6F2">
   <link rel="manifest" href="../manifest.webmanifest">
   <link rel="apple-touch-icon" href="../icon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../fonts.css">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Capelli ricci: la guida completa per valorizzarli">
   <meta property="og:url" content="https://andrea23320.github.io/ariasalon/blog/capelli-ricci-guida.html">
@@ -163,8 +161,10 @@
       <li><a href="../index.html#salone">Salone</a></li>
       <li><a href="../index.html#team">Team</a></li>
       <li><a href="../servizi.html">Servizi</a></li>
+      <li><a href="../prodotti.html">Prodotti</a></li>
+      <li><a href="../index.html#lavori">Lavori</a></li>
+      <li><a href="../index.html#recensioni">Recensioni</a></li>
       <li><a href="../blog.html" class="active">Journal</a></li>
-      <li><a href="../index.html#prenota">Prenota</a></li>
     </ul>
     <div class="header-actions">
       <a href="../index.html#prenota" class="header-book-btn">Prenota</a>
@@ -175,12 +175,15 @@
   <div class="drawer" id="siteDrawer" role="dialog" aria-modal="true" aria-label="Menu">
     <button class="drawer-close" id="closeMenuBtn" type="button">Chiudi ✕</button>
     <nav class="drawer-nav">
-      <a href="../index.html#salone" class="drawer-link">01 — Il Salone</a>
-      <a href="../index.html#team" class="drawer-link">02 — Il Team</a>
-      <a href="../servizi.html" class="drawer-link">03 — Servizi & Listino</a>
-      <a href="../blog.html" class="drawer-link">04 — Journal</a>
-      <a href="../index.html#lavori" class="drawer-link">05 — I Nostri Lavori</a>
-      <a href="../index.html#prenota" class="drawer-link">06 — Prenota su WhatsApp</a>
+      <a href="../index.html#salone" class="drawer-link">Il salone</a>
+      <a href="../index.html#team" class="drawer-link">Il team</a>
+      <a href="../servizi.html" class="drawer-link">Servizi e prezzi</a>
+      <a href="../prodotti.html" class="drawer-link">Prodotti</a>
+      <a href="../index.html#lavori" class="drawer-link">I nostri lavori</a>
+      <a href="../index.html#recensioni" class="drawer-link">Recensioni</a>
+      <a href="../blog.html" class="drawer-link">Journal</a>
+      <a href="../index.html#faq" class="drawer-link">Domande frequenti</a>
+      <a href="../index.html#prenota" class="drawer-link">Prenota su WhatsApp</a>
     </nav>
     <div class="drawer-info">
       <strong>Aria Salon Rho</strong><br>
@@ -208,7 +211,7 @@
       </header>
 
       <div class="container-narrow article-body">
-        <img src="../gallery/gallery-02.jpg" alt="Capelli ricci definiti naturalmente" loading="lazy" decoding="async">
+        <img width="141" height="235" src="../gallery/gallery-02.jpg" alt="Capelli ricci definiti naturalmente" loading="lazy" decoding="async">
 
         <p>I capelli ricci sono vivi, tridimensionali e pieni di personalità. Ma richiedono anche una cura specifica, diversa da quella dei capelli lisci. In questa guida trovi tutto quello che serve per valorizzarli — dall'identikit del tuo tipo di riccio alla routine di styling quotidiana.</p>
 
@@ -299,8 +302,15 @@
         <div class="footer-links">
           <a href="../index.html">Home</a>
           <a href="../servizi.html">Servizi</a>
+          <a href="../prodotti.html">Prodotti</a>
           <a href="../blog.html">Journal</a>
           <a href="../index.html#prenota">Prenota</a>
+        </div>
+        <div class="footer-contacts">
+          <a href="tel:+390299760547">Tel. 02 99760547</a>
+          <a href="https://wa.me/390299760547" target="_blank" rel="noopener">WhatsApp</a>
+          <span>Mar, Mer, Ven, Sab <span style="white-space:nowrap">09:00–18:00</span> · Gio <span style="white-space:nowrap">11:00–20:00</span></span>
+          <span>Corso Giuseppe Garibaldi 56, Rho (MI)</span>
         </div>
         <div class="footer-copy">
           © 2026 Aria Salon Milano · Corso Giuseppe Garibaldi 56, Rho (MI)
@@ -317,7 +327,7 @@
   <div class="cookie-banner" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Informativa cookie">
     <div class="cookie-inner">
       <p class="cookie-text">
-        Questo sito utilizza cookie tecnici necessari al funzionamento e cookie di terze parti (Google Fonts, Unsplash, Google Maps) per migliorare l'esperienza. Puoi accettare tutti i cookie o solo quelli necessari.
+        Questo sito utilizza cookie tecnici necessari al funzionamento e l'unico servizio esterno è Google Maps, che si carica solo se lo accetti. Puoi accettare tutti i cookie o solo quelli necessari.
         <a href="#privacy" onclick="openPolicy('privacy'); return false;">Privacy Policy</a> ·
         <a href="#cookie" onclick="openPolicy('cookie'); return false;">Cookie Policy</a>
       </p>
@@ -386,7 +396,7 @@
         '<h3>6. Diritti dell\'interessato</h3>',
         '<p>È possibile richiedere accesso, rettifica, cancellazione, limitazione o portabilità dei dati (Artt. 15-22 GDPR).</p>',
         '<h3>7. Trasferimento a terzi</h3>',
-        '<p>I dati non vengono ceduti a terzi. Il sito si appoggia a GitHub Pages, Google Fonts, Unsplash e Google Maps.</p>'
+        '<p>I dati non vengono ceduti a terzi. Il sito è ospitato su GitHub Pages; font e immagini sono serviti dal sito stesso. Google Maps viene caricata solo previo consenso.</p>'
       ],
       cookie: [
         '<h3>1. Cosa sono i cookie</h3>',
@@ -395,7 +405,7 @@
         '<p><strong>Cookie tecnici necessari:</strong></p>',
         '<ul><li><code>aria_cookie_consent</code> — memorizza la tua scelta (durata: 12 mesi).</li><li><code>aria_cookie_date</code> — data del consenso.</li></ul>',
         '<p><strong>Cookie di terze parti (solo previo consenso):</strong></p>',
-        '<ul><li>Google Fonts — font tipografici.</li><li>Unsplash — immagini.</li><li>Google Maps — mappa nella sezione Posizione.</li></ul>',
+        '<ul><li>Google Maps — mappa nella sezione Posizione.</li></ul>',
         '<h3>3. Gestione dei cookie</h3>',
         '<p>Puoi modificare la tua scelta cliccando su "Gestisci cookie" nel footer, oppure dalle impostazioni del browser.</p>',
         '<h3>4. Disabilitazione cookie</h3>',

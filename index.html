@@ -24,14 +24,12 @@
   <link rel="preload" as="image" href="logo-aria.svg">
 
   <link rel="dns-prefetch" href="https://wa.me">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fonts.css">
 
   <meta property="og:type" content="business.business">
   <meta property="og:title" content="Aria Salon | Parrucchiere a Rho">
   <meta property="og:description" content="Schiariture graduate Air Touch, taglio visagistico e cura del capello in centro a Rho.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:image" content="https://andrea23320.github.io/ariasalon/img/og-aria.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://andrea23320.github.io/ariasalon/">
@@ -41,7 +39,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Aria Salon | Parrucchiere a Rho">
   <meta name="twitter:description" content="Schiariture graduate Air Touch, taglio visagistico e cura del capello in centro a Rho.">
-  <meta name="twitter:image" content="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80">
+  <meta name="twitter:image" content="https://andrea23320.github.io/ariasalon/img/og-aria.jpg">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='240 215 360 165'><g fill='%23C5A059'><path d='M 254.89 321.33 L 250.37 321.33 L 342.62 224.57 L 346.01 224.57 L 346.01 321.61 L 342.91 321.61 L 342.91 230.01 Z'/><path d='M 416.08 296.16 L 415.8 296.16 C 414.1 296.43 412.39 296.72 410.64 297.04 C 408.9 297.36 407.13 297.52 405.35 297.52 L 405.35 294.25 C 411.28 293.89 416.67 292.44 421.52 289.9 C 426.37 287.36 430.3 284.04 433.32 279.96 C 436.33 275.88 438.24 271.23 439.04 266.01 C 439.84 260.79 439.2 255.37 437.13 249.75 C 435.25 244.94 432.31 240.74 428.3 237.16 C 424.3 233.57 419.76 231.1 414.67 229.74 L 378.64 228.65 L 378.64 321.33 L 374.97 321.33 L 374.97 225.11 L 407.04 225.11 C 410.71 225.11 414.36 225.77 417.99 227.08 C 421.61 228.4 424.84 230.1 427.66 232.19 C 431.9 235.18 435.27 238.83 437.77 243.14 C 440.26 247.45 441.82 251.99 442.43 256.75 C 443.04 261.52 442.69 266.3 441.37 271.11 C 440.05 275.92 437.7 280.28 434.3 284.18 C 432.33 286.54 430.12 288.56 427.66 290.24 C 425.21 291.92 422.58 293.44 419.76 294.8 L 419.76 295.07 L 440.24 321.33 L 436 321.33 Z'/><path d='M 473.44 321.34 L 470.05 321.34 L 470.05 224.3 L 473.44 224.3 Z'/><path d='M 500.28 321.33 L 495.76 321.33 L 588.01 224.57 L 591.4 224.57 L 591.4 321.61 L 588.29 321.61 L 588.29 230.01 Z'/></g></svg>">
 
@@ -1289,7 +1287,7 @@
     "@type": "HairSalon",
     "name": "Aria Salon",
     "description": "Atelier di bellezza a Rho. Specialisti in Air Touch, Balayage sartoriale e salute del capello.",
-    "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80",
+    "image": "https://andrea23320.github.io/ariasalon/img/og-aria.jpg",
     "url": "https://andrea23320.github.io/ariasalon/",
     "telephone": "+39-02-99760547",
     "priceRange": "€€",
@@ -1397,11 +1395,10 @@
       <li><a href="#salone">Salone</a></li>
       <li><a href="#team">Team</a></li>
       <li><a href="servizi.html">Servizi</a></li>
-      <li><a href="#prodotti">Prodotti</a></li>
-      <li><a href="blog.html">Journal</a></li>
+      <li><a href="prodotti.html">Prodotti</a></li>
       <li><a href="#lavori">Lavori</a></li>
       <li><a href="#recensioni">Recensioni</a></li>
-      <li><a href="#faq">FAQ</a></li>
+      <li><a href="blog.html">Journal</a></li>
     </ul>
 
     <div class="header-actions">
@@ -1420,11 +1417,15 @@
   <div class="drawer" id="siteDrawer" role="dialog" aria-modal="true" aria-label="Menu di navigazione">
     <button class="drawer-close" id="closeMenuBtn" type="button">Chiudi ✕</button>
     <nav class="drawer-nav">
-      <a href="#salone" class="drawer-link">Il Salone</a>
-      <a href="servizi.html" class="drawer-link">Servizi &amp; Listino</a>
-      <a href="#lavori" class="drawer-link">I Nostri Lavori</a>
-      <a href="#prodotti" class="drawer-link">Prodotti</a>
-      <a href="#prenota" class="drawer-link">Prenota</a>
+      <a href="#salone" class="drawer-link">Il salone</a>
+      <a href="#team" class="drawer-link">Il team</a>
+      <a href="servizi.html" class="drawer-link">Servizi e prezzi</a>
+      <a href="prodotti.html" class="drawer-link">Prodotti</a>
+      <a href="#lavori" class="drawer-link">I nostri lavori</a>
+      <a href="#recensioni" class="drawer-link">Recensioni</a>
+      <a href="blog.html" class="drawer-link">Journal</a>
+      <a href="#faq" class="drawer-link">Domande frequenti</a>
+      <a href="#prenota" class="drawer-link">Prenota su WhatsApp</a>
     </nav>
     <div class="drawer-info">
       <div style="margin-bottom: 0.75rem; font-weight: 600; color: #FFF; display: flex; align-items: center; gap: 0.5rem;">
@@ -1457,7 +1458,7 @@
 
       <div class="hero-logo-stage" id="logoStage">
         <div class="hero-logo-wrap" id="logoWrap">
-          <img src="logo-aria.svg" alt="Aria Salon — Hair Atelier Rho" loading="eager" decoding="async">
+          <img width="360" height="160" src="logo-aria.svg" alt="Aria Salon — Hair Atelier Rho" loading="eager" decoding="async">
           <span class="hero-logo-shine" aria-hidden="true"></span>
         </div>
       </div>
@@ -1507,7 +1508,7 @@
           </p>
         </div>
         <div>
-          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80" alt="Atelier interno Aria Salon" class="manifesto-img" loading="lazy" decoding="async">
+          <img src="team/vince-ritratto.jpg" alt="Vincenzo Lombardo, fondatore di Aria Salon" width="640" height="800" class="manifesto-img" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -1609,13 +1610,13 @@
 
         <div class="services-desktop-split">
           <div class="services-accordion-col">
-            <div class="service-row open" data-img="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1000&q=80">
+            <div class="service-row open" data-img="gallery/gallery-09.jpg">
               <div class="service-head">
                 <div class="service-head-left"><span class="service-idx">01</span><svg class="ico ico-service" aria-hidden="true"><use href="#ico-taglio"/></svg><span class="service-name">Taglio Sartoriale</span></div>
                 <div class="service-arrow">↓</div>
               </div>
               <div class="service-panel">
-                <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=80" alt="Taglio Donna" class="service-panel-img" loading="lazy" decoding="async">
+                <img width="765" height="1020" src="gallery/gallery-09.jpg" alt="Taglio realizzato da Aria Salon" class="service-panel-img" loading="lazy" decoding="async">
                 <p class="service-panel-desc">Forma, proporzioni e rispetto dei volumi naturali per valorizzare il viso.</p>
                 <div class="service-panel-bar">
                   <span>Da € 40 · 45 min</span>
@@ -1623,13 +1624,13 @@
                 </div>
               </div>
             </div>
-            <div class="service-row" data-img="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80">
+            <div class="service-row" data-img="gallery/gallery-05.jpg">
               <div class="service-head">
                 <div class="service-head-left"><span class="service-idx">02</span><svg class="ico ico-service" aria-hidden="true"><use href="#ico-schiariture"/></svg><span class="service-name">Air Touch & Colore</span></div>
                 <div class="service-arrow">↓</div>
               </div>
               <div class="service-panel">
-                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80" alt="Air Touch e Schiariture" class="service-panel-img" loading="lazy" decoding="async">
+                <img width="574" height="1020" src="gallery/gallery-05.jpg" alt="Schiaritura Air Touch realizzata da Aria Salon" class="service-panel-img" loading="lazy" decoding="async">
                 <p class="service-panel-desc">Sfumature graduate senza stacchi netti che ricrescono dolcemente nel tempo.</p>
                 <div class="service-panel-bar">
                   <span>Da € 90 · 150 min</span>
@@ -1637,13 +1638,13 @@
                 </div>
               </div>
             </div>
-            <div class="service-row" data-img="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=1000&q=80">
+            <div class="service-row" data-img="gallery/gallery-08.jpg">
               <div class="service-head">
                 <div class="service-head-left"><span class="service-idx">03</span><svg class="ico ico-service" aria-hidden="true"><use href="#ico-piega"/></svg><span class="service-name">Styling & Piega</span></div>
                 <div class="service-arrow">↓</div>
               </div>
               <div class="service-panel">
-                <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=900&q=80" alt="Styling e Piega" class="service-panel-img" loading="lazy" decoding="async">
+                <img width="731" height="1020" src="gallery/gallery-08.jpg" alt="Piega realizzata da Aria Salon" class="service-panel-img" loading="lazy" decoding="async">
                 <p class="service-panel-desc">Definizione a lunga tenuta con termoprotettori vegetali e lucidatura a specchio.</p>
                 <div class="service-panel-bar">
                   <span>Da € 25 · 35 min</span>
@@ -1651,13 +1652,13 @@
                 </div>
               </div>
             </div>
-            <div class="service-row" data-img="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1000&q=80">
+            <div class="service-row" data-img="gallery/gallery-06.jpg">
               <div class="service-head">
                 <div class="service-head-left"><span class="service-idx">04</span><svg class="ico ico-service" aria-hidden="true"><use href="#ico-trattamento"/></svg><span class="service-name">Ricostruzione Gold20</span></div>
                 <div class="service-arrow">↓</div>
               </div>
               <div class="service-panel">
-                <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=900&q=80" alt="Trattamento Capelli" class="service-panel-img" loading="lazy" decoding="async">
+                <img width="648" height="1020" src="gallery/gallery-06.jpg" alt="Capelli lucidi dopo un trattamento da Aria Salon" class="service-panel-img" loading="lazy" decoding="async">
                 <p class="service-panel-desc">Rigenerazione profonda della fibra per steli disidratati, spenti o decolorati.</p>
                 <div class="service-panel-bar">
                   <span>Da € 40 · 40 min</span>
@@ -1667,14 +1668,13 @@
             </div>
           </div>
           <div class="services-desktop-preview">
-            <img id="desktopServiceImg" src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1000&q=80" alt="Anteprima Servizio">
+            <img width="765" height="1020" id="desktopServiceImg" src="gallery/gallery-09.jpg" alt="Lavoro di Aria Salon">
           </div>
         </div>
       </div>
     </section>
 
     <section class="mirror-break">
-      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1400&q=80" alt="Specchio Atelier" class="mirror-break-img" loading="lazy" decoding="async">
       <div class="mirror-break-inner reveal">
         <h2>Il tuo prossimo look<br><em class="serif italic">inizia prima dello specchio.</em></h2>
         <p style="margin-top: 1rem; font-size: 0.9375rem; opacity: 0.85;">Comincia da come vuoi sentirti.</p>
@@ -1689,16 +1689,16 @@
             Scegli il mood che ti rappresenta. Nessun algoritmo: solo le tue sensazioni e una consulenza d'immagine su misura con i nostri stylist in atelier.
           </p>
           <div class="look-pills">
-            <button class="look-pill active" type="button" onclick="switchMood('Essential', 'Linee pure, equilibrio sartoriale, nessun eccesso.', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80', this)"><span>Essential</span><span>01</span></button>
-            <button class="look-pill" type="button" onclick="switchMood('Bold', 'Contrasto deciso, carattere e luminosità forte.', 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1000&q=80', this)"><span>Bold</span><span>02</span></button>
-            <button class="look-pill" type="button" onclick="switchMood('Elegant', 'Lucentezza classica e morbidezza senza tempo.', 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80', this)"><span>Elegant</span><span>03</span></button>
-            <button class="look-pill" type="button" onclick="switchMood('Natural', 'Movimento libero, sfumature baciate dal sole.', 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=1000&q=80', this)"><span>Natural</span><span>04</span></button>
+            <button class="look-pill active" type="button" onclick="switchMood('Essential', 'Linee pure, equilibrio sartoriale, nessun eccesso.', 'gallery/gallery-08.jpg', this)"><span>Essential</span><span>01</span></button>
+            <button class="look-pill" type="button" onclick="switchMood('Bold', 'Contrasto deciso, carattere e luminosità forte.', 'gallery/gallery-07.jpg', this)"><span>Bold</span><span>02</span></button>
+            <button class="look-pill" type="button" onclick="switchMood('Elegant', 'Lucentezza classica e morbidezza senza tempo.', 'gallery/gallery-06.jpg', this)"><span>Elegant</span><span>03</span></button>
+            <button class="look-pill" type="button" onclick="switchMood('Natural', 'Movimento libero, sfumature baciate dal sole.', 'gallery/gallery-05.jpg', this)"><span>Natural</span><span>04</span></button>
           </div>
           <a href="#prenota" id="moodActionBtn" class="look-cta"><span>Chiedi questo stile su WhatsApp</span></a>
         </div>
         <div>
           <div class="look-stage">
-            <img id="stageImg" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80" alt="Mood look" class="look-stage-img" loading="lazy" decoding="async">
+            <img width="731" height="1020" id="stageImg" src="gallery/gallery-08.jpg" alt="Esempio di stile Essential" class="look-stage-img" loading="lazy" decoding="async">
             <div class="look-stage-meta">
               <h3 id="stageTitle">Essential</h3>
               <p id="stageDesc">Linee pure, equilibrio sartoriale, nessun eccesso.</p>
@@ -1741,24 +1741,6 @@
       </div>
     </section>
 
-    <section id="trasformazioni">
-      <div class="container reveal">
-        <h2 class="sec-title">Prima e dopo</h2>
-        <p class="sec-desc">Trascina per osservare il passaggio dal colore piatto a una schiaritura Air Touch fluida.</p>
-        <div class="slider-box" id="touchSlider">
-          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1400&q=85" alt="Risultato finale" loading="lazy" decoding="async">
-          <span class="badge badge-a">Dopo</span>
-          <div class="slider-mask" id="sliderMask">
-            <img id="sliderInnerImg" src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1400&q=85" alt="Base di partenza" loading="lazy" decoding="async">
-            <span class="badge badge-b">Prima</span>
-          </div>
-          <div class="slider-bar" id="sliderBar">
-            <div class="slider-handle">↔</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- 07 — GALLERY LAVORI -->
     <div class="p-band" aria-hidden="true"></div>
     <section id="lavori" class="gallery-sec">
@@ -1775,44 +1757,43 @@
           <button class="gallery-filter" type="button" data-filter="colore" role="tab" aria-selected="false">Colori</button>
           <button class="gallery-filter" type="button" data-filter="taglio" role="tab" aria-selected="false">Tagli</button>
           <button class="gallery-filter" type="button" data-filter="riccio" role="tab" aria-selected="false">Ricci</button>
-          <button class="gallery-filter" type="button" data-filter="trattamento" role="tab" aria-selected="false">Trattamenti</button>
         </div>
 
         <div class="gallery-grid" id="galleryGrid">
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
-            <img src="gallery/gallery-01.jpg" alt="Schiaritura biondo platino su caschetto mosso" loading="lazy" decoding="async">
+          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="taglio">
+            <img width="141" height="176" src="gallery/gallery-01.jpg" alt="Schiaritura bionda su capelli lunghi mossi" loading="lazy" decoding="async">
             <span class="gallery-caption">Biondo platino · Caschetto</span>
           </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="riccio">
-            <img src="gallery/gallery-02.jpg" alt="Riccio castano naturale definito" loading="lazy" decoding="async">
+          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
+            <img width="141" height="235" src="gallery/gallery-02.jpg" alt="Taglio corto castano scuro" loading="lazy" decoding="async">
             <span class="gallery-caption">Riccio naturale · Definizione</span>
           </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
-            <img src="gallery/gallery-03.jpg" alt="Capelli lunghi biondo ghiaccio" loading="lazy" decoding="async">
+          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="riccio">
+            <img width="141" height="235" src="gallery/gallery-03.jpg" alt="Biondo ghiaccio su capelli mossi" loading="lazy" decoding="async">
             <span class="gallery-caption">Biondo ghiaccio · Lungo</span>
           </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="taglio">
-            <img src="gallery/gallery-04.jpg" alt="Castano lungo con frangia piena" loading="lazy" decoding="async">
+          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
+            <img width="141" height="235" src="gallery/gallery-04.jpg" alt="Ricci castani naturali e voluminosi" loading="lazy" decoding="async">
             <span class="gallery-caption">Castano · Frangia piena</span>
           </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
-            <img src="gallery/gallery-05.jpg" alt="Biondo dorato con texture mossa" loading="lazy" decoding="async">
+          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="taglio">
+            <img width="574" height="1020" src="gallery/gallery-05.jpg" alt="Biondo lungo con schiaritura luminosa" loading="lazy" decoding="async">
             <span class="gallery-caption">Biondo dorato · Texture</span>
           </button>
           <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
-            <img src="gallery/gallery-06.jpg" alt="Biondo miele con onde morbide" loading="lazy" decoding="async">
+            <img width="648" height="1020" src="gallery/gallery-06.jpg" alt="Castano lungo con frangia" loading="lazy" decoding="async">
             <span class="gallery-caption">Biondo miele · Onde</span>
           </button>
           <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
-            <img src="gallery/gallery-07.jpg" alt="Rame brillante con bob e frangia" loading="lazy" decoding="async">
+            <img width="662" height="1020" src="gallery/gallery-07.jpg" alt="Treccia su capelli biondi mossi" loading="lazy" decoding="async">
             <span class="gallery-caption">Rame brillante · Bob</span>
           </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
-            <img src="gallery/gallery-08.jpg" alt="Biondo caldo con onde naturali" loading="lazy" decoding="async">
+          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="taglio">
+            <img width="731" height="1020" src="gallery/gallery-08.jpg" alt="Biondo caldo lungo con riga laterale" loading="lazy" decoding="async">
             <span class="gallery-caption">Biondo caldo · Onde</span>
           </button>
           <button class="gallery-item" type="button" aria-label="Apri foto" data-category="taglio">
-            <img src="gallery/gallery-09.jpg" alt="Bob castano scuro sartoriale" loading="lazy" decoding="async">
+            <img width="765" height="1020" src="gallery/gallery-09.jpg" alt="Rame con caschetto mosso e frangia" loading="lazy" decoding="async">
             <span class="gallery-caption">Bob sartoriale · Castano</span>
           </button>
         </div>
@@ -2059,7 +2040,7 @@
               <span class="book-step-title">2. Stylist di riferimento</span>
               <div class="book-options-grid" id="stylistOptions">
                 <div class="book-opt selected" data-stylist="primo" onclick="pickOpt(this, 'stylist', 'Primo Disponibile')">
-                  <span class="opt-left"><span class="opt-stack" aria-hidden="true"><img src="team/vince.jpg" alt="" loading="lazy"><img src="team/marcello.jpg" alt="" loading="lazy"><img src="team/lisa.jpg" alt="" loading="lazy"></span><strong>Primo Disponibile</strong></span><small>Migliore orario per te</small>
+                  <span class="opt-left"><span class="opt-stack" aria-hidden="true"><img width="600" height="600" src="team/vince.jpg" alt="" loading="lazy"><img width="600" height="600" src="team/marcello.jpg" alt="" loading="lazy"><img width="600" height="600" src="team/lisa.jpg" alt="" loading="lazy"></span><strong>Primo Disponibile</strong></span><small>Migliore orario per te</small>
                 </div>
                 <div class="book-opt" data-stylist="vince" onclick="pickOpt(this, 'stylist', 'Vince (Manager e Stilista)')">
                   <span class="opt-left"><img class="opt-avatar" src="team/vince.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Vince</strong></span><small>Manager e Stilista</small>
@@ -2122,7 +2103,7 @@
                     <span class="map-gate-kicker">Come raggiungerci</span>
                     <strong class="map-gate-address">Corso Giuseppe Garibaldi&nbsp;56<br>20017 Rho (MI)</strong>
                     <a class="btn-primary-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Aria+Salon+Corso+Giuseppe+Garibaldi+56+Rho" target="_blank" rel="noopener">Apri in Google Maps <span aria-hidden="true">↗</span></a>
-                    <button type="button" class="map-gate-load" onclick="cookieChoice('all')">Mostra la mappa qui (usa cookie di Google)</button>
+                    <button type="button" class="map-gate-load" onclick="mapConsent()">Mostra la mappa qui (usa cookie di Google Maps)</button>
                   </div>
                 </div>
               </div>
@@ -2201,7 +2182,7 @@
   <div class="cookie-banner" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Informativa cookie">
     <div class="cookie-inner">
       <p class="cookie-text">
-        Questo sito utilizza cookie tecnici necessari al funzionamento e cookie di terze parti (Google Fonts, Unsplash, Google Maps) per migliorare l'esperienza. Puoi accettare tutti i cookie o solo quelli necessari.
+        Questo sito utilizza cookie tecnici necessari al funzionamento e l'unico servizio esterno è Google Maps, che si carica solo se lo accetti. Puoi accettare tutti i cookie o solo quelli necessari.
         <a href="#privacy" onclick="openPolicy('privacy'); return false;">Privacy Policy</a> ·
         <a href="#cookie" onclick="openPolicy('cookie'); return false;">Cookie Policy</a>
       </p>
@@ -2341,6 +2322,7 @@
       el.style.opacity = '0.3';
       setTimeout(() => {
         el.src = img;
+        el.alt = 'Esempio di stile ' + name;
         document.getElementById('stageTitle').innerText = name;
         document.getElementById('stageDesc').innerText = desc;
         el.style.opacity = '1';
@@ -2552,8 +2534,10 @@
       var banner = document.getElementById('cookieBanner');
       var consent = null;
       try { consent = localStorage.getItem('aria_cookie_consent'); } catch(e) {}
+      var mapOk = null;
+      try { mapOk = localStorage.getItem('aria_map_consent'); } catch(e) {}
+      if (consent === 'all' || mapOk === 'yes') loadGoogleMap();
       if (consent === 'all') {
-        loadGoogleMap();
       } else if (!consent && banner) {
         setTimeout(function(){ banner.classList.add('show'); }, 800);
       }
@@ -2567,10 +2551,17 @@
       if (level === 'all') loadGoogleMap();
     };
 
+    // Consenso solo per la mappa: non accetta gli altri cookie
+    window.mapConsent = function() {
+      try { localStorage.setItem('aria_map_consent', 'yes'); } catch(e) {}
+      loadGoogleMap();
+    };
+
     window.resetCookies = function() {
       try {
         localStorage.removeItem('aria_cookie_consent');
         localStorage.removeItem('aria_cookie_date');
+        localStorage.removeItem('aria_map_consent');
       } catch(e) {}
       var banner = document.getElementById('cookieBanner');
       if (banner) banner.classList.add('show');
@@ -2592,16 +2583,16 @@
         '<h3>6. Diritti dell\'interessato</h3>',
         '<p>In ogni momento è possibile richiedere accesso, rettifica, cancellazione, limitazione o portabilità dei dati scrivendo ai contatti del Titolare (Artt. 15-22 GDPR). È inoltre possibile proporre reclamo al Garante Privacy.</p>',
         '<h3>7. Trasferimento a terzi</h3>',
-        '<p>I dati non vengono ceduti a terzi. Il sito si appoggia a servizi di hosting (GitHub Pages) e CDN (Google Fonts, Unsplash, Google Maps) che applicano le proprie informative.</p>'
+        '<p>I dati non vengono ceduti a terzi. Il sito è ospitato su GitHub Pages; font e immagini sono serviti dal sito stesso. Google Maps viene caricata solo previo consenso e applica la propria informativa.</p>'
       ],
       cookie: [
         '<h3>1. Cosa sono i cookie</h3>',
         '<p>I cookie sono piccoli file di testo che i siti visitati inviano al browser dell\'utente, dove vengono memorizzati per essere poi ritrasmessi al sito alla visita successiva.</p>',
         '<h3>2. Cookie utilizzati</h3>',
         '<p><strong>Cookie tecnici necessari:</strong></p>',
-        '<ul><li><code>aria_cookie_consent</code> — memorizza la tua scelta sul banner cookie (durata: 12 mesi).</li><li><code>aria_cart</code> — conserva i prodotti nel carrello.</li><li><code>aria_cookie_date</code> — data del consenso.</li></ul>',
+        '<ul><li><code>aria_cookie_consent</code> — memorizza la tua scelta sul banner cookie (durata: 12 mesi).</li><li><code>aria_cart</code> — conserva i prodotti nel carrello.</li><li><code>aria_cookie_date</code> — data del consenso.</li><li><code>aria_map_consent</code> — ricorda se hai scelto di mostrare la mappa.</li></ul>',
         '<p><strong>Cookie di terze parti (solo previo consenso):</strong></p>',
-        '<ul><li>Google Fonts — per il caricamento dei font tipografici.</li><li>Unsplash — per il caricamento delle immagini.</li><li>Google Maps — per la visualizzazione della mappa nella sezione Posizione.</li></ul>',
+        '<ul><li>Google Maps — per la visualizzazione della mappa nella sezione Posizione.</li></ul>',
         '<h3>3. Gestione dei cookie</h3>',
         '<p>Puoi modificare la tua scelta in qualsiasi momento cliccando su "Gestisci cookie" nel footer, oppure dalle impostazioni del tuo browser.</p>',
         '<h3>4. Disabilitazione cookie</h3>',
