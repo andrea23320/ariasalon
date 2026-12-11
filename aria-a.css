@@ -205,3 +205,6 @@ img[src$="gallery-09.jpg"] { object-position: 50% 22%; }
 [data-theme="dark"] .ico { filter: brightness(1.15); }
 [data-theme="dark"] .footer-svg-logo, [data-theme="dark"] .header-svg-logo { filter: brightness(1.1); }
 [data-theme="dark"] .look-pill.active, [data-theme="dark"] .look-pill.active * { color: #1A1411 !important; }
+
+/* Stelline delle recensioni nell'oro del sito (il giallo su crema si leggeva poco) */
+.trust-stars, .reviews-stars, .review-stars { color: var(--gold-dark) !important; }
