@@ -213,3 +213,7 @@ img[src$="gallery-09.jpg"] { object-position: 50% 22%; }
 .service-card-cta { font-size: 0.9375rem !important; font-weight: 600 !important; }
 /* Servizi su telefono: foto intera ma non più alta di metà schermo */
 @media (max-width: 767px) { .service-panel-img { width: auto !important; max-width: 100%; max-height: 55vh; margin: 0.95rem auto !important; } }
+
+/* "Scorri" sotto al telefono, nel flusso: non si sovrappone più su schermi bassi */
+.hero-scroll { position: static !important; transform: none !important; margin-top: 1.75rem; }
+@media (max-height: 760px) and (min-width: 768px) { .hero-scroll { display: none !important; } }
