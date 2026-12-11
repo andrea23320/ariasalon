@@ -32,7 +32,7 @@ html, body { background-color: var(--bg-cream); }
 .cart-fab, .service-panel-bar, .service-panel-bar a, .est-metric-label, .estimator-col h4,
 .book-step-title, .team-role, .exp-item-num, .logistics-box .eyebrow, .feature-card .eyebrow,
 .feature-card a, .product-line, .shop-filter, .time-pill, .reviews-count, .review-source,
-.map-gate-kicker, .sp-kicker, .trust-item, .dock-pill, .service-card-meta, .products-count {
+.map-gate-kicker, .sp-kicker, .trust-item, .dock-pill, .service-card-meta, .products-count, .service-card-cta, .filter-btn {
   text-transform: none !important;
   letter-spacing: 0.01em !important;
 }
@@ -208,3 +208,8 @@ img[src$="gallery-09.jpg"] { object-position: 50% 22%; }
 
 /* Stelline delle recensioni nell'oro del sito (il giallo su crema si leggeva poco) */
 .trust-stars, .reviews-stars, .review-stars { color: var(--gold-dark) !important; }
+
+/* Pagina Servizi: pulsanti come nel resto del sito */
+.service-card-cta { font-size: 0.9375rem !important; font-weight: 600 !important; }
+/* Servizi su telefono: foto intera ma non più alta di metà schermo */
+@media (max-width: 767px) { .service-panel-img { width: auto !important; max-width: 100%; max-height: 55vh; margin: 0.95rem auto !important; } }

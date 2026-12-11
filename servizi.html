@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <script src="tema.js"></script>
   <title>Servizi & Listino | Aria Salon Rho — Taglio, Piega, Colore</title>
-  <meta name="description" content="Listino completo Aria Salon Rho: taglio €40, piega €25, colore base €45, consulenza gratuita. Prenota su WhatsApp in centro a Rho.">
+  <meta name="description" content="Listino Aria Salon Rho: consulenza 20xte, schiariture (balayage, babylights, Air Touch), erbe tintorie 100% vegetali, ricci, taglio €40, piega €25, Gold 20. Prenota su WhatsApp in centro a Rho.">
   <link rel="canonical" href="https://andrea23320.github.io/ariasalon/servizi.html">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Aria Salon Rho">
@@ -43,7 +43,11 @@
       "@type": "OfferCatalog",
       "name": "Servizi Aria Salon",
       "itemListElement": [
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Consulenza Capelli" }, "price": "0", "priceCurrency": "EUR" },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Consulenza 20xte", "description": "Ascolto e confronto personalizzato per definire o rinnovare il look" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Schiariture", "description": "Balayage, babylights, Air Touch, freestyle, Love Light, Mousy Effect e schiariture 3D" }, "price": "90", "priceCurrency": "EUR" },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Erbe tintorie", "description": "Colorazione con erbe tintorie 100% vegetali" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ricci" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ricostruzione Gold 20" }, "price": "40", "priceCurrency": "EUR" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Taglio" }, "price": "40", "priceCurrency": "EUR" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Piega" }, "price": "25", "priceCurrency": "EUR" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Colore Base" }, "price": "45", "priceCurrency": "EUR" }
@@ -462,7 +466,7 @@
     .service-card-title { display: inline-flex; align-items: center; gap: 0.7rem; }
     .ico-card { width: 2.6rem; height: 2.6rem; }
   </style>
-  <link rel="stylesheet" href="aria-a.css?v=20261211a">
+  <link rel="stylesheet" href="aria-a.css?v=20261211b">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
@@ -563,54 +567,41 @@
         <div class="filters" role="tablist" aria-label="Filtra servizi">
           <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">Tutti</button>
           <button class="filter-btn" type="button" data-filter="consulenza" role="tab" aria-selected="false">Consulenza</button>
-          <button class="filter-btn" type="button" data-filter="taglio" role="tab" aria-selected="false">Taglio</button>
-          <button class="filter-btn" type="button" data-filter="piega" role="tab" aria-selected="false">Piega</button>
-          <button class="filter-btn" type="button" data-filter="colore" role="tab" aria-selected="false">Colore</button>
+          <button class="filter-btn" type="button" data-filter="colore" role="tab" aria-selected="false">Colore e schiariture</button>
+          <button class="filter-btn" type="button" data-filter="cura" role="tab" aria-selected="false">Cura e styling</button>
         </div>
 
         <div class="services-grid" id="servicesGrid">
           <article class="service-card" data-category="consulenza">
             <div class="service-card-head">
-              <h3 class="service-card-title"><svg class="ico ico-card" aria-hidden="true"><use href="#ico-consulenza"/></svg>Consulenza Capelli</h3>
-              <span class="service-card-price free">Gratuita</span>
+              <h3 class="service-card-title"><svg class="ico ico-card" aria-hidden="true"><use href="#ico-consulenza"/></svg>Consulenza 20xte</h3>
+              <span class="service-card-price">Su appuntamento</span>
             </div>
-            <div class="service-card-meta">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
-              <span>30 minuti</span>
-            </div>
-            <p class="service-card-desc">Analisi della struttura del capello e studio morfologico del viso. Definiamo insieme il percorso ideale: taglio, colore, trattamento o una combinazione su misura.</p>
-            <button class="service-card-cta" type="button" onclick="prenota('Consulenza Capelli (Gratuita)', 'servizio-consulenza')">
-              <span>Prenota consulenza</span>
+            <p class="service-card-desc">Ascolto e confronto personalizzato per definire o rinnovare il look. Capiamo insieme cosa ti sta bene: taglio, colore, trattamento o una combinazione su misura.</p>
+            <button class="service-card-cta" type="button" onclick="prenota('Consulenza 20xte', 'servizio-consulenza')">
+              <span>Prenota la consulenza</span>
             </button>
           </article>
 
-          <article class="service-card" data-category="taglio">
+          <article class="service-card" data-category="colore">
             <div class="service-card-head">
-              <h3 class="service-card-title"><svg class="ico ico-card" aria-hidden="true"><use href="#ico-taglio"/></svg>Taglio</h3>
-              <span class="service-card-price">€ 40</span>
+              <h3 class="service-card-title"><svg class="ico ico-card" aria-hidden="true"><use href="#ico-schiariture"/></svg>Schiariture</h3>
+              <span class="service-card-price">Da € 90</span>
             </div>
-            <div class="service-card-meta">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
-              <span>40 minuti</span>
-            </div>
-            <p class="service-card-desc">Taglio sartoriale su misura, studiato per valorizzare la forma del viso e rispettare la naturale caduta del capello. Include lavaggio e asciugatura di base.</p>
-            <button class="service-card-cta" type="button" onclick="prenota('Taglio (40 €)', 'servizio-taglio')">
-              <span>Prenota taglio</span>
+            <p class="service-card-desc">Balayage, babylights, Air Touch, freestyle, Love Light, Mousy Effect e schiariture 3D: la tecnica giusta per il tuo biondo, scelta insieme in consulenza.</p>
+            <button class="service-card-cta" type="button" onclick="prenota('Schiariture (da 90 €)', 'servizio-schiariture')">
+              <span>Prenota le schiariture</span>
             </button>
           </article>
 
-          <article class="service-card" data-category="piega">
+          <article class="service-card" data-category="colore">
             <div class="service-card-head">
-              <h3 class="service-card-title"><svg class="ico ico-card" aria-hidden="true"><use href="#ico-piega"/></svg>Piega</h3>
-              <span class="service-card-price">€ 25</span>
+              <h3 class="service-card-title"><svg class="ico ico-card" aria-hidden="true"><use href="#ico-colore"/></svg>Erbe tintorie</h3>
+              <span class="service-card-price">Su preventivo</span>
             </div>
-            <div class="service-card-meta">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
-              <span>30 minuti</span>
-            </div>
-            <p class="service-card-desc">Asciugatura e styling con termoprotettori professionali. Definizione a lunga tenuta e lucidatura a specchio per un finish sartoriale che dura giorni.</p>
-            <button class="service-card-cta" type="button" onclick="prenota('Piega (25 €)', 'servizio-piega')">
-              <span>Prenota piega</span>
+            <p class="service-card-desc">Colorazione con erbe tintorie 100% vegetali, per chi vuole un colore naturale e rispettoso del capello e della cute.</p>
+            <button class="service-card-cta" type="button" onclick="prenota('Erbe tintorie', 'servizio-erbe')">
+              <span>Prenota le erbe tintorie</span>
             </button>
           </article>
 
@@ -625,14 +616,70 @@
             </div>
             <p class="service-card-desc">Colorazione completa con tonalizzante professionale. Copertura uniforme dei capelli bianchi e luminosità naturale su tutta la chioma.</p>
             <button class="service-card-cta" type="button" onclick="prenota('Colore Base (45 €)', 'servizio-colore')">
-              <span>Prenota colore</span>
+              <span>Prenota il colore</span>
+            </button>
+          </article>
+
+          <article class="service-card" data-category="cura">
+            <div class="service-card-head">
+              <h3 class="service-card-title"><svg class="ico ico-card" aria-hidden="true"><use href="#ico-taglio"/></svg>Taglio</h3>
+              <span class="service-card-price">€ 40</span>
+            </div>
+            <div class="service-card-meta">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+              <span>40 minuti</span>
+            </div>
+            <p class="service-card-desc">Taglio su misura, studiato per valorizzare la forma del viso e rispettare la naturale caduta del capello. Include lavaggio e asciugatura di base.</p>
+            <button class="service-card-cta" type="button" onclick="prenota('Taglio (40 €)', 'servizio-taglio')">
+              <span>Prenota il taglio</span>
+            </button>
+          </article>
+
+          <article class="service-card" data-category="cura">
+            <div class="service-card-head">
+              <h3 class="service-card-title"><svg class="ico ico-card" aria-hidden="true"><use href="#ico-piega"/></svg>Piega</h3>
+              <span class="service-card-price">€ 25</span>
+            </div>
+            <div class="service-card-meta">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+              <span>30 minuti</span>
+            </div>
+            <p class="service-card-desc">Asciugatura e styling con termoprotettori professionali, per una piega lucida che dura nei giorni.</p>
+            <button class="service-card-cta" type="button" onclick="prenota('Piega (25 €)', 'servizio-piega')">
+              <span>Prenota la piega</span>
+            </button>
+          </article>
+
+          <article class="service-card" data-category="cura">
+            <div class="service-card-head">
+              <h3 class="service-card-title"><svg class="ico ico-card" aria-hidden="true"><use href="#ico-ricci"/></svg>Ricci</h3>
+              <span class="service-card-price">Su preventivo</span>
+            </div>
+            <p class="service-card-desc">Taglio, detersione e definizione pensati per capelli ricci e mossi: impari anche a gestirli a casa.</p>
+            <button class="service-card-cta" type="button" onclick="prenota('Ricci', 'servizio-ricci')">
+              <span>Prenota per i ricci</span>
+            </button>
+          </article>
+
+          <article class="service-card" data-category="cura">
+            <div class="service-card-head">
+              <h3 class="service-card-title"><svg class="ico ico-card" aria-hidden="true"><use href="#ico-trattamento"/></svg>Ricostruzione Gold 20</h3>
+              <span class="service-card-price">€ 40</span>
+            </div>
+            <div class="service-card-meta">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+              <span>40 minuti</span>
+            </div>
+            <p class="service-card-desc">Rigenerazione profonda della fibra per capelli disidratati, spenti o decolorati.</p>
+            <button class="service-card-cta" type="button" onclick="prenota('Ricostruzione Gold 20 (40 €)', 'servizio-gold20')">
+              <span>Prenota Gold 20</span>
             </button>
           </article>
         </div>
 
         <div class="listino-info">
           <p><strong>Nota sui prezzi.</strong> I valori indicati sono di partenza. Il prezzo finale può variare in base a lunghezza, densità e stato del capello.</p>
-          <p><strong>Servizi su richiesta.</strong> Air Touch, Balayage, ricostruzione Gold20, trattamenti per cute e capelli e altri servizi specifici sono disponibili su preventivo personalizzato. Scrivici su WhatsApp per un preventivo rapido.</p>
+          <p><strong>Prenotazione consigliata o su richiesta.</strong> Per schiariture, erbe tintorie, ricci e trattamenti specifici prepariamo un preventivo personalizzato. Scrivici su WhatsApp per un preventivo rapido.</p>
         </div>
       </div>
     </section>
