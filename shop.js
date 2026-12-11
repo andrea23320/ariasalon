@@ -6,7 +6,7 @@
    Per AGGIUNGERE un prodotto copia un blocco { ... } e modifica i campi:
    name      nome mostrato (deve essere unico)
    line      linea Roverhair (es. "Blonder")
-   cat       filtro: cute | styling | colore | liscio
+   cat       filtro: cute | styling | colore | liscio | cura
    price     prezzo in euro, numero (es. 21 oppure 23.60)
    featured  true = compare anche in home (consigliati max 6)
    short     descrizione breve della card
@@ -290,6 +290,76 @@ var PRODUCTS = [
     desc: "Spray protettivo che sigilla la piega, protegge dal calore e dall’umidità e mantiene i capelli lisci e senza crespo più a lungo.",
     features: ["Protegge da calore e umidità", "Sigilla la piega", "Anticrespo duraturo", "Formato: 150 ml", "Applica prima e dopo la piega"],
     img: "prodotti/roverhair-smoother-sealer-plus-spray-protettivo-150-ml.jpeg"
+  },
+  {
+    name: "Filler Shampoo",
+    line: "Ultimate Nutris",
+    cat: "cura",
+    price: 22,
+    short: "Shampoo idratante in profondità per capelli secchi e sfibrati.",
+    desc: "Shampoo della linea Ultimate Nutris, dedicata alla ricostruzione: deterge con delicatezza e idrata in profondità i capelli secchi, sfibrati o trattati.",
+    features: ["Idratazione profonda", "Linea ricostruzione Ultimate Nutris", "Per capelli secchi e trattati", "Formato: 250 ml", "Uso: 2–3 volte a settimana"],
+    img: "prodotti/roverhair-ultimate-nutris-filler-shampoo-250-ml.jpeg"
+  },
+  {
+    name: "Filler Mask",
+    line: "Ultimate Nutris",
+    cat: "cura",
+    price: 26,
+    short: "Maschera riparatrice profonda per capelli danneggiati.",
+    desc: "Maschera della linea Ultimate Nutris per riparare in profondità i capelli danneggiati, decolorati o sfibrati, restituendo morbidezza e corpo.",
+    features: ["Riparazione profonda", "Nutre e ammorbidisce", "Per capelli danneggiati o decolorati", "Formato: 250 ml", "Posa: 5–10 minuti dopo lo shampoo"],
+    img: "prodotti/roverhair-ultimate-nutris-filler-mask-250-ml.jpeg"
+  },
+  {
+    name: "Biphasic Filler",
+    line: "Ultimate Nutris",
+    cat: "cura",
+    price: 25,
+    short: "Bifasico districante senza risciacquo con cheratina e aloe vera.",
+    desc: "Trattamento bifasico senza risciacquo della linea Ultimate Nutris: districa, nutre e protegge, con cheratina, collagene, proteine del grano, aloe vera e quinoa biologica.",
+    features: ["Districante senza risciacquo", "Cheratina, collagene e proteine del grano", "Aloe vera, D-pantenolo e quinoa biologica", "Formato: 150 ml", "Senza SLES, DEA e parabeni"],
+    img: "prodotti/roverhair-ultimate-nutris-biphasic-filler-150-ml.jpeg"
+  },
+  {
+    name: "Unique Shampoo",
+    line: "Somnium",
+    cat: "cura",
+    price: 22,
+    short: "Shampoo vegano senza solfati per la routine di ogni giorno.",
+    desc: "Shampoo della linea Somnium per la cura quotidiana: formula vegana senza solfati, con acido ialuronico e olio di argan biologico.",
+    features: ["Vegano, senza solfati", "87% ingredienti di origine naturale", "Acido ialuronico e olio di argan biologico", "Formato: 250 ml", "Uso quotidiano"],
+    img: "prodotti/roverhair-somnium-unique-shampoo-250-ml.jpeg"
+  },
+  {
+    name: "Unique Balm",
+    line: "Somnium",
+    cat: "cura",
+    price: 25,
+    short: "Balsamo vegano senza oli minerali per capelli morbidi e districati.",
+    desc: "Balsamo della linea Somnium da abbinare a Unique Shampoo: formula vegana senza oli minerali, con acido ialuronico e olio di argan biologico.",
+    features: ["Vegano, senza oli minerali", "95% ingredienti di origine naturale", "Acido ialuronico e olio di argan biologico", "Formato: 250 ml", "Uso quotidiano dopo lo shampoo"],
+    img: "prodotti/roverhair-somnium-unique-balm-250-ml.jpeg"
+  },
+  {
+    name: "Iconic Serum",
+    line: "Somnium",
+    cat: "cura",
+    price: 35,
+    short: "Siero illuminante vegano senza alcool per un effetto wow.",
+    desc: "Siero della linea Somnium per capelli luminosi e setosi: formula vegana senza alcool, senza PEG, PPG e oli minerali, con acido ialuronico e olio di argan biologico.",
+    features: ["Vegano, senza alcool", "0% PEG, PPG e oli minerali", "Acido ialuronico e olio di argan biologico", "Formato: 150 ml", "Applica sulle lunghezze, umide o asciutte"],
+    img: "prodotti/roverhair-somnium-iconic-serum-150-ml.jpeg"
+  },
+  {
+    name: "Supreme Leave-In",
+    line: "Somnium",
+    cat: "cura",
+    price: 21,
+    short: "Trattamento senza risciacquo con 10 benefici in un solo gesto.",
+    desc: "Trattamento senza risciacquo della linea Somnium, 10 benefici in 1: formula vegana senza siliconi, con acido ialuronico e olio di argan biologico.",
+    features: ["10 benefici in 1", "Vegano, senza siliconi", "95% ingredienti di origine naturale", "Formato: 150 ml", "Applica su capelli umidi tamponati"],
+    img: "prodotti/roverhair-somnium-supreme-leave-in-150-ml.jpeg"
   }
 ];
 

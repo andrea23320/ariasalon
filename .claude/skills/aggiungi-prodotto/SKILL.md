@@ -15,10 +15,10 @@ nelle pagine: card, scheda, carrello e filtri si generano da soli.
 Per ogni prodotto servono:
 - **name**: nome mostrato, unico in tutto `PRODUCTS` (se due linee hanno lo stesso nome, es. "Shampoo",
   aggiungi la linea davanti: "Smoother Shampoo").
-- **line**: linea Roverhair. Linee presenti: Gaudium Rituals, Authentic, Curl On, Blonder, pH Saver, Smoother
-  (più "Authentic · Limited Edition"). Linee previste dal listino: Ultimate Nutris, Somnium, Sea Sun Care.
+- **line**: linea Roverhair. Linee presenti: Gaudium Rituals, Authentic, Curl On, Blonder, pH Saver, Smoother, Ultimate Nutris, Somnium
+  (più "Authentic · Limited Edition"). Linea prevista dal listino: Sea Sun Care.
 - **cat**: filtro, uno tra `cute` (Cute & Detersione), `styling` (Styling & Ricci), `colore` (Colore & Biondi),
-  `liscio` (Liscio & Anticrespo).
+  `liscio` (Liscio & Anticrespo), `cura` (Nutrimento & Cura: ricostruzione e routine quotidiana).
 - **price**: numero in euro, prezzo del **formato piccolo** del listino (es. `21` oppure `23.60`).
   Mai inventare il prezzo: se manca, chiedilo.
 - **formato**: in ml, va nell'elenco `features` come `"Formato: 250 ml"`.

@@ -5,6 +5,7 @@ Uso:
   python3 prepara-foto.py FOTO_ORIGINALE prodotti/NOME-FILE.jpeg [--anteprima ANTEPRIMA.png]
 
 Cosa fa:
+  0. Se la foto ha parti trasparenti (PNG), le rende bianche.
   1. Se lo sfondo è nero (angoli scuri), lo sostituisce con il bianco partendo dai bordi,
      senza intaccare i prodotti neri (chiude i passaggi stretti tra prodotto e sfondo).
   2. Ritaglia attorno al prodotto e lo mette al centro di un quadrato bianco con margine.
@@ -66,7 +67,13 @@ def main():
         sys.exit(1)
     src, dst = args[0], args[1]
     anteprima = args[args.index('--anteprima') + 1] if '--anteprima' in args else None
-    im = Image.open(src).convert('RGB')
+    im = Image.open(src)
+    if im.mode in ('RGBA', 'LA', 'P') or 'transparency' in im.info:
+        # PNG trasparente: la trasparenza diventa bianco (non nero)
+        rgba = im.convert('RGBA')
+        bianco = Image.new('RGBA', rgba.size, (255, 255, 255, 255))
+        im = Image.alpha_composite(bianco, rgba)
+    im = im.convert('RGB')
     if im.height > 1600:
         im = im.resize((round(im.width * 1600 / im.height), 1600), Image.LANCZOS)
     nero = sfondo_nero(im)
