@@ -221,3 +221,25 @@ img[src$="gallery-09.jpg"] { object-position: 50% 22%; }
 /* Scheda prodotto: linea e titolo "Caratteristiche" senza maiuscolo spaziato */
 .product-modal-line { text-transform: none !important; letter-spacing: 0.01em !important; font-size: 0.9375rem !important; font-weight: 600 !important; font-style: italic; }
 .product-modal-details h4 { text-transform: none !important; letter-spacing: 0 !important; font-size: 0.9375rem !important; color: var(--text-dark) !important; }
+
+/* Prenotazione online (Exagon Plus) */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.book-online { display: grid; grid-template-columns: auto 1fr; gap: 0.75rem 1.25rem; align-items: center; background: #FFFFFF; border: 1px solid var(--gold-dark);
+  border-radius: 3px; padding: 1.5rem; margin-bottom: 1.25rem; }
+.book-online .ico-box { margin: 0; width: 3.25rem; height: 3.25rem; }
+.book-online h3 { font-family: var(--font-serif); font-weight: 500; font-size: 1.75rem; line-height: 1.1; margin: 0 0 0.25rem; }
+.book-online p { font-size: 0.9375rem; color: var(--text-muted); margin: 0; line-height: 1.55; }
+.book-online-btn { grid-column: 1 / -1; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 1.6rem;
+  background: var(--text-dark); color: #FFF; text-decoration: none; font-weight: 600; font-size: 0.9375rem; border-radius: 2px; transition: background 0.2s; }
+.book-online-btn:hover { background: #000; }
+.book-oppure { font-size: 0.9375rem; color: var(--text-muted); margin: 0 0 0.9rem; }
+@media (min-width: 768px) {
+  .book-online { grid-template-columns: auto 1fr auto; padding: 1.75rem 2rem; }
+  .book-online-btn { grid-column: auto; }
+}
+[data-theme="dark"] .book-online { background: #211915 !important; border-color: #D4AE6A !important; }
+[data-theme="dark"] .book-online-btn { background: #D4AE6A !important; color: #1A1411 !important; }
+@media (max-width: 767px) {
+  .book-online { grid-template-columns: 1fr; padding: 1.25rem; }
+  .book-online .ico-box { display: none; }
+}

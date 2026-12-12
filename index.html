@@ -1319,6 +1319,7 @@
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "11:00", "closes": "20:00" }
     ],
     "sameAs": ["https://www.instagram.com/ariasalon.milano/"],
+    "potentialAction": { "@type": "ReserveAction", "target": { "@type": "EntryPoint", "urlTemplate": "https://www.exagonplus.com/reserve/252174544", "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"] } },
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Servizi Aria Salon",
@@ -1358,6 +1359,7 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
+      { "@type": "Question", "name": "Posso prenotare online?", "acceptedAnswer": { "@type": "Answer", "text": "Sì: con Prenota online scegli servizio, stylist, giorno e orario tra quelli liberi e l'appuntamento entra subito nella nostra agenda. In alternativa puoi scriverci su WhatsApp o chiamare lo 02 99760547." } },
       { "@type": "Question", "name": "Siete aperti anche la sera?", "acceptedAnswer": { "@type": "Answer", "text": "Sì, il giovedì facciamo orario prolungato: apriamo alle 11 e restiamo aperti fino alle 20. La sera c'è anche un aperitivo in salone." } },
       { "@type": "Question", "name": "Ogni quanto tempo va ritoccato l'Air Touch o il Balayage?", "acceptedAnswer": { "@type": "Answer", "text": "La sfumatura micrometrica cresce senza creare stacchi orizzontali evidenti. In media il ritocco completo si effettua ogni 4–6 mesi, con un semplice Gloss intermedio ogni 8–10 settimane." } },
       { "@type": "Question", "name": "Dove posso parcheggiare nei pressi del salone a Rho?", "acceptedAnswer": { "@type": "Answer", "text": "Lungo Corso Garibaldi e nelle vicine Via Meda e Piazza Visconti sono disponibili numerosi posti auto gratuiti e a disco orario. La stazione FS di Rho dista 5 minuti a piedi." } },
@@ -1365,7 +1367,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="aria-a.css?v=20261211d">
+  <link rel="stylesheet" href="aria-a.css?v=20261212a">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
@@ -2007,6 +2009,10 @@
         <p class="sec-desc">Tutto quello che è utile sapere prima di accomodarti in salone.</p>
         <div class="faq-mini-list">
           <div class="faq-mini-item">
+            <button class="faq-mini-q" type="button"><span>Posso prenotare online?</span><span>↓</span></button>
+            <div class="faq-mini-a">Sì: con "Prenota online" scegli servizio, stylist, giorno e orario tra quelli liberi e l'appuntamento entra subito nella nostra agenda. Se preferisci, puoi sempre scriverci su WhatsApp o chiamarci allo 02 99760547.</div>
+          </div>
+          <div class="faq-mini-item">
             <button class="faq-mini-q" type="button"><span>Siete aperti anche la sera?</span><span>↓</span></button>
             <div class="faq-mini-a">Sì, il giovedì facciamo orario prolungato: apriamo alle 11 e restiamo aperti fino alle 20. La sera c'è anche un aperitivo in salone, da gustare insieme.</div>
           </div>
@@ -2030,7 +2036,16 @@
     <section id="prenota">
       <div class="container reveal">
         <h2 class="sec-title">Prenota un appuntamento</h2>
-        <p class="sec-desc">Scegli servizio, stylist e orario: prepariamo noi il messaggio WhatsApp da inviare.</p>
+        <p class="sec-desc">Puoi prenotare online scegliendo tu l'orario, oppure scriverci su WhatsApp.</p>
+        <div class="book-online">
+          <svg class="ico ico-box" aria-hidden="true"><use href="#ico-prenota"/></svg>
+          <div class="book-online-testo">
+            <h3>Prenota online</h3>
+            <p>Scegli servizio, stylist, giorno e orario tra quelli liberi: l'appuntamento entra subito nella nostra agenda.</p>
+          </div>
+          <a class="book-online-btn" href="https://www.exagonplus.com/reserve/252174544" target="_blank" rel="noopener">Prenota online <span class="sr-only">(si apre in una nuova scheda)</span></a>
+        </div>
+        <p class="book-oppure">Preferisci scriverci? Componi la richiesta e la inviamo su WhatsApp.</p>
         <div class="book-card">
           <div class="book-card-grid">
             <div>
@@ -2177,7 +2192,8 @@
         </div>
         <div class="footer-col">
           <h4><svg class="ico ico-foot" aria-hidden="true"><use href="#ico-contatti"/></svg>Contatti Diretti</h4>
-          <p>Telefono Salone:<br><a href="tel:+390299760547">02 99760547</a></p>
+          <p>Prenotazione online:<br><a href="https://www.exagonplus.com/reserve/252174544" target="_blank" rel="noopener">Prenota online</a></p>
+          <p style="margin-top: 0.5rem;">Telefono Salone:<br><a href="tel:+390299760547">02 99760547</a></p>
           <p style="margin-top: 0.5rem;">WhatsApp Atelier:<br>
             <a href="https://wa.me/390299760547"
                onclick="event.preventDefault(); goWhatsApp('Ciao Aria Salon! Vorrei alcune informazioni.', 'footer-wa');"
@@ -2612,7 +2628,7 @@
         '<h3>6. Diritti dell\'interessato</h3>',
         '<p>In ogni momento è possibile richiedere accesso, rettifica, cancellazione, limitazione o portabilità dei dati scrivendo ai contatti del Titolare (Artt. 15-22 GDPR). È inoltre possibile proporre reclamo al Garante Privacy.</p>',
         '<h3>7. Trasferimento a terzi</h3>',
-        '<p>I dati non vengono ceduti a terzi. Il sito è ospitato su GitHub Pages; font e immagini sono serviti dal sito stesso. Google Maps viene caricata solo previo consenso e applica la propria informativa.</p>'
+        '<p>I dati non vengono ceduti a terzi. Il sito è ospitato su GitHub Pages; font e immagini sono serviti dal sito stesso. Google Maps viene caricata solo previo consenso e applica la propria informativa. La prenotazione online avviene sulla piattaforma Exagon Plus, che applica la propria informativa.</p>'
       ],
       cookie: [
         '<h3>1. Cosa sono i cookie</h3>',
