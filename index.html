@@ -1324,7 +1324,7 @@
       "@type": "OfferCatalog",
       "name": "Servizi Aria Salon",
       "itemListElement": [
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Consulenza 20xte", "description": "Ascolto e confronto personalizzato per definire o rinnovare il look. Gratuita, su prenotazione" }, "price": "0", "priceCurrency": "EUR" },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Consulenza 20xte", "description": "Ascolto e confronto personalizzato per definire o rinnovare il look. Gratuita se si prosegue con il servizio, su prenotazione" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Erbe tintorie", "description": "Colorazione con erbe tintorie 100% vegetali" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Schiariture", "description": "Balayage, babylights, Air Touch, freestyle, Love Light, Mousy Effect e schiariture 3D" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Taglio Sartoriale" }, "price": "40", "priceCurrency": "EUR" },
@@ -1359,6 +1359,7 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
+      { "@type": "Question", "name": "Come posso disdire o spostare un appuntamento?", "acceptedAnswer": { "@type": "Answer", "text": "Puoi disdire o spostare l'appuntamento senza costi fino a 48 ore prima: scrivici su WhatsApp o chiamaci allo 02 99760547. Avvisarci in tempo ci permette di offrire il posto a un'altra persona." } },
       { "@type": "Question", "name": "Posso prenotare online?", "acceptedAnswer": { "@type": "Answer", "text": "Sì: con Prenota online scegli servizio, stylist, giorno e orario tra quelli liberi e l'appuntamento entra subito nella nostra agenda. In alternativa puoi scriverci su WhatsApp o chiamare lo 02 99760547." } },
       { "@type": "Question", "name": "Siete aperti anche la sera?", "acceptedAnswer": { "@type": "Answer", "text": "Sì, il giovedì facciamo orario prolungato: apriamo alle 11 e restiamo aperti fino alle 20. La sera c'è anche un aperitivo in salone." } },
       { "@type": "Question", "name": "Ogni quanto tempo va ritoccato l'Air Touch o il Balayage?", "acceptedAnswer": { "@type": "Answer", "text": "La sfumatura micrometrica cresce senza creare stacchi orizzontali evidenti. In media il ritocco completo si effettua ogni 4–6 mesi, con un semplice Gloss intermedio ogni 8–10 settimane." } },
@@ -1367,7 +1368,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="aria-a.css?v=20261212a">
+  <link rel="stylesheet" href="aria-a.css?v=20261212b">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
@@ -1654,7 +1655,7 @@
                 <img width="765" height="1020" src="gallery/gallery-09.jpg" alt="Cliente con caschetto rame realizzato da Aria Salon" class="service-panel-img" loading="lazy" decoding="async">
                 <p class="service-panel-desc">Ascolto e confronto personalizzato per definire o rinnovare il look: capiamo insieme cosa ti sta bene.</p>
                 <div class="service-panel-bar">
-                  <span>Gratuita, su prenotazione</span>
+                  <span>Gratuita se prosegui con il servizio · su prenotazione</span>
                   <a href="#prenota" onclick="setQuickService('Consulenza 20xte')">Prenota su WhatsApp</a>
                 </div>
               </div>
@@ -2009,6 +2010,10 @@
         <p class="sec-desc">Tutto quello che è utile sapere prima di accomodarti in salone.</p>
         <div class="faq-mini-list">
           <div class="faq-mini-item">
+            <button class="faq-mini-q" type="button"><span>Come posso disdire o spostare un appuntamento?</span><span>↓</span></button>
+            <div class="faq-mini-a">Puoi disdire o spostare l'appuntamento senza costi fino a 48 ore prima: scrivici su WhatsApp o chiamaci allo 02 99760547. Avvisarci in tempo ci permette di offrire il posto a un'altra persona.</div>
+          </div>
+          <div class="faq-mini-item">
             <button class="faq-mini-q" type="button"><span>Posso prenotare online?</span><span>↓</span></button>
             <div class="faq-mini-a">Sì: con "Prenota online" scegli servizio, stylist, giorno e orario tra quelli liberi e l'appuntamento entra subito nella nostra agenda. Se preferisci, puoi sempre scriverci su WhatsApp o chiamarci allo 02 99760547.</div>
           </div>
@@ -2045,6 +2050,7 @@
           </div>
           <a class="book-online-btn" href="https://www.exagonplus.com/reserve/252174544" target="_blank" rel="noopener">Prenota online <span class="sr-only">(si apre in una nuova scheda)</span></a>
         </div>
+        <p class="book-disdetta"><strong>Disdette:</strong> puoi disdire o spostare l'appuntamento senza costi fino a 48 ore prima, su WhatsApp o allo <a href="tel:+390299760547">02 99760547</a>. Così possiamo offrire il posto a un'altra persona.</p>
         <p class="book-oppure">Preferisci scriverci? Componi la richiesta e la inviamo su WhatsApp.</p>
         <div class="book-card">
           <div class="book-card-grid">
@@ -2052,7 +2058,7 @@
               <span class="book-step-title">1. Servizio desiderato</span>
               <div class="book-options-grid" id="serviceOptions">
                 <div class="book-opt selected" onclick="pickOpt(this, 'service', 'Consulenza 20xte')">
-                  <strong>Consulenza 20xte</strong><small>Gratuita · ascolto e confronto sul look</small>
+                  <strong>Consulenza 20xte</strong><small>Gratuita se prosegui con il servizio</small>
                 </div>
                 <div class="book-opt" onclick="pickOpt(this, 'service', 'Colore e schiariture')">
                   <strong>Colore e schiariture</strong><small>Air Touch, balayage, babylights e altre tecniche</small>

@@ -243,3 +243,8 @@ img[src$="gallery-09.jpg"] { object-position: 50% 22%; }
   .book-online { grid-template-columns: 1fr; padding: 1.25rem; }
   .book-online .ico-box { display: none; }
 }
+.book-disdetta { font-size: 0.9375rem; line-height: 1.55; color: var(--text-muted); margin: 0 0 1.5rem; padding-left: 0.9rem; border-left: 2px solid var(--gold-dark); }
+.book-disdetta strong { color: var(--text-dark); font-weight: 600; }
+.book-disdetta a { color: inherit; text-underline-offset: 3px; display: inline-block; padding: 0.7rem 0; margin: -0.7rem 0; }
+[data-theme="dark"] .book-disdetta { border-color: #D4AE6A !important; }
+[data-theme="dark"] .book-disdetta strong { color: #F3ECE4 !important; }
