@@ -249,16 +249,16 @@ img[src$="gallery-09.jpg"] { object-position: 50% 22%; }
 [data-theme="dark"] .book-disdetta { border-color: #D4AE6A !important; }
 [data-theme="dark"] .book-disdetta strong { color: #F3ECE4 !important; }
 
-/* Foto del salone: righe giustificate, foto intere (mai ritagliate) */
-.atelier { margin-top: 4rem; }
-.atelier-title { font-family: var(--font-serif); font-weight: 500; font-size: clamp(1.75rem, 3vw, 2.25rem); line-height: 1.15; margin: 0 0 0.4rem; }
-.atelier-desc { font-size: 0.9375rem; color: var(--text-muted); margin: 0 0 1.5rem; max-width: 60ch; }
-.atelier-row { display: flex; gap: 0.75rem; margin-bottom: 0.75rem; }
-.atelier-foto { margin: 0; flex: var(--r) 1 0; min-width: 0; }
-.atelier-foto img { display: block; width: 100%; height: auto; border-radius: 2px; }
-@media (max-width: 767px) {
-  .atelier { margin-top: 2.5rem; }
-  .atelier-row { gap: 0.5rem; margin-bottom: 0.5rem; flex-wrap: wrap; }
-  .atelier-row:first-of-type .atelier-foto:first-child { flex: 0 0 100%; max-width: 220px; margin: 0 auto; }
-  .atelier-foto { flex-basis: 100%; }
+/* Foto del salone nelle schede "Com'è un appuntamento" (foto intere) */
+.exp-item img.exp-foto { aspect-ratio: auto; height: auto; object-fit: contain; }
+
+/* Scaffale delle erbe tintorie */
+.erbe { display: grid; grid-template-columns: 1fr; gap: 1.5rem; align-items: center; margin-top: 4rem; }
+.erbe-title { font-family: var(--font-serif); font-weight: 500; font-size: clamp(1.75rem, 3vw, 2.25rem); line-height: 1.15; margin: 0 0 0.6rem; }
+.erbe-testo p { font-size: 0.9375rem; color: var(--text-muted); line-height: 1.6; margin: 0 0 1.25rem; max-width: 52ch; }
+.erbe-testo .btn-primary-sm { min-height: 48px; font-size: 0.875rem; }
+.erbe-foto { display: block; width: 100%; max-width: 240px; height: auto; margin: 0 auto; border-radius: 2px; }
+@media (min-width: 768px) {
+  .erbe { grid-template-columns: 1fr auto; gap: 3rem; }
+  .erbe-foto { max-width: 300px; }
 }
