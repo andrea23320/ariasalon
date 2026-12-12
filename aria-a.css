@@ -257,8 +257,8 @@ img[src$="gallery-09.jpg"] { object-position: 50% 22%; }
 .erbe-title { font-family: var(--font-serif); font-weight: 500; font-size: clamp(1.75rem, 3vw, 2.25rem); line-height: 1.15; margin: 0 0 0.6rem; }
 .erbe-testo p { font-size: 0.9375rem; color: var(--text-muted); line-height: 1.6; margin: 0 0 1.25rem; max-width: 52ch; }
 .erbe-testo .btn-primary-sm { min-height: 48px; font-size: 0.875rem; }
-.erbe-foto { display: block; width: 100%; max-width: 240px; height: auto; margin: 0 auto; border-radius: 2px; }
+.erbe-foto { display: block; width: 100%; max-width: 340px; height: auto; margin: 0 auto; border-radius: 2px; }
 @media (min-width: 768px) {
   .erbe { grid-template-columns: 1fr auto; gap: 3rem; }
-  .erbe-foto { max-width: 300px; }
+  .erbe-foto { max-width: 440px; }
 }
