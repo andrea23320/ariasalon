@@ -466,7 +466,7 @@
     .service-card-title { display: inline-flex; align-items: center; gap: 0.7rem; }
     .ico-card { width: 2.6rem; height: 2.6rem; }
   </style>
-  <link rel="stylesheet" href="aria-a.css?v=20261212e">
+  <link rel="stylesheet" href="aria-a.css?v=20261212h">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
@@ -508,12 +508,12 @@
       </svg>
     </a>
     <ul class="desktop-nav">
-      <li><a href="index.html#salone">Salone</a></li>
-      <li><a href="index.html#team">Team</a></li>
       <li><a href="servizi.html" class="active">Servizi</a></li>
-      <li><a href="prodotti.html">Prodotti</a></li>
       <li><a href="index.html#lavori">Lavori</a></li>
       <li><a href="index.html#recensioni">Recensioni</a></li>
+      <li><a href="index.html#salone">Salone</a></li>
+      <li><a href="index.html#team">Team</a></li>
+      <li><a href="prodotti.html">Prodotti</a></li>
       <li><a href="blog.html">Journal</a></li>
     </ul>
     <div class="header-actions">
@@ -529,15 +529,15 @@
   <div class="drawer" id="siteDrawer" role="dialog" aria-modal="true" aria-label="Menu">
     <button class="drawer-close" id="closeMenuBtn" type="button">Chiudi ✕</button>
     <nav class="drawer-nav">
-      <a href="index.html#salone" class="drawer-link">Il salone</a>
-      <a href="index.html#team" class="drawer-link">Il team</a>
       <a href="servizi.html" class="drawer-link">Servizi e prezzi</a>
-      <a href="prodotti.html" class="drawer-link">Prodotti</a>
       <a href="index.html#lavori" class="drawer-link">I nostri lavori</a>
       <a href="index.html#recensioni" class="drawer-link">Recensioni</a>
+      <a href="index.html#salone" class="drawer-link">Il salone</a>
+      <a href="index.html#team" class="drawer-link">Il team</a>
+      <a href="prodotti.html" class="drawer-link">Prodotti</a>
       <a href="blog.html" class="drawer-link">Journal</a>
       <a href="index.html#faq" class="drawer-link">Domande frequenti</a>
-      <a href="index.html#prenota" class="drawer-link">Prenota su WhatsApp</a>
+      <a href="index.html#prenota" class="drawer-link" data-prenota>Prenota</a>
     </nav>
     <div class="drawer-info">
       <strong>Aria Salon Rho</strong><br>
@@ -923,5 +923,6 @@
     if (modalEl) modalEl.addEventListener('click', function(e){ if (e.target === modalEl) closePolicy(); });
   </script>
 
+<script src="prenota.js" defer></script>
 </body>
 </html>

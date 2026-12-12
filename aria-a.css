@@ -262,3 +262,62 @@ img[src$="gallery-09.jpg"] { object-position: 50% 22%; }
   .erbe { grid-template-columns: 1fr auto; gap: 3rem; }
   .erbe-foto { max-width: 440px; }
 }
+
+/* Scelta: prenota online o WhatsApp (prenota.js) */
+.scelta-prenota { position: fixed; inset: 0; z-index: 3000; background: rgba(36, 27, 23, 0.55); display: flex; align-items: flex-end; justify-content: center; padding: 0; }
+.scelta-prenota[hidden] { display: none; }
+html.scelta-aperta { overflow: hidden; }
+.scelta-box { position: relative; width: 100%; max-width: 460px; background: #F3ECE4; color: #241B17; border-radius: 6px 6px 0 0; padding: 1.75rem 1.25rem 1.5rem; box-shadow: 0 -10px 40px rgba(0,0,0,0.2); }
+.scelta-box h2 { font-family: var(--font-serif); font-weight: 500; font-size: 1.75rem; line-height: 1.15; margin: 0 2.5rem 1.1rem 0; }
+.scelta-chiudi { position: absolute; top: 0.6rem; right: 0.6rem; width: 48px; height: 48px; border: 0; background: transparent; font-size: 1.1rem; color: inherit; cursor: pointer; }
+.scelta-opz { display: flex; flex-direction: column; gap: 0.2rem; width: 100%; min-height: 64px; padding: 0.95rem 1.1rem; margin-bottom: 0.65rem; border-radius: 3px; text-align: left; text-decoration: none; font-family: inherit; cursor: pointer; border: 1px solid #D9BDA2; background: #FFFFFF; color: #241B17; }
+.scelta-opz strong { font-size: 1rem; font-weight: 600; }
+.scelta-opz span { font-size: 0.875rem; opacity: 0.8; line-height: 1.4; }
+.scelta-online { background: #241B17; border-color: #241B17; color: #FFFFFF; }
+.scelta-opz:hover { border-color: #A87932; }
+.scelta-nota { font-size: 0.8125rem; color: #6B5B52; margin: 0.4rem 0 0; }
+@media (min-width: 768px) {
+  .scelta-prenota { align-items: center; padding: 1rem; }
+  .scelta-box { border-radius: 6px; padding: 2rem 1.75rem 1.75rem; }
+}
+[data-theme="dark"] .scelta-box { background: #1A1411 !important; color: #F3ECE4 !important; border: 1px solid #D4AE6A; border-bottom: 0; }
+[data-theme="dark"] .scelta-prenota { background: rgba(0, 0, 0, 0.7) !important; }
+[data-theme="dark"] .scelta-opz { background: #211915 !important; border-color: #4A3B33 !important; color: #F3ECE4 !important; }
+[data-theme="dark"] .scelta-online { background: #D4AE6A !important; border-color: #D4AE6A !important; color: #1A1411 !important; }
+[data-theme="dark"] .scelta-nota { color: #BFAF9F !important; }
+
+/* Lavori: prime 6 foto, poi "Mostra altri lavori" */
+.gallery-grid.ridotta .gallery-item:nth-child(n+7) { display: none !important; }
+.gallery-more-wrap { text-align: center; margin: 0.5rem 0 1.5rem; }
+.gallery-more { min-height: 48px; padding: 0 1.6rem; border: 1px solid var(--text-dark); background: transparent; color: var(--text-dark); font-family: inherit; font-size: 0.9375rem; font-weight: 600; border-radius: 2px; cursor: pointer; }
+[data-theme="dark"] .gallery-more { border-color: #D4AE6A !important; color: #F3ECE4 !important; }
+
+/* Voucher regalo sotto i prodotti */
+.voucher-row { display: grid; grid-template-columns: auto 1fr; gap: 0.75rem 1.25rem; align-items: center; margin-top: 2.5rem; padding: 1.5rem; background: #FFFFFF; border: 1px solid var(--border-light); border-radius: 3px; }
+.voucher-row .ico-box { margin: 0; width: 3rem; height: 3rem; }
+.voucher-row h3 { font-family: var(--font-serif); font-weight: 500; font-size: 1.5rem; margin: 0 0 0.2rem; }
+.voucher-row p { font-size: 0.9375rem; color: var(--text-muted); margin: 0; line-height: 1.55; }
+.voucher-btn { grid-column: 1 / -1; min-height: 48px; padding: 0 1.4rem; border: 1px solid var(--text-dark); background: transparent; color: var(--text-dark); font-family: inherit; font-size: 0.9375rem; font-weight: 600; border-radius: 2px; cursor: pointer; }
+@media (min-width: 768px) { .voucher-row { grid-template-columns: auto 1fr auto; padding: 1.5rem 2rem; } .voucher-btn { grid-column: auto; } }
+@media (max-width: 767px) { .voucher-row .ico-box { display: none; } .voucher-row { grid-template-columns: 1fr; } }
+[data-theme="dark"] .voucher-row { background: #211915 !important; border-color: #4A3B33 !important; }
+[data-theme="dark"] .voucher-btn { border-color: #D4AE6A !important; color: #F3ECE4 !important; }
+
+/* Modulo WhatsApp compatto sul telefono */
+@media (max-width: 767px) {
+  .book-card { padding: 1.25rem 1rem !important; }
+  #serviceOptions, #stylistOptions { display: grid !important; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 1.25rem; }
+  #serviceOptions .book-opt, #stylistOptions .book-opt { display: flex !important; flex-direction: row; align-items: center; justify-content: flex-start; gap: 0.5rem; min-height: 52px; padding: 0.55rem 0.7rem; box-shadow: none; }
+  #serviceOptions .book-opt small, #stylistOptions .book-opt small { display: none; }
+  #serviceOptions .book-opt strong, #stylistOptions .book-opt strong { font-feature-settings: "calt" 0; font-family: var(--font-sans); font-size: 0.9375rem; font-weight: 600; line-height: 1.2; }
+  #stylistOptions .book-opt .opt-left { display: flex; align-items: center; gap: 0.5rem; }
+  #stylistOptions .opt-avatar { width: 34px; height: 34px; }
+  #stylistOptions .book-opt:first-child { grid-column: 1 / -1; }
+  .book-step-title { margin-bottom: 0.6rem !important; }
+  .logistics-card { gap: 1rem !important; padding: 1.25rem !important; }
+  .logistics-box { display: grid; grid-template-columns: auto 1fr; column-gap: 0.85rem; align-items: start; }
+  .logistics-box .ico-box { grid-row: 1 / span 3; width: 2.25rem; height: 2.25rem; margin: 0; }
+  .logistics-box .eyebrow { display: none !important; }
+  .logistics-box h4 { font-size: 1.2rem !important; margin-bottom: 0.15rem !important; }
+  .logistics-box p { font-size: 0.9375rem; }
+}

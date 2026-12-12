@@ -1368,7 +1368,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="aria-a.css?v=20261212e">
+  <link rel="stylesheet" href="aria-a.css?v=20261212h">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
@@ -1418,12 +1418,12 @@
     </a>
 
     <ul class="desktop-nav">
-      <li><a href="#salone">Salone</a></li>
-      <li><a href="#team">Team</a></li>
       <li><a href="servizi.html">Servizi</a></li>
-      <li><a href="prodotti.html">Prodotti</a></li>
       <li><a href="#lavori">Lavori</a></li>
       <li><a href="#recensioni">Recensioni</a></li>
+      <li><a href="#salone">Salone</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="prodotti.html">Prodotti</a></li>
       <li><a href="blog.html">Journal</a></li>
     </ul>
 
@@ -1443,15 +1443,15 @@
   <div class="drawer" id="siteDrawer" role="dialog" aria-modal="true" aria-label="Menu di navigazione">
     <button class="drawer-close" id="closeMenuBtn" type="button">Chiudi ✕</button>
     <nav class="drawer-nav">
-      <a href="#salone" class="drawer-link">Il salone</a>
-      <a href="#team" class="drawer-link">Il team</a>
       <a href="servizi.html" class="drawer-link">Servizi e prezzi</a>
-      <a href="prodotti.html" class="drawer-link">Prodotti</a>
       <a href="#lavori" class="drawer-link">I nostri lavori</a>
       <a href="#recensioni" class="drawer-link">Recensioni</a>
+      <a href="#salone" class="drawer-link">Il salone</a>
+      <a href="#team" class="drawer-link">Il team</a>
+      <a href="prodotti.html" class="drawer-link">Prodotti</a>
       <a href="blog.html" class="drawer-link">Journal</a>
       <a href="#faq" class="drawer-link">Domande frequenti</a>
-      <a href="#prenota" class="drawer-link">Prenota su WhatsApp</a>
+      <a href="#prenota" class="drawer-link" data-prenota>Prenota</a>
     </nav>
     <div class="drawer-info">
       <div style="margin-bottom: 0.75rem; font-weight: 600; color: #FFF; display: flex; align-items: center; gap: 0.5rem;">
@@ -1495,7 +1495,7 @@
           <span id="heroStatusText">Verifica orari…</span>
         </div>
         <p class="hero-desc hero-claim">Biondi, ricci ed erbe tintorie, a 10&nbsp;minuti da&nbsp;Milano.</p>
-        <a href="#prenota" class="hero-btn">
+        <a href="#prenota" class="hero-btn" data-prenota>
           <span>Prenota un appuntamento</span>
         </a>
         <a href="tel:+390299760547" class="hero-call">
@@ -1530,81 +1530,6 @@
           <p>Ogni giovedì siamo aperti dalle 11 alle 20, e la sera ci prendiamo un aperitivo insieme in salone. Più tempo per te, anche dopo il lavoro.</p>
         </div>
         <a href="#prenota" class="giovedi-btn" onclick="var p=document.getElementById('pillGiovedi'); if(p) pickTimeSlot(p, 'Giovedì sera con aperitivo (fino alle 20:00)');">Prenota il giovedì sera</a>
-      </div>
-    </section>
-
-    <section id="salone" class="manifesto">
-      <div class="container manifesto-grid reveal">
-        <div>
-          <h2 class="sec-title" style="margin-bottom: 1.25rem;">
-            Non cambiamo semplicemente i tuoi capelli. <em class="serif italic">Creiamo il modo in cui vuoi sentirti.</em>
-          </h2>
-          <p class="manifesto-p">
-            Presente da oltre 20 anni a Rho, Aria Salon nasce dalla visione di <strong>Vincenzo Lombardo</strong>, stilista con solida formazione internazionale presso le accademie di Francia e Inghilterra.
-          </p>
-        </div>
-        <div>
-          <img src="team/vince-ritratto.jpg" alt="Vincenzo Lombardo, fondatore di Aria Salon" width="640" height="800" class="manifesto-img" loading="lazy" decoding="async">
-        </div>
-      </div>
-      <div class="container erbe reveal">
-        <div class="erbe-testo">
-          <h3 class="erbe-title">Lo scaffale delle erbe tintorie</h3>
-          <p>Biondo, rame, castano, cacao, marron glacé: ogni barattolo è una tonalità di erbe tintorie 100% vegetali. In consulenza scegliamo insieme e mescoliamo quelle giuste per il tuo colore.</p>
-          <a class="btn-primary-sm" href="#prenota">Prenota una consulenza</a>
-        </div>
-        <img class="erbe-foto" src="gallery/salone-erbe-tintorie.jpg" alt="Scaffale con i barattoli delle erbe tintorie, ognuno con l'etichetta della tonalità: biondo, rame, castano, cacao e altre" width="1600" height="1599" loading="lazy" decoding="async">
-      </div>
-    </section>
-
-    <!-- 02 — IL TEAM -->
-    <div class="p-band" aria-hidden="true"></div>
-    <section id="team" class="team-sec">
-      <div class="container reveal">
-        <h2 class="sec-title">Il team</h2>
-        <p class="sec-desc">Quattro persone, ognuna con il suo mestiere. Puoi scegliere con chi prenotare.</p>
-
-        <div class="team-grid">
-          <article class="team-card">
-            <div class="team-avatar has-photo"><img src="team/vince.jpg" alt="Vince, Manager e Stilista" width="600" height="600" loading="lazy" decoding="async"></div>
-            <h3 class="team-name">Vince</h3>
-            <span class="team-role">Manager e Stilista</span>
-            <p class="team-bio">Guida creativa dell'atelier. Sguardo internazionale, formazione tra Francia e Inghilterra, attenzione sartoriale su ogni cliente.</p>
-            <button class="team-book" type="button" onclick="goWhatsApp('Ciao Aria Salon! Vorrei prenotare un appuntamento con Vince.', 'team-vince')">
-              <span>Prenota con Vince</span>
-            </button>
-          </article>
-
-          <article class="team-card">
-            <div class="team-avatar has-photo"><img src="team/annalisa.jpg" alt="Annalisa, Manager e Receptionist" width="600" height="600" loading="lazy" decoding="async"></div>
-            <h3 class="team-name">Annalisa</h3>
-            <span class="team-role">Manager e Receptionist</span>
-            <p class="team-bio">Il primo sorriso che accoglie ogni cliente. Coordina l'agenda dell'atelier con cura, precisione e gentilezza.</p>
-            <button class="team-book" type="button" onclick="goWhatsApp('Ciao Aria Salon! Vorrei fissare un appuntamento.', 'team-annalisa')">
-              <span>Scrivi ad Annalisa</span>
-            </button>
-          </article>
-
-          <article class="team-card">
-            <div class="team-avatar has-photo"><img src="team/marcello.jpg" alt="Marcello, Color Director e Direttore Stilistico" width="600" height="600" loading="lazy" decoding="async"></div>
-            <h3 class="team-name">Marcello</h3>
-            <span class="team-role">Color Director e Direttore Stilistico</span>
-            <p class="team-bio">Specialista in colore e schiariture. Dalle sue mani nascono Air Touch, balayage e tonalità su misura per ogni incarnato.</p>
-            <button class="team-book" type="button" onclick="goWhatsApp('Ciao Aria Salon! Vorrei prenotare un appuntamento con Marcello per un servizio colore.', 'team-marcello')">
-              <span>Prenota con Marcello</span>
-            </button>
-          </article>
-
-          <article class="team-card">
-            <div class="team-avatar has-photo"><img src="team/lisa.jpg" alt="Lisa, Stilista e Colorista" width="600" height="600" loading="lazy" decoding="async"></div>
-            <h3 class="team-name">Lisa</h3>
-            <span class="team-role">Stilista e Colorista</span>
-            <p class="team-bio">Taglio, piega e cura personalizzata. Ascolta, interpreta e costruisce forme che valorizzano ogni tipo di capello.</p>
-            <button class="team-book" type="button" onclick="goWhatsApp('Ciao Aria Salon! Vorrei prenotare un appuntamento con Lisa.', 'team-lisa')">
-              <span>Prenota con Lisa</span>
-            </button>
-          </article>
-        </div>
       </div>
     </section>
 
@@ -1704,75 +1629,8 @@
       </div>
     </section>
 
-    <section class="mirror-break">
-      <div class="mirror-break-inner reveal">
-        <h2>Il tuo prossimo look<br><em class="serif italic">inizia prima dello specchio.</em></h2>
-        <p style="margin-top: 1rem; font-size: 0.9375rem; opacity: 0.85;">Comincia da come vuoi sentirti.</p>
-      </div>
-    </section>
-
-    <section id="look" class="look-sec">
-      <div class="container look-split reveal">
-        <div>
-          <h2 class="sec-title" style="color: #FFF;">Trova il tuo stile</h2>
-          <p style="font-size: 0.9375rem; color: var(--text-light-muted); line-height: 1.6;">
-            Scegli il mood che ti rappresenta. Nessun algoritmo: solo le tue sensazioni e una consulenza d'immagine su misura con i nostri stylist in atelier.
-          </p>
-          <div class="look-pills">
-            <button class="look-pill active" type="button" onclick="switchMood('Essential', 'Linee pure, equilibrio sartoriale, nessun eccesso.', 'gallery/gallery-08.jpg', this)"><span>Essential</span><span>01</span></button>
-            <button class="look-pill" type="button" onclick="switchMood('Bold', 'Contrasto deciso, carattere e luminosità forte.', 'gallery/gallery-07.jpg', this)"><span>Bold</span><span>02</span></button>
-            <button class="look-pill" type="button" onclick="switchMood('Elegant', 'Lucentezza classica e morbidezza senza tempo.', 'gallery/gallery-06.jpg', this)"><span>Elegant</span><span>03</span></button>
-            <button class="look-pill" type="button" onclick="switchMood('Natural', 'Movimento libero, sfumature baciate dal sole.', 'gallery/gallery-05.jpg', this)"><span>Natural</span><span>04</span></button>
-          </div>
-          <a href="#prenota" id="moodActionBtn" class="look-cta"><span>Chiedi questo stile su WhatsApp</span></a>
-        </div>
-        <div>
-          <div class="look-stage">
-            <img width="731" height="1020" id="stageImg" src="gallery/gallery-08.jpg" alt="Esempio di stile Essential" class="look-stage-img" loading="lazy" decoding="async">
-            <div class="look-stage-meta">
-              <h3 id="stageTitle">Essential</h3>
-              <p id="stageDesc">Linee pure, equilibrio sartoriale, nessun eccesso.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="esperienza">
-      <div class="container reveal">
-        <h2 class="sec-title">Com'è un appuntamento da noi</h2>
-        <p class="sec-desc">Dal momento in cui entri in Corso Garibaldi 56, tutto è pensato per farti rallentare.</p>
-        <div class="exp-track">
-          <div class="exp-item">
-            <img class="exp-foto" src="gallery/salone-attesa.jpg" alt="Angolo d'attesa con tavolino, poltroncina e albero di Natale accanto alla porta sul cortile" width="1889" height="1063" loading="lazy" decoding="async">
-            <span class="exp-item-num">1. Accoglienza</span>
-            <h3>Ingresso</h3>
-            <p>Un momento per staccare dal ritmo quotidiano e respirare l'atmosfera del nostro atelier.</p>
-          </div>
-          <div class="exp-item">
-            <img class="exp-foto" src="gallery/salone-poltrone.jpg" alt="Due poltrone rosse una di fronte all'altra ai lati di un carrello da lavoro, accanto alla carta da parati rosa" width="1887" height="1063" loading="lazy" decoding="async">
-            <span class="exp-item-num">2. Diagnosi</span>
-            <h3>Consulenza</h3>
-            <p>Prima delle forbici: diagnosi della struttura del capello e studio morfologico del viso.</p>
-          </div>
-          <div class="exp-item">
-            <img class="exp-foto" src="gallery/salone-lavaggio.jpg" alt="Zona lavaggio con tre lavatesta e poltrone marroni, dietro gli scaffali con prodotti e asciugamani" width="1868" height="1052" loading="lazy" decoding="async">
-            <span class="exp-item-num">3. Hair spa</span>
-            <h3>Lavaggio & Cura</h3>
-            <p>Detersione botanica, trattamento protettivo e massaggio distensivo.</p>
-          </div>
-          <div class="exp-item">
-            <img class="exp-foto" src="gallery/salone-postazione.jpg" alt="Postazione con specchio ovale, mensole bianche e poltrona da taglio" width="1949" height="1098" loading="lazy" decoding="async">
-            <span class="exp-item-num">4. Finish</span>
-            <h3>Risultato</h3>
-            <p>Asciugatura sartoriale e lucentezza naturale che senti subito tua.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 07 — GALLERY LAVORI -->
     <div class="p-band" aria-hidden="true"></div>
+    <!-- 07 — GALLERY LAVORI -->
     <section id="lavori" class="gallery-sec">
       <div class="container reveal">
         <div class="gallery-intro">
@@ -1789,7 +1647,7 @@
           <button class="gallery-filter" type="button" data-filter="riccio" role="tab" aria-selected="false">Ricci</button>
         </div>
 
-        <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-grid ridotta" id="galleryGrid">
           <button class="gallery-item" type="button" aria-label="Apri foto" data-category="taglio">
             <img width="141" height="176" src="gallery/gallery-01.jpg" alt="Schiaritura bionda su capelli lunghi mossi" loading="lazy" decoding="async">
             <span class="gallery-caption">Schiaritura bionda · Onde</span>
@@ -1827,6 +1685,8 @@
             <span class="gallery-caption">Rame · Caschetto con frangia</span>
           </button>
         </div>
+
+        <div class="gallery-more-wrap"><button class="gallery-more" id="galleryMore" type="button" onclick="document.getElementById('galleryGrid').classList.remove('ridotta'); this.parentNode.remove();">Mostra altri lavori</button></div>
 
         <div class="gallery-footer">
           <a href="https://www.instagram.com/ariasalon.milano/" target="_blank" rel="noopener" class="gallery-ig-btn">
@@ -1969,78 +1829,111 @@
       </div>
     </section>
 
-    <section id="cura">
-      <div class="container reveal">
-        <h2 class="sec-title">Dopo il salone</h2>
-        <p class="sec-desc">I nostri consigli per mantenere la lucentezza nel tempo e l'opzione regalo su misura.</p>
-        <div class="features-grid">
-          <div class="feature-card">
-            <svg class="ico ico-box" aria-hidden="true"><use href="#ico-prodotti"/></svg>
-            <span class="eyebrow">Routine Roverhair</span>
-            <h3>Cura a Casa a 360°</h3>
-            <p>Il segreto di un colore duraturo è una corretta manutenzione domiciliare. Selezioniamo per te shampoo privi di solfati e trattamenti idratanti botanici per preservare lo stelo fino a 90 giorni.</p>
-            <a href="https://wa.me/390299760547?text=Ciao%20Aria%20Salon%2C%20vorrei%20informazioni%20sui%20prodotti%20Roverhair%20per%20la%20cura%20a%20casa."
-               onclick="event.preventDefault(); goWhatsApp('Ciao Aria Salon, vorrei informazioni sui prodotti Roverhair per la cura a casa.', 'cura-roverhair');"
-               target="_blank" rel="noopener"
-               style="color: var(--gold-dark); font-weight: 700; text-transform: uppercase; font-size: 0.8125rem; letter-spacing: 0.12em; text-decoration: none;">Chiedi un consiglio sui prodotti</a>
-          </div>
-          <div class="feature-card">
-            <svg class="ico ico-box" aria-hidden="true"><use href="#ico-regalo"/></svg>
-            <span class="eyebrow">Voucher regalo</span>
-            <h3>Regala un'Esperienza</h3>
-            <p>Desideri donare un cambio look, una seduta Air Touch o un rituale rigenerante Gold20 a una persona speciale? Prepariamo un voucher regalo elegante ritirabile in atelier o inviabile in digitale.</p>
-            <a href="https://wa.me/390299760547?text=Ciao%20Aria%20Salon%2C%20vorrei%20regalare%20un%20voucher%20esperienza%20ad%20una%20persona%20speciale.%20Come%20funziona%3F"
-               onclick="event.preventDefault(); goWhatsApp('Ciao Aria Salon, vorrei regalare un voucher esperienza ad una persona speciale. Come funziona?', 'voucher-regalo');"
-               target="_blank" rel="noopener"
-               style="color: var(--gold-dark); font-weight: 700; text-transform: uppercase; font-size: 0.8125rem; letter-spacing: 0.12em; text-decoration: none;">Chiedi un voucher regalo</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 10 — BOUTIQUE PRODOTTI ROVERHAIR -->
     <div class="p-band" aria-hidden="true"></div>
-    <section id="prodotti" class="shop-sec">
-      <div class="container reveal">
-        <h2 class="sec-title">I prodotti Roverhair</h2>
-        <p class="sec-desc">Linee professionali <strong>Gaudium Rituals</strong>, <strong>Authentic</strong>, <strong>Curl On</strong>, <strong>Blonder</strong>, <strong>pH Saver</strong>, <strong>Smoother</strong>, <strong>Ultimate Nutris</strong> e <strong>Somnium</strong>. Ecco alcuni dei preferiti dalle nostre clienti: aggiungili al carrello, invia l'ordine su WhatsApp e ritirali in atelier a Rho.</p>
+    <section id="salone" class="manifesto">
+      <div class="container manifesto-grid reveal">
+        <div>
+          <h2 class="sec-title" style="margin-bottom: 1.25rem;">
+            Non cambiamo semplicemente i tuoi capelli. Creiamo il modo in cui vuoi sentirti.
+          </h2>
+          <p class="manifesto-p">
+            Presente da oltre 20 anni a Rho, Aria Salon nasce dalla visione di <strong>Vincenzo Lombardo</strong>, stilista con solida formazione internazionale presso le accademie di Francia e Inghilterra.
+          </p>
+        </div>
+        <div>
+          <img src="team/vince-ritratto.jpg" alt="Vincenzo Lombardo, fondatore di Aria Salon" width="640" height="800" class="manifesto-img" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="container erbe reveal">
+        <div class="erbe-testo">
+          <h3 class="erbe-title">Lo scaffale delle erbe tintorie</h3>
+          <p>Biondo, rame, castano, cacao, marron glacé: ogni barattolo è una tonalità di erbe tintorie 100% vegetali. In consulenza scegliamo insieme e mescoliamo quelle giuste per il tuo colore.</p>
+          <a class="btn-primary-sm" href="#prenota">Prenota una consulenza</a>
+        </div>
+        <img class="erbe-foto" src="gallery/salone-erbe-tintorie.jpg" alt="Scaffale con i barattoli delle erbe tintorie, ognuno con l'etichetta della tonalità: biondo, rame, castano, cacao e altre" width="1600" height="1599" loading="lazy" decoding="async">
+      </div>
+    </section>
 
-        <div class="featured-scroller" id="featuredProducts" aria-label="Prodotti in evidenza"></div>
-        <div class="shop-all-wrap">
-          <a href="prodotti.html" class="shop-all-btn">Vedi tutti i prodotti</a>
+    <section id="esperienza">
+      <div class="container reveal">
+        <h2 class="sec-title">Com'è un appuntamento da noi</h2>
+        <p class="sec-desc">Dal momento in cui entri in Corso Garibaldi 56, tutto è pensato per farti rallentare.</p>
+        <div class="exp-track">
+          <div class="exp-item">
+            <img class="exp-foto" src="gallery/salone-attesa.jpg" alt="Angolo d'attesa con tavolino, poltroncina e albero di Natale accanto alla porta sul cortile" width="1889" height="1063" loading="lazy" decoding="async">
+            <span class="exp-item-num">1. Accoglienza</span>
+            <h3>Ingresso</h3>
+            <p>Un momento per staccare dal ritmo quotidiano e respirare l'atmosfera del nostro atelier.</p>
+          </div>
+          <div class="exp-item">
+            <img class="exp-foto" src="gallery/salone-poltrone.jpg" alt="Due poltrone rosse una di fronte all'altra ai lati di un carrello da lavoro, accanto alla carta da parati rosa" width="1887" height="1063" loading="lazy" decoding="async">
+            <span class="exp-item-num">2. Diagnosi</span>
+            <h3>Consulenza</h3>
+            <p>Prima delle forbici: diagnosi della struttura del capello e studio morfologico del viso.</p>
+          </div>
+          <div class="exp-item">
+            <img class="exp-foto" src="gallery/salone-lavaggio.jpg" alt="Zona lavaggio con tre lavatesta e poltrone marroni, dietro gli scaffali con prodotti e asciugamani" width="1868" height="1052" loading="lazy" decoding="async">
+            <span class="exp-item-num">3. Trattamento</span>
+            <h3>Lavaggio & Cura</h3>
+            <p>Detersione botanica, trattamento protettivo e massaggio distensivo.</p>
+          </div>
+          <div class="exp-item">
+            <img class="exp-foto" src="gallery/salone-postazione.jpg" alt="Postazione con specchio ovale, mensole bianche e poltrona da taglio" width="1949" height="1098" loading="lazy" decoding="async">
+            <span class="exp-item-num">4. Piega</span>
+            <h3>Risultato</h3>
+            <p>Asciugatura sartoriale e lucentezza naturale che senti subito tua.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="faq">
+    <div class="p-band" aria-hidden="true"></div>
+    <!-- 02 — IL TEAM -->
+    <section id="team" class="team-sec">
       <div class="container reveal">
-        <h2 class="sec-title">Domande frequenti</h2>
-        <p class="sec-desc">Tutto quello che è utile sapere prima di accomodarti in salone.</p>
-        <div class="faq-mini-list">
-          <div class="faq-mini-item">
-            <button class="faq-mini-q" type="button"><span>Come posso disdire o spostare un appuntamento?</span><span>↓</span></button>
-            <div class="faq-mini-a">Puoi disdire o spostare l'appuntamento senza costi fino a 48 ore prima: scrivici su WhatsApp o chiamaci allo 02 99760547. Avvisarci in tempo ci permette di offrire il posto a un'altra persona.</div>
-          </div>
-          <div class="faq-mini-item">
-            <button class="faq-mini-q" type="button"><span>Posso prenotare online?</span><span>↓</span></button>
-            <div class="faq-mini-a">Sì: con "Prenota online" scegli servizio, stylist, giorno e orario tra quelli liberi e l'appuntamento entra subito nella nostra agenda. Se preferisci, puoi sempre scriverci su WhatsApp o chiamarci allo 02 99760547.</div>
-          </div>
-          <div class="faq-mini-item">
-            <button class="faq-mini-q" type="button"><span>Siete aperti anche la sera?</span><span>↓</span></button>
-            <div class="faq-mini-a">Sì, il giovedì facciamo orario prolungato: apriamo alle 11 e restiamo aperti fino alle 20. La sera c'è anche un aperitivo in salone, da gustare insieme.</div>
-          </div>
-          <div class="faq-mini-item">
-            <button class="faq-mini-q" type="button"><span>Ogni quanto tempo va ritoccato l'Air Touch o il Balayage?</span><span>↓</span></button>
-            <div class="faq-mini-a">La sfumatura micrometrica cresce senza creare stacchi orizzontali evidenti. In media il ritocco completo si effettua ogni 4–6 mesi, con un semplice Gloss intermedio ogni 8–10 settimane per esaltare la luce.</div>
-          </div>
-          <div class="faq-mini-item">
-            <button class="faq-mini-q" type="button"><span>Dove posso parcheggiare nei pressi del salone a Rho?</span><span>↓</span></button>
-            <div class="faq-mini-a">Lungo Corso Garibaldi e nelle vicine Via Meda e Piazza Visconti sono disponibili numerosi posti auto gratuiti e a disco orario. Inoltre, la stazione FS di Rho dista soli 5 minuti a piedi.</div>
-          </div>
-          <div class="faq-mini-item">
-            <button class="faq-mini-q" type="button"><span>Posso inviare una foto dei miei capelli prima di prenotare?</span><span>↓</span></button>
-            <div class="faq-mini-a">Assolutamente sì. Puoi scriverci su WhatsApp inviando una foto alla luce naturale dei tuoi capelli attuali e una del risultato che desideri: ti forniremo tempi esatti e preventivo preliminare.</div>
-          </div>
+        <h2 class="sec-title">Il team</h2>
+        <p class="sec-desc">Quattro persone, ognuna con il suo mestiere. Puoi scegliere con chi prenotare.</p>
+
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-avatar has-photo"><img src="team/vince.jpg" alt="Vince, Manager e Stilista" width="600" height="600" loading="lazy" decoding="async"></div>
+            <h3 class="team-name">Vince</h3>
+            <span class="team-role">Manager e Stilista</span>
+            <p class="team-bio">Guida creativa dell'atelier. Sguardo internazionale, formazione tra Francia e Inghilterra, attenzione sartoriale su ogni cliente.</p>
+            <button class="team-book" type="button" data-prenota data-wa-msg="Ciao Aria Salon! Vorrei prenotare un appuntamento con Vince." data-wa-label="team-vince">
+              <span>Prenota con Vince</span>
+            </button>
+          </article>
+
+          <article class="team-card">
+            <div class="team-avatar has-photo"><img src="team/annalisa.jpg" alt="Annalisa, Manager e Receptionist" width="600" height="600" loading="lazy" decoding="async"></div>
+            <h3 class="team-name">Annalisa</h3>
+            <span class="team-role">Manager e Receptionist</span>
+            <p class="team-bio">Il primo sorriso che accoglie ogni cliente. Coordina l'agenda dell'atelier con cura, precisione e gentilezza.</p>
+            <button class="team-book" type="button" data-prenota data-wa-msg="Ciao Aria Salon! Vorrei fissare un appuntamento." data-wa-label="team-annalisa">
+              <span>Scrivi ad Annalisa</span>
+            </button>
+          </article>
+
+          <article class="team-card">
+            <div class="team-avatar has-photo"><img src="team/marcello.jpg" alt="Marcello, Color Director e Direttore Stilistico" width="600" height="600" loading="lazy" decoding="async"></div>
+            <h3 class="team-name">Marcello</h3>
+            <span class="team-role">Color Director e Direttore Stilistico</span>
+            <p class="team-bio">Specialista in colore e schiariture. Dalle sue mani nascono Air Touch, balayage e tonalità su misura per ogni incarnato.</p>
+            <button class="team-book" type="button" data-prenota data-wa-msg="Ciao Aria Salon! Vorrei prenotare un appuntamento con Marcello per un servizio colore." data-wa-label="team-marcello">
+              <span>Prenota con Marcello</span>
+            </button>
+          </article>
+
+          <article class="team-card">
+            <div class="team-avatar has-photo"><img src="team/lisa.jpg" alt="Lisa, Stilista e Colorista" width="600" height="600" loading="lazy" decoding="async"></div>
+            <h3 class="team-name">Lisa</h3>
+            <span class="team-role">Stilista e Colorista</span>
+            <p class="team-bio">Taglio, piega e cura personalizzata. Ascolta, interpreta e costruisce forme che valorizzano ogni tipo di capello.</p>
+            <button class="team-book" type="button" data-prenota data-wa-msg="Ciao Aria Salon! Vorrei prenotare un appuntamento con Lisa." data-wa-label="team-lisa">
+              <span>Prenota con Lisa</span>
+            </button>
+          </article>
         </div>
       </div>
     </section>
@@ -2172,6 +2065,62 @@
         </div>
       </div>
     </section>
+
+    <div class="p-band" aria-hidden="true"></div>
+    <!-- 10 — BOUTIQUE PRODOTTI ROVERHAIR -->
+    <section id="prodotti" class="shop-sec">
+      <div class="container reveal">
+        <h2 class="sec-title">I prodotti Roverhair</h2>
+        <p class="sec-desc">Linee professionali <strong>Gaudium Rituals</strong>, <strong>Authentic</strong>, <strong>Curl On</strong>, <strong>Blonder</strong>, <strong>pH Saver</strong>, <strong>Smoother</strong>, <strong>Ultimate Nutris</strong> e <strong>Somnium</strong>. Ecco alcuni dei preferiti dalle nostre clienti: aggiungili al carrello, invia l'ordine su WhatsApp e ritirali in atelier a Rho.</p>
+
+        <div class="featured-scroller" id="featuredProducts" aria-label="Prodotti in evidenza"></div>
+        <div class="shop-all-wrap">
+          <a href="prodotti.html" class="shop-all-btn">Vedi tutti i prodotti</a>
+        </div>
+        <div class="voucher-row">
+          <svg class="ico ico-box" aria-hidden="true"><use href="#ico-regalo"/></svg>
+          <div>
+            <h3>Regala un'esperienza</h3>
+            <p>Un voucher per un cambio look, un Air Touch o una ricostruzione Gold 20: da ritirare in salone o da inviare in digitale.</p>
+          </div>
+          <button class="voucher-btn" type="button" onclick="goWhatsApp('Ciao Aria Salon, vorrei regalare un voucher a una persona speciale. Come funziona?', 'voucher-regalo')">Chiedi un voucher regalo</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container reveal">
+        <h2 class="sec-title">Domande frequenti</h2>
+        <p class="sec-desc">Tutto quello che è utile sapere prima di accomodarti in salone.</p>
+        <div class="faq-mini-list">
+          <div class="faq-mini-item">
+            <button class="faq-mini-q" type="button"><span>Come posso disdire o spostare un appuntamento?</span><span>↓</span></button>
+            <div class="faq-mini-a">Puoi disdire o spostare l'appuntamento senza costi fino a 48 ore prima: scrivici su WhatsApp o chiamaci allo 02 99760547. Avvisarci in tempo ci permette di offrire il posto a un'altra persona.</div>
+          </div>
+          <div class="faq-mini-item">
+            <button class="faq-mini-q" type="button"><span>Posso prenotare online?</span><span>↓</span></button>
+            <div class="faq-mini-a">Sì: con "Prenota online" scegli servizio, stylist, giorno e orario tra quelli liberi e l'appuntamento entra subito nella nostra agenda. Se preferisci, puoi sempre scriverci su WhatsApp o chiamarci allo 02 99760547.</div>
+          </div>
+          <div class="faq-mini-item">
+            <button class="faq-mini-q" type="button"><span>Siete aperti anche la sera?</span><span>↓</span></button>
+            <div class="faq-mini-a">Sì, il giovedì facciamo orario prolungato: apriamo alle 11 e restiamo aperti fino alle 20. La sera c'è anche un aperitivo in salone, da gustare insieme.</div>
+          </div>
+          <div class="faq-mini-item">
+            <button class="faq-mini-q" type="button"><span>Ogni quanto tempo va ritoccato l'Air Touch o il Balayage?</span><span>↓</span></button>
+            <div class="faq-mini-a">La sfumatura micrometrica cresce senza creare stacchi orizzontali evidenti. In media il ritocco completo si effettua ogni 4–6 mesi, con un semplice Gloss intermedio ogni 8–10 settimane per esaltare la luce.</div>
+          </div>
+          <div class="faq-mini-item">
+            <button class="faq-mini-q" type="button"><span>Dove posso parcheggiare nei pressi del salone a Rho?</span><span>↓</span></button>
+            <div class="faq-mini-a">Lungo Corso Garibaldi e nelle vicine Via Meda e Piazza Visconti sono disponibili numerosi posti auto gratuiti e a disco orario. Inoltre, la stazione FS di Rho dista soli 5 minuti a piedi.</div>
+          </div>
+          <div class="faq-mini-item">
+            <button class="faq-mini-q" type="button"><span>Posso inviare una foto dei miei capelli prima di prenotare?</span><span>↓</span></button>
+            <div class="faq-mini-a">Assolutamente sì. Puoi scriverci su WhatsApp inviando una foto alla luce naturale dei tuoi capelli attuali e una del risultato che desideri: ti forniremo tempi esatti e preventivo preliminare.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <div class="motif-band" aria-hidden="true"></div>
@@ -2374,7 +2323,7 @@
     });
 
     let currentMood = 'Essential';
-    window.switchMood = function(name, desc, img, btn) {
+    window.switchMood = window.switchMood || function(name, desc, img, btn) {
       document.querySelectorAll('.look-pill').forEach(p => p.classList.remove('active'));
       btn.classList.add('active');
       const el = document.getElementById('stageImg');
@@ -2920,5 +2869,6 @@
     })();
   </script>
 <script src="shop.js" defer></script>
+<script src="prenota.js" defer></script>
 </body>
 </html>
