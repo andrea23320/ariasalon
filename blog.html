@@ -372,7 +372,7 @@
       .back-to-top { bottom: 2rem; right: 2rem; width: 50px; height: 50px; }
     }
   </style>
-  <link rel="stylesheet" href="aria-a.css?v=20261214d">
+  <link rel="stylesheet" href="aria-a.css?v=20261214h">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Salta al contenuto principale</a>
@@ -401,7 +401,7 @@
     <div class="header-actions">
       <div class="salon-status-badge" id="salonLiveBadge">
         <span class="status-dot" id="statusDot"></span>
-        <span id="statusText">Orari Atelier</span>
+        <span id="statusText">Orari</span>
       </div>
       <a href="index.html#prenota" class="header-book-btn">Prenota</a>
       <button class="nav-toggle" id="openMenuBtn" aria-label="Apri Menu" aria-expanded="false" aria-controls="siteDrawer" type="button"><span>Menu</span><div class="nav-toggle-bars"></div></button>
@@ -437,13 +437,25 @@
           <span>Journal</span>
         </div>
         <h1>Consigli, guide e <em>ispirazione.</em></h1>
-        <p>Il diario dell'atelier: piccole guide pratiche per prenderti cura dei tuoi capelli a casa, tra un appuntamento e l'altro.</p>
+        <p>Il diario del salone: piccole guide pratiche per prenderti cura dei tuoi capelli a casa, tra un appuntamento e l'altro.</p>
       </div>
     </section>
 
     <section class="blog-grid">
       <div class="container reveal">
         <div class="blog-cards">
+          <a class="blog-card" href="blog/erbe-tintorie.html">
+            <div class="blog-card-img-wrap">
+              <img width="1600" height="1599" class="blog-card-img" src="gallery/salone-erbe-tintorie.jpg" alt="Scaffale con i barattoli delle erbe tintorie del salone" loading="lazy" decoding="async">
+            </div>
+            <div class="blog-card-body">
+              <span class="blog-card-cat">Colore · Erbe tintorie</span>
+              <h2 class="blog-card-title">Erbe tintorie: cosa sono e per chi sono adatte</h2>
+              <p class="blog-card-excerpt">Henné, indigo, cassia: come colorano, cosa possono fare e cosa no, e come si mantengono. Una guida semplice per capire se fanno per te.</p>
+              <span class="blog-card-meta">Leggi l'articolo</span>
+            </div>
+          </a>
+
           <a class="blog-card" href="blog/mantenere-biondo.html">
             <div class="blog-card-img-wrap">
               <img width="574" height="1020" class="blog-card-img" src="gallery/gallery-05.jpg" alt="Come mantenere il biondo" loading="lazy" decoding="async">
@@ -510,7 +522,7 @@
           <span>Corso Giuseppe Garibaldi 56, Rho (MI)</span>
         </div>
         <div class="footer-copy">
-          © 2026 Aria Salon Milano · Corso Giuseppe Garibaldi 56, Rho (MI)
+          © 2026 Aria Salon · Corso Giuseppe Garibaldi 56, Rho (MI)
           <div class="footer-legal-links">
             <a href="#privacy" onclick="openPolicy('privacy'); return false;">Privacy Policy</a>
             <a href="#cookie" onclick="openPolicy('cookie'); return false;">Cookie Policy</a>
@@ -680,6 +692,6 @@
     if (modalEl) modalEl.addEventListener('click', function(e){ if (e.target === modalEl) closePolicy(); });
   </script>
 
-<script src="prenota.js" defer></script>
+<script src="prenota.js?v=20261214" defer></script>
 </body>
 </html>

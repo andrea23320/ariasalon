@@ -21,7 +21,7 @@ html, body { background-color: var(--bg-cream); }
 .team-sec, .shop-sec, section.alt { background: var(--bg-cream) !important; }
 
 /* Titoli: niente parola evidenziata in corsivo dorato */
-.sec-title em, h1 em, h2 em, .page-hero h1 em, .cta-banner h2 em, .article-hero h1 em { font-style: normal !important; color: inherit !important; }
+.sec-title em, h1 em, h2 em, .page-hero h1 em, .cta-banner h2 em, .article-hero h1 em, h3 em, .article-cta h3 em { font-style: normal !important; color: inherit !important; }
 
 /* Fascia della carta da parati come separatore tra i blocchi principali */
 .p-band { height: 34px; background: url(img/motivo-aria.svg) left center / 124px auto repeat-x; }
@@ -351,3 +351,38 @@ textarea.book-input { resize: vertical; min-height: 96px; }
 .esito-alternativa { margin-top: 0.75rem !important; font-size: 0.875rem !important; }
 .esito-alternativa a { color: inherit; }
 .link-btn { background: none; border: 0; padding: 0.7rem 0; margin: -0.7rem 0; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+/* Prima schermata: telefono e WhatsApp */
+.hero-contatti { display: flex; flex-wrap: wrap; justify-content: center; column-gap: 0.9rem; margin-top: 0.6rem; }
+.hero-contatti .hero-call { margin-top: 0; letter-spacing: 0.02em; font-size: 0.9375rem; }
+
+/* Calcolatore: scelte a griglia, testi leggibili */
+.estimator-options { display: grid !important; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+.est-btn { font-size: 0.9375rem !important; text-align: left; line-height: 1.25; width: 100%; }
+#estLengthOpts { grid-template-columns: repeat(3, 1fr); }
+.est-metric-label { font-size: 0.9375rem !important; }
+.est-nota { display: block; color: var(--text-muted); font-size: 0.875rem; margin-top: 0.75rem; line-height: 1.45; }
+@media (max-width: 767px) {
+  #estLengthOpts { grid-template-columns: 1fr 1fr 1fr; }
+  #estLengthOpts .est-btn { justify-content: center; text-align: center; padding: 0.55rem 0.4rem; }
+}
+#estLengthOpts .est-btn { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+#estLengthOpts .est-btn br { display: none; }
+#estLengthOpts .est-btn small { font-size: 0.75rem; font-weight: 500; opacity: 0.75; margin-top: 0.1rem; }
+
+/* Testi leggibili (minimo 15 px) e niente maiuscoletto nei testi */
+.product-desc, .products-count, .sp-role, .cookie-text, .reviews-count { font-size: 0.9375rem !important; }
+.reviews-count { text-transform: none !important; letter-spacing: 0 !important; }
+.book-opt small { font-size: 0.875rem; }
+.service-panel-bar { font-size: 0.9375rem !important; text-transform: none !important; letter-spacing: 0 !important; }
+.gallery-caption { text-transform: none !important; letter-spacing: 0 !important; font-size: 0.9375rem !important; }
+.blog-card-meta { text-transform: none !important; letter-spacing: 0 !important; font-size: 0.9375rem !important; }
+.cookie-btn { font-size: 0.875rem !important; text-transform: none !important; letter-spacing: 0 !important; }
+
+/* Pagina prodotti: consigliati dal salone */
+.product-thumb { position: relative; }
+.product-badge { display: inline-block; align-self: flex-start; justify-self: start; width: auto; margin: 0.6rem 0 0.1rem; background: #241B17; color: #F3ECE4; font-size: 0.75rem; font-weight: 600; padding: 0.25rem 0.5rem; border-radius: 2px; line-height: 1.25; }
+[data-theme="dark"] .product-badge { background: #D4AE6A !important; color: #1A1411 !important; }
+.booking-recap, .booking-recap strong { font-size: 0.9375rem !important; }
+.footer-col p { font-size: 0.9375rem !important; }
+.map-gate-load { font-size: 0.875rem !important; }

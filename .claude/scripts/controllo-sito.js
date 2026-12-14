@@ -11,7 +11,7 @@ catch (e) { console.error('Playwright non trovato. Installalo con: npm i -g play
 const ROOT = path.resolve(__dirname, '..', '..');
 const PAGINE = process.argv.slice(2).length ? process.argv.slice(2) : [
   'index.html', 'servizi.html', 'prodotti.html', 'blog.html', '404.html',
-  'blog/mantenere-biondo.html', 'blog/capelli-ricci-guida.html', 'blog/air-touch-vs-balayage.html'
+  'blog/mantenere-biondo.html', 'blog/capelli-ricci-guida.html', 'blog/air-touch-vs-balayage.html', 'blog/erbe-tintorie.html'
 ];
 const VISTE = [
   ['computer', { viewport: { width: 1440, height: 900 } }],

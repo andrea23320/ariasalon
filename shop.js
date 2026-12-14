@@ -395,7 +395,9 @@ var PRODUCTS = [
     img.src = p.img; img.alt = 'Roverhair ' + p.line + ' ' + p.name;
     img.loading = 'lazy'; img.decoding = 'async';
     thumb.appendChild(img);
-    top.append(thumb, el('div', 'product-line', p.line), el('h3', 'product-title', p.name), el('p', 'product-desc', p.short));
+    top.append(thumb);
+    if (p.featured && $('productsGrid')) top.append(el('span', 'product-badge', 'Consigliato'));
+    top.append(el('div', 'product-line', p.line), el('h3', 'product-title', p.name), el('p', 'product-desc', p.short));
     var foot = el('div', 'product-footer');
     var add = el('button', 'product-add-btn', '+');
     add.type = 'button';
@@ -527,7 +529,9 @@ var PRODUCTS = [
   /* ----- Pagina prodotti: catalogo completo + filtri ----- */
   var grid = $('productsGrid');
   if (grid) {
-    PRODUCTS.forEach(function (p) { grid.appendChild(card(p)); });
+    /* consigliati dal salone per primi */
+    PRODUCTS.filter(function (p) { return p.featured; }).concat(PRODUCTS.filter(function (p) { return !p.featured; }))
+      .forEach(function (p) { grid.appendChild(card(p)); });
     var count = $('productsCount');
     var filters = document.querySelectorAll('.shop-filter');
     function apply(f) {

@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <script src="tema.js"></script>
-  <title>Aria Salon | Parrucchiere a Rho — Taglio, Colore, Air Touch</title>
-  <meta name="description" content="Aria Salon, parrucchiere a Rho da oltre 20 anni, a 10 minuti da Milano: specialisti in biondi, ricci ed erbe tintorie. Corso Garibaldi 56. Prenota su WhatsApp.">
+  <title>Aria Salon | Parrucchiere a Rho — Biondi, Ricci ed Erbe Tintorie</title>
+  <meta name="description" content="Aria Salon, parrucchiere a Rho da oltre 20 anni, a 10 minuti da Milano: specialisti in biondi, ricci ed erbe tintorie. Corso Garibaldi 56. Prenota su WhatsApp o via email.">
   <link rel="canonical" href="https://andrea23320.github.io/ariasalon/">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Aria Salon Rho">
@@ -1305,7 +1305,7 @@
     "@context": "https://schema.org",
     "@type": "HairSalon",
     "name": "Aria Salon",
-    "description": "Atelier di bellezza a Rho. Specialisti in Air Touch, Balayage sartoriale e salute del capello.",
+    "description": "Parrucchiere a Rho, a 10 minuti da Milano: specialisti in biondi, ricci ed erbe tintorie.",
     "image": "https://andrea23320.github.io/ariasalon/img/og-aria.jpg",
     "url": "https://andrea23320.github.io/ariasalon/",
     "telephone": "+39-02-99760547",
@@ -1327,7 +1327,7 @@
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Consulenza 20xte", "description": "Ascolto e confronto personalizzato per definire o rinnovare il look. Gratuita se si prosegue con il servizio, su prenotazione" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Erbe tintorie", "description": "Colorazione con erbe tintorie 100% vegetali" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Schiariture", "description": "Balayage, babylights, Air Touch, freestyle, Love Light, Mousy Effect e schiariture 3D" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Taglio Sartoriale" }, "price": "40", "priceCurrency": "EUR" },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Taglio" }, "price": "40", "priceCurrency": "EUR" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Air Touch / Balayage" }, "price": "90", "priceCurrency": "EUR" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Styling & Piega" }, "price": "25", "priceCurrency": "EUR" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ricostruzione Gold 20" }, "price": "40", "priceCurrency": "EUR" }
@@ -1367,7 +1367,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="aria-a.css?v=20261214d">
+  <link rel="stylesheet" href="aria-a.css?v=20261214h">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
@@ -1429,7 +1429,7 @@
     <div class="header-actions">
       <div class="salon-status-badge" id="salonLiveBadge">
         <span class="status-dot" id="statusDot"></span>
-        <span id="statusText">Orari Atelier</span>
+        <span id="statusText">Orari</span>
       </div>
       <a href="#prenota" class="header-book-btn">Prenota</a>
       <button class="nav-toggle" id="openMenuBtn" aria-label="Apri Menu Mobile" aria-expanded="false" aria-controls="siteDrawer" type="button">
@@ -1497,9 +1497,10 @@
         <a href="#prenota" class="hero-btn" data-prenota>
           <span>Prenota un appuntamento</span>
         </a>
-        <a href="tel:+390299760547" class="hero-call">
-          oppure chiama ora: <strong>02 99760547</strong>
-        </a>
+        <div class="hero-contatti">
+          <a href="tel:+390299760547" class="hero-call">oppure chiama <strong>02 99760547</strong></a>
+          <a href="https://wa.me/390299760547" class="hero-call" target="_blank" rel="noopener" onclick="event.preventDefault(); goWhatsApp('Ciao Aria Salon! Vorrei un appuntamento.', 'hero-wa');">o scrivici su <strong>WhatsApp</strong></a>
+        </div>
       </div>
 
       <a href="#salone" class="hero-scroll" aria-label="Scorri verso il basso">
@@ -1543,16 +1544,16 @@
             <div class="estimator-col">
               <h4>1. Quanto sono lunghi i tuoi capelli?</h4>
               <div class="estimator-options" id="estLengthOpts">
-                <button class="est-btn active" type="button" onclick="selectEstLength(this, 'corti')">Corti (Sopra le spalle)</button>
-                <button class="est-btn" type="button" onclick="selectEstLength(this, 'medi')">Medi (Alle spalle)</button>
-                <button class="est-btn" type="button" onclick="selectEstLength(this, 'lunghi')">Lunghi (Oltre le spalle)</button>
+                <button class="est-btn active" type="button" onclick="selectEstLength(this, 'corti')">Corti<br><small>sopra le spalle</small></button>
+                <button class="est-btn" type="button" onclick="selectEstLength(this, 'medi')">Medi<br><small>alle spalle</small></button>
+                <button class="est-btn" type="button" onclick="selectEstLength(this, 'lunghi')">Lunghi<br><small>oltre le spalle</small></button>
               </div>
               <h4 style="margin-top: 1.5rem;">2. Cosa vuoi fare?</h4>
               <div class="estimator-options" id="estServiceOpts">
                 <button class="est-btn active" type="button" onclick="selectEstService(this, 'airtouch')">Air Touch / Schiaritura</button>
                 <button class="est-btn" type="button" onclick="selectEstService(this, 'taglio')">Taglio + Piega</button>
-                <button class="est-btn" type="button" onclick="selectEstService(this, 'colore')">Colore Base + Tonalizzante</button>
-                <button class="est-btn" type="button" onclick="selectEstService(this, 'care')">Ricostruzione Gold20 Spa</button>
+                <button class="est-btn" type="button" onclick="selectEstService(this, 'colore')">Colore e tonalizzante</button>
+                <button class="est-btn" type="button" onclick="selectEstService(this, 'care')">Ricostruzione Gold 20</button>
               </div>
             </div>
             <div class="estimator-col">
@@ -1569,7 +1570,7 @@
                   <span>Prenota questo servizio</span>
                 </button>
               </div>
-              <small style="color: var(--text-muted); font-size: 0.8125rem; display: block; margin-top: 0.75rem; line-height: 1.4;">
+              <small class="est-nota">
                 *I valori sono puramente indicativi. Il preventivo esatto viene concordato sempre in consulenza prima dell'inizio del servizio.
               </small>
             </div>
@@ -1635,7 +1636,7 @@
         <div class="gallery-intro">
           <div>
             <h2 class="sec-title" style="margin-bottom: 0.75rem;">I nostri lavori</h2>
-            <p class="sec-desc" style="margin-bottom: 0;">Una selezione di tagli, colori e trattamenti realizzati nel nostro atelier a Rho.</p>
+            <p class="sec-desc" style="margin-bottom: 0;">Una selezione di tagli, colori e trattamenti realizzati nel nostro salone a Rho.</p>
           </div>
         </div>
 
@@ -1713,7 +1714,7 @@
       <div class="container reveal">
         <div class="reviews-header">
           <div>
-            <h2 class="sec-title" style="margin-bottom: 0.75rem;">Cosa dicono le clienti</h2>
+            <h2 class="sec-title" style="margin-bottom: 0.75rem;">Cosa dicono di noi</h2>
             <p class="sec-desc" style="margin-bottom: 0;">Recensioni verificate direttamente dal profilo Google di Aria Salon Rho.</p>
           </div>
           <a class="reviews-aggregate"
@@ -1833,7 +1834,7 @@
       <div class="container manifesto-grid reveal">
         <div>
           <h2 class="sec-title" style="margin-bottom: 1.25rem;">
-            Non cambiamo semplicemente i tuoi capelli. Creiamo il modo in cui vuoi sentirti.
+            Prima ti ascoltiamo, poi tocchiamo i capelli.
           </h2>
           <p class="manifesto-p">
             Presente da oltre 20 anni a Rho, Aria Salon nasce dalla visione di <strong>Vincenzo Lombardo</strong>, stilista con solida formazione internazionale presso le accademie di Francia e Inghilterra.
@@ -1862,13 +1863,13 @@
             <img class="exp-foto" src="gallery/salone-attesa.jpg" alt="Angolo d'attesa con tavolino, poltroncina e albero di Natale accanto alla porta sul cortile" width="1889" height="1063" loading="lazy" decoding="async">
             <span class="exp-item-num">1. Accoglienza</span>
             <h3>Ingresso</h3>
-            <p>Un momento per staccare dal ritmo quotidiano e respirare l'atmosfera del nostro atelier.</p>
+            <p>Un momento per staccare dal ritmo quotidiano e respirare l'atmosfera del nostro salone.</p>
           </div>
           <div class="exp-item">
             <img class="exp-foto" src="gallery/salone-poltrone.jpg" alt="Due poltrone rosse una di fronte all'altra ai lati di un carrello da lavoro, accanto alla carta da parati rosa" width="1887" height="1063" loading="lazy" decoding="async">
             <span class="exp-item-num">2. Diagnosi</span>
             <h3>Consulenza</h3>
-            <p>Prima delle forbici: diagnosi della struttura del capello e studio morfologico del viso.</p>
+            <p>Prima delle forbici guardiamo insieme capello, viso e abitudini, per scegliere cosa fare.</p>
           </div>
           <div class="exp-item">
             <img class="exp-foto" src="gallery/salone-lavaggio.jpg" alt="Zona lavaggio con tre lavatesta e poltrone marroni, dietro gli scaffali con prodotti e asciugamani" width="1868" height="1052" loading="lazy" decoding="async">
@@ -1880,7 +1881,7 @@
             <img class="exp-foto" src="gallery/salone-postazione.jpg" alt="Postazione con specchio ovale, mensole bianche e poltrona da taglio" width="1949" height="1098" loading="lazy" decoding="async">
             <span class="exp-item-num">4. Piega</span>
             <h3>Risultato</h3>
-            <p>Asciugatura sartoriale e lucentezza naturale che senti subito tua.</p>
+            <p>Asciugatura e piega su misura, con un risultato che senti subito tuo.</p>
           </div>
         </div>
       </div>
@@ -1898,7 +1899,7 @@
             <div class="team-avatar has-photo"><img src="team/vince.jpg" alt="Vince, Manager e Stilista" width="600" height="600" loading="lazy" decoding="async"></div>
             <h3 class="team-name">Vince</h3>
             <span class="team-role">Manager e Stilista</span>
-            <p class="team-bio">Guida creativa dell'atelier. Sguardo internazionale, formazione tra Francia e Inghilterra, attenzione sartoriale su ogni cliente.</p>
+            <p class="team-bio">Guida creativa del salone. Sguardo internazionale, formazione tra Francia e Inghilterra, attenzione al dettaglio con ogni cliente.</p>
             <button class="team-book" type="button" data-prenota data-wa-msg="Ciao Aria Salon! Vorrei prenotare un appuntamento con Vince." data-wa-label="team-vince">
               <span>Prenota con Vince</span>
             </button>
@@ -1908,7 +1909,7 @@
             <div class="team-avatar has-photo"><img src="team/annalisa.jpg" alt="Annalisa, Manager e Receptionist" width="600" height="600" loading="lazy" decoding="async"></div>
             <h3 class="team-name">Annalisa</h3>
             <span class="team-role">Manager e Receptionist</span>
-            <p class="team-bio">Il primo sorriso che accoglie ogni cliente. Coordina l'agenda dell'atelier con cura, precisione e gentilezza.</p>
+            <p class="team-bio">Il primo sorriso che accoglie ogni cliente. Coordina l'agenda del salone con cura, precisione e gentilezza.</p>
             <button class="team-book" type="button" data-prenota data-wa-msg="Ciao Aria Salon! Vorrei fissare un appuntamento." data-wa-label="team-annalisa">
               <span>Scrivi ad Annalisa</span>
             </button>
@@ -2066,13 +2067,13 @@
                   <div class="map-gate-card">
                     <span class="map-gate-kicker">Come raggiungerci</span>
                     <strong class="map-gate-address">Corso Giuseppe Garibaldi&nbsp;56<br>20017 Rho (MI)</strong>
-                    <a class="btn-primary-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Aria+Salon+Corso+Giuseppe+Garibaldi+56+Rho" target="_blank" rel="noopener">Apri in Google Maps <span aria-hidden="true">↗</span></a>
+                    <a class="btn-primary-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Aria+Salon+Corso+Giuseppe+Garibaldi+56+Rho" target="_blank" rel="noopener">Apri in Google Maps</a>
                     <button type="button" class="map-gate-load" onclick="mapConsent()">Mostra la mappa qui (usa cookie di Google Maps)</button>
                   </div>
                 </div>
               </div>
               <button class="vcard-download-btn" type="button" onclick="downloadVCard()">
-                <span>Salva in rubrica</span><span>↓</span>
+                <span>Salva in rubrica</span>
               </button>
           </div>
         </div>
@@ -2084,7 +2085,7 @@
     <section id="prodotti" class="shop-sec">
       <div class="container reveal">
         <h2 class="sec-title">I prodotti Roverhair</h2>
-        <p class="sec-desc">Linee professionali <strong>Gaudium Rituals</strong>, <strong>Authentic</strong>, <strong>Curl On</strong>, <strong>Blonder</strong>, <strong>pH Saver</strong>, <strong>Smoother</strong>, <strong>Ultimate Nutris</strong> e <strong>Somnium</strong>. Ecco alcuni dei preferiti dalle nostre clienti: aggiungili al carrello, invia l'ordine su WhatsApp e ritirali in atelier a Rho.</p>
+        <p class="sec-desc">Linee professionali <strong>Gaudium Rituals</strong>, <strong>Authentic</strong>, <strong>Curl On</strong>, <strong>Blonder</strong>, <strong>pH Saver</strong>, <strong>Smoother</strong>, <strong>Ultimate Nutris</strong> e <strong>Somnium</strong>. Ecco alcuni dei più scelti in salone: aggiungili al carrello, invia l'ordine su WhatsApp e ritirali in salone a Rho.</p>
 
         <div class="featured-scroller" id="featuredProducts" aria-label="Prodotti in evidenza"></div>
         <div class="shop-all-wrap">
@@ -2153,11 +2154,11 @@
               <path d="M 500.285156 321.339844 L 495.765625 321.339844 L 588.015625 224.570312 L 591.40625 224.570312 L 591.40625 321.613281 L 588.296875 321.613281 L 588.296875 230.015625 Z M 500.285156 321.339844 "/>
             </g>
           </svg>
-          <p style="max-width: 380px;">Atelier di bellezza e colorazione sartoriale a Rho. Sfumature progressive Air Touch, taglio visagistico e rituali di rigenerazione per la salute del capello.</p>
+          <p style="max-width: 380px;">Parrucchiere a Rho, a 10 minuti da Milano. Specialisti in biondi, ricci ed erbe tintorie: consulenza, colore, taglio e cura del capello.</p>
           <p style="margin-top: 0.75rem; font-size: 0.8125rem; opacity: 0.75;">Corso Giuseppe Garibaldi 56 — 20017 Rho (MI)<br>P.IVA 06220590969</p>
         </div>
         <div class="footer-col">
-          <h4><svg class="ico ico-foot" aria-hidden="true"><use href="#ico-orari"/></svg>Orari Atelier</h4>
+          <h4><svg class="ico ico-foot" aria-hidden="true"><use href="#ico-orari"/></svg>Orari</h4>
           <p><strong style="color:#FFF;">Mar – Mer – Ven – Sab:</strong><br>09:00 – 18:00 (Orario Continuato)</p>
           <p style="margin-top: 0.5rem;"><strong style="color:#F2BBAE;">Giovedì sera con aperitivo:</strong><br>11:00 – 20:00</p>
           <p style="margin-top: 0.5rem; opacity: 0.75;"><strong>Domenica & Lunedì:</strong><br>Chiuso per riposo settimanale</p>
@@ -2165,17 +2166,17 @@
         <div class="footer-col">
           <h4><svg class="ico ico-foot" aria-hidden="true"><use href="#ico-contatti"/></svg>Contatti Diretti</h4>
           <p>Telefono Salone:<br><a href="tel:+390299760547">02 99760547</a></p>
-          <p style="margin-top: 0.5rem;">WhatsApp Atelier:<br>
+          <p style="margin-top: 0.5rem;">WhatsApp:<br>
             <a href="https://wa.me/390299760547"
                onclick="event.preventDefault(); goWhatsApp('Ciao Aria Salon! Vorrei alcune informazioni.', 'footer-wa');"
-               target="_blank" rel="noopener">+39 02 99760547 ↗</a>
+               target="_blank" rel="noopener">+39 02 99760547</a>
           </p>
           <p style="margin-top: 0.5rem;">Email:<br><a href="mailto:info@ariasalon.it">info@ariasalon.it</a></p>
-          <p style="margin-top: 0.5rem;">Instagram Ufficiale:<br><a href="https://www.instagram.com/ariasalon.milano/" target="_blank" rel="noopener">@ariasalon.milano ↗</a></p>
+          <p style="margin-top: 0.5rem;">Instagram Ufficiale:<br><a href="https://www.instagram.com/ariasalon.milano/" target="_blank" rel="noopener">@ariasalon.milano</a></p>
         </div>
       </div>
       <div class="footer-bottom-bar">
-        <span>© 2026 Aria Salon Milano. Tutti i diritti riservati. · Ultimo aggiornamento: dicembre 2026</span>
+        <span>© 2026 Aria Salon · Rho. Tutti i diritti riservati. · Ultimo aggiornamento: dicembre 2026</span>
         <span class="footer-legal-links">
           <a href="#privacy" onclick="openPolicy('privacy'); return false;">Privacy Policy</a>
           <a href="#cookie" onclick="openPolicy('cookie'); return false;">Cookie Policy</a>
@@ -2414,10 +2415,10 @@
     let currentEstLength = 'corti';
     let currentEstService = 'airtouch';
     const estimates = {
-      airtouch: { corti: { time: '~2h 15m', price: 'da 120 €', label: 'Air Touch Corto' }, medi: { time: '~2h 45m', price: 'da 150 €', label: 'Air Touch Medio' }, lunghi: { time: '~3h 30m', price: 'da 180 €', label: 'Air Touch Lungo' } },
-      taglio: { corti: { time: '~40 min', price: '40 €', label: 'Taglio Sartoriale Corto' }, medi: { time: '~45 min', price: '40 €', label: 'Taglio Sartoriale Medio' }, lunghi: { time: '~50 min', price: '40 €', label: 'Taglio Sartoriale Lungo' } },
-      colore: { corti: { time: '~1h 15m', price: 'da 45 €', label: 'Colore & Gloss Corto' }, medi: { time: '~1h 30m', price: 'da 55 €', label: 'Colore & Gloss Medio' }, lunghi: { time: '~1h 45m', price: 'da 65 €', label: 'Colore & Gloss Lungo' } },
-      care: { corti: { time: '~40 min', price: '40 €', label: 'Ricostruzione Gold20' }, medi: { time: '~45 min', price: '40 €', label: 'Ricostruzione Gold20' }, lunghi: { time: '~50 min', price: '40 €', label: 'Ricostruzione Gold20' } }
+      airtouch: { corti: { time: '~2h 15m', price: 'da 120 €', label: 'Air Touch · corti' }, medi: { time: '~2h 45m', price: 'da 150 €', label: 'Air Touch · medi' }, lunghi: { time: '~3h 30m', price: 'da 180 €', label: 'Air Touch · lunghi' } },
+      taglio: { corti: { time: '~40 min', price: '40 €', label: 'Taglio e piega · corti' }, medi: { time: '~45 min', price: '40 €', label: 'Taglio e piega · medi' }, lunghi: { time: '~50 min', price: '40 €', label: 'Taglio e piega · lunghi' } },
+      colore: { corti: { time: '~1h 15m', price: 'da 45 €', label: 'Colore e tonalizzante · corti' }, medi: { time: '~1h 30m', price: 'da 55 €', label: 'Colore e tonalizzante · medi' }, lunghi: { time: '~1h 45m', price: 'da 65 €', label: 'Colore e tonalizzante · lunghi' } },
+      care: { corti: { time: '~40 min', price: '40 €', label: 'Ricostruzione Gold 20' }, medi: { time: '~45 min', price: '40 €', label: 'Ricostruzione Gold 20' }, lunghi: { time: '~50 min', price: '40 €', label: 'Ricostruzione Gold 20' } }
     };
     window.selectEstLength = function(btn, len) {
       document.querySelectorAll('#estLengthOpts .est-btn').forEach(b => b.classList.remove('active'));
@@ -2441,7 +2442,7 @@
     };
 
     window.downloadVCard = function() {
-      const vcardContent = ['BEGIN:VCARD','VERSION:3.0','FN:Aria Salon Rho','ORG:Aria Salon Atelier','TEL;TYPE=WORK,VOICE:+390299760547','ADR;TYPE=WORK:;;Corso Giuseppe Garibaldi 56;Rho;MI;20017;Italy','URL:https://andrea23320.github.io/ariasalon/','NOTE:Parrucchiere a Rho: biondi, ricci ed erbe tintorie.','END:VCARD'].join('\r\n');
+      const vcardContent = ['BEGIN:VCARD','VERSION:3.0','FN:Aria Salon Rho','ORG:Aria Salon','TEL;TYPE=WORK,VOICE:+390299760547','ADR;TYPE=WORK:;;Corso Giuseppe Garibaldi 56;Rho;MI;20017;Italy','URL:https://andrea23320.github.io/ariasalon/','NOTE:Parrucchiere a Rho: biondi, ricci ed erbe tintorie.','END:VCARD'].join('\r\n');
       const blob = new Blob([vcardContent], { type: 'text/vcard;charset=utf-8;' });
       const link = document.createElement('a');
       link.href = URL.createObjectURL(blob);
@@ -2482,10 +2483,10 @@
 
     var STYLISTS = {
       primo: { name: 'Primo disponibile', role: 'Il team Aria Salon', bio: 'Ti affidiamo allo stylist libero nell\'orario che preferisci: stessa cura e stessa attenzione, senza attese.', imgs: ['vince', 'marcello', 'lisa', 'annalisa'] },
-      vince: { name: 'Vince', role: 'Manager e Stilista', bio: 'Guida creativa dell\'atelier. Sguardo internazionale, formazione tra Francia e Inghilterra, attenzione sartoriale su ogni cliente.', imgs: ['vince'] },
+      vince: { name: 'Vince', role: 'Manager e Stilista', bio: 'Guida creativa del salone. Sguardo internazionale, formazione tra Francia e Inghilterra, attenzione al dettaglio con ogni cliente.', imgs: ['vince'] },
       marcello: { name: 'Marcello', role: 'Color Director e Direttore Stilistico', bio: 'Specialista in colore e schiariture. Dalle sue mani nascono Air Touch, balayage e tonalità su misura per ogni incarnato.', imgs: ['marcello'] },
       lisa: { name: 'Lisa', role: 'Stilista e Colorista', bio: 'Taglio, piega e cura personalizzata. Ascolta, interpreta e costruisce forme che valorizzano ogni tipo di capello.', imgs: ['lisa'] },
-      annalisa: { name: 'Annalisa', role: 'Manager e Receptionist', bio: 'Il primo sorriso che accoglie ogni cliente. Coordina l\'agenda dell\'atelier con cura, precisione e gentilezza.', imgs: ['annalisa'] }
+      annalisa: { name: 'Annalisa', role: 'Manager e Receptionist', bio: 'Il primo sorriso che accoglie ogni cliente. Coordina l\'agenda del salone con cura, precisione e gentilezza.', imgs: ['annalisa'] }
     };
     function updateStylistPreview(key) {
       var box = document.getElementById('stylistPreview');
@@ -2964,11 +2965,17 @@
     (function initDock() {
       var dock = document.querySelector('.dock');
       if (!dock || !('IntersectionObserver' in window)) return;
-      var targets = [document.getElementById('heroSection'), document.getElementById('prenota'), document.querySelector('footer')].filter(Boolean);
+      var targets = [document.getElementById('heroSection'), document.getElementById('prenota'), document.querySelector('.estimator-result'), document.getElementById('team'), document.querySelector('footer')].filter(Boolean);
       var visible = new Set();
+      var giu = false, ultimoY = window.scrollY;
       function update() {
-        dock.classList.toggle('dock-hidden', visible.size > 0 || document.body.classList.contains('shop-open'));
+        dock.classList.toggle('dock-hidden', giu || visible.size > 0 || document.body.classList.contains('shop-open'));
       }
+      window.addEventListener('scroll', function () {
+        var y = window.scrollY, d = y - ultimoY;
+        if (Math.abs(d) < 12) return;
+        giu = d > 0; ultimoY = y; update();
+      }, { passive: true });
       var io = new IntersectionObserver(function(entries) {
         entries.forEach(function(e) { if (e.isIntersecting) visible.add(e.target); else visible.delete(e.target); });
         update();
@@ -2995,7 +3002,7 @@
       onScroll();
     })();
   </script>
-<script src="shop.js" defer></script>
-<script src="prenota.js" defer></script>
+<script src="shop.js?v=20261214b" defer></script>
+<script src="prenota.js?v=20261214" defer></script>
 </body>
 </html>
