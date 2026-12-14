@@ -4,6 +4,8 @@
    altrimenti porta al modulo WhatsApp della home (#prenota). */
 (function () {
   var URL_ONLINE = 'https://www.exagonplus.com/reserve/252174544';
+  /* false = prenotazione online sospesa: i pulsanti portano diretti a WhatsApp */
+  var ONLINE_ATTIVO = false;
   var dlg, ultimoFocus, sorgente;
 
   function crea() {
@@ -69,6 +71,14 @@
   document.addEventListener('click', function (e) {
     var el = e.target.closest && e.target.closest('.header-book-btn, .dock-pill, [data-prenota]');
     if (!el) return;
+    if (!ONLINE_ATTIVO) {
+      var msg = el.getAttribute('data-wa-msg');
+      if (msg && typeof window.goWhatsApp === 'function') {
+        e.preventDefault();
+        window.goWhatsApp(msg, el.getAttribute('data-wa-label') || 'prenota');
+      }
+      return; /* altrimenti il link porta al modulo WhatsApp (#prenota) */
+    }
     e.preventDefault();
     apri(el);
   });
