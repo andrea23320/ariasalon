@@ -321,3 +321,30 @@ html.scelta-aperta { overflow: hidden; }
   .logistics-box h4 { font-size: 1.2rem !important; margin-bottom: 0.15rem !important; }
   .logistics-box p { font-size: 0.9375rem; }
 }
+
+/* Modulo: servizi multipli, invio via email, esito e caparra */
+.book-hint { font-size: 0.875rem; color: var(--text-muted); margin: -0.35rem 0 0.7rem; }
+button.time-pill { font-family: inherit; font-size: inherit; cursor: pointer; }
+.modo-invio { margin-bottom: 1.1rem; }
+.campi-email { margin-bottom: 1rem; }
+.book-input { display: block; width: 100%; padding: 0.85rem 1rem; min-height: 48px; background: var(--bg-cream); border: 1px solid var(--border-light); border-radius: 2px; font-family: inherit; font-size: 1rem; color: var(--text-dark); margin-bottom: 1rem; }
+.book-input:focus { outline: 2px solid var(--gold-dark); outline-offset: 1px; }
+textarea.book-input { resize: vertical; min-height: 96px; }
+.facoltativo { font-weight: 400; opacity: 0.7; text-transform: none; letter-spacing: 0; }
+.consenso { display: flex; gap: 0.6rem; align-items: flex-start; font-size: 0.9375rem; line-height: 1.5; color: var(--text-muted); cursor: pointer; }
+.consenso input { width: 22px; height: 22px; margin: 0.1rem 0 0; flex-shrink: 0; accent-color: #241B17; }
+.consenso a { color: inherit; }
+.errore-modulo { display: block; color: #B3261E; font-size: 0.875rem; font-weight: 500; margin-top: 0.75rem; }
+.book-submit-btn:disabled { opacity: 0.6; cursor: wait; }
+.esito-richiesta { margin-top: 0.5rem; padding: 1.25rem; border: 1px solid var(--gold-dark); border-radius: 3px; background: #FFFFFF; }
+.esito-richiesta h3 { font-family: var(--font-serif); font-weight: 500; font-size: 1.6rem; margin: 0 0 0.35rem; }
+.esito-richiesta p { font-size: 0.9375rem; color: var(--text-muted); line-height: 1.55; margin: 0; }
+.esito-caparra { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-light); }
+.esito-caparra p { margin-bottom: 0.9rem; }
+.esito-caparra .book-online-btn { width: 100%; }
+[data-theme="dark"] .book-input { background: #120D0B !important; border-color: #4A3B33 !important; color: #F3ECE4 !important; }
+[data-theme="dark"] .consenso input { accent-color: #D4AE6A; }
+[data-theme="dark"] .errore-modulo { color: #F2B8B5 !important; }
+[data-theme="dark"] .esito-richiesta { background: #211915 !important; border-color: #D4AE6A !important; }
+[data-theme="dark"] .esito-caparra { border-color: #4A3B33 !important; }
+.errore-modulo[hidden], .book-submit-btn[hidden], .modo-invio[hidden], .campi-email[hidden], .esito-richiesta[hidden] { display: none !important; }

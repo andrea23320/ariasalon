@@ -1366,7 +1366,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="aria-a.css?v=20261212h">
+  <link rel="stylesheet" href="aria-a.css?v=20261214b">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
@@ -1587,7 +1587,7 @@
                 <p class="service-panel-desc">Ascolto e confronto personalizzato per definire o rinnovare il look: capiamo insieme cosa ti sta bene.</p>
                 <div class="service-panel-bar">
                   <span>Gratuita se prosegui con il servizio · su prenotazione</span>
-                  <a href="#prenota" onclick="setQuickService('Consulenza 20xte')">Prenota su WhatsApp</a>
+                  <a href="#prenota" onclick="setQuickService('Consulenza 20xte')">Prenota</a>
                 </div>
               </div>
             </div>
@@ -1601,7 +1601,7 @@
                 <p class="service-panel-desc">Erbe tintorie 100% vegetali, balayage, babylights, Air Touch, freestyle, Love Light, Mousy Effect e schiariture 3D.</p>
                 <div class="service-panel-bar">
                   <span>Air Touch e balayage da € 90</span>
-                  <a href="#prenota" onclick="setQuickService('Colore e schiariture')">Prenota su WhatsApp</a>
+                  <a href="#prenota" onclick="setQuickService('Colore e schiariture')">Prenota</a>
                 </div>
               </div>
             </div>
@@ -1615,7 +1615,7 @@
                 <p class="service-panel-desc">Ricostruzione Gold 20, tagli, gestione dei ricci e piega. Prenotazione consigliata o su richiesta.</p>
                 <div class="service-panel-bar">
                   <span>Taglio da € 40 · Piega da € 25 · Gold 20 € 40</span>
-                  <a href="#prenota" onclick="setQuickService('Taglio')">Prenota su WhatsApp</a>
+                  <a href="#prenota" onclick="setQuickService('Taglio')">Prenota</a>
                 </div>
               </div>
             </div>
@@ -1945,7 +1945,8 @@
         <div class="book-card">
           <div class="book-card-grid">
             <div>
-              <span class="book-step-title">1. Servizio desiderato</span>
+              <span class="book-step-title">1. Servizi desiderati</span>
+              <p class="book-hint">Puoi sceglierne più di uno.</p>
               <div class="book-options-grid" id="serviceOptions">
                 <div class="book-opt selected" onclick="pickOpt(this, 'service', 'Consulenza 20xte')">
                   <strong>Consulenza 20xte</strong><small>Gratuita se prosegui con il servizio</small>
@@ -2007,13 +2008,35 @@
               <small id="nameError" style="display: none; color: #B3261E; font-size: 0.8125rem; margin-bottom: 1.2rem; font-weight: 500;">Inserisci il tuo nome per preparare il messaggio WhatsApp.</small>
               <div style="margin-bottom: 1rem;"></div>
 
+              <div class="modo-invio" id="modoInvio" hidden>
+                <span class="book-step-title">5. Come vuoi inviare la richiesta?</span>
+                <div class="time-slot-pills">
+                  <button type="button" class="time-pill selected" data-modo="whatsapp" onclick="sceltaModo('whatsapp')">WhatsApp</button>
+                  <button type="button" class="time-pill" data-modo="email" onclick="sceltaModo('email')">Email</button>
+                </div>
+              </div>
+
+              <div class="campi-email" id="campiEmail" hidden>
+                <label for="clientEmail" class="book-step-title">La tua email</label>
+                <input type="email" id="clientEmail" class="book-input" autocomplete="email" placeholder="nome@esempio.it">
+                <label for="clientTel" class="book-step-title">Telefono <span class="facoltativo">(facoltativo)</span></label>
+                <input type="tel" id="clientTel" class="book-input" autocomplete="tel" placeholder="Es. 333 1234567">
+                <label for="clientGiorno" class="book-step-title">Giorno preferito <span class="facoltativo">(facoltativo)</span></label>
+                <input type="date" id="clientGiorno" class="book-input">
+                <label for="clientNote" class="book-step-title">Note <span class="facoltativo">(facoltativo)</span></label>
+                <textarea id="clientNote" class="book-input" rows="3" placeholder="Es. lunghezza dei capelli, colore attuale, cosa desideri"></textarea>
+                <label class="consenso"><input type="checkbox" id="clientConsenso"> <span>Acconsento all'invio dei miei dati al salone per rispondere alla richiesta (<a href="#" onclick="event.preventDefault(); openPolicy('privacy')">privacy policy</a>).</span></label>
+                <small class="errore-modulo" id="emailError" hidden></small>
+              </div>
+
               <div class="booking-recap" id="bookingRecap">
                 Riepilogo: <strong>Consulenza 20xte</strong> · <strong>Primo Disponibile</strong> · <strong>Mattina</strong>
               </div>
 
-              <button class="book-submit-btn" type="button" onclick="launchWhatsApp()">
+              <button class="book-submit-btn" id="bookSubmit" type="button" onclick="inviaRichiesta()">
                 <span>Invia richiesta su WhatsApp</span>
               </button>
+              <div class="esito-richiesta" id="esitoRichiesta" role="status" aria-live="polite" hidden></div>
             </div>
           </div>
         </div>
@@ -2424,6 +2447,21 @@
       document.body.appendChild(link); link.click(); document.body.removeChild(link);
     };
 
+    /* ===== Modulo di richiesta via email e caparra =====
+       endpoint: indirizzo del modulo Formspree del salone (es. https://formspree.io/f/abcdwxyz).
+       Vuoto = opzione Email nascosta, resta solo WhatsApp.
+       caparra: link di pagamento Stripe del salone. Link vuoto = nessuna caparra richiesta. */
+    var MODULO = {
+      endpoint: '',
+      caparra: {
+        consulenza: { importo: 20, link: '' },
+        colore: { importo: 30, link: '' }
+      }
+    };
+    var SERVIZI_CAPARRA = { 'Consulenza 20xte': 'consulenza', 'Colore e schiariture': 'colore', 'Erbe tintorie': 'colore' };
+    var modoInvio = 'whatsapp';
+
+    let chosenServices = ['Consulenza 20xte'];
     let chosenService = 'Consulenza 20xte';
     let chosenStylist = 'Primo Disponibile';
     let chosenTimeSlot = 'Mattina (09:00 - 13:00)';
@@ -2431,7 +2469,7 @@
     function updateBookingRecap() {
       const recapEl = document.getElementById('bookingRecap');
       if (!recapEl) return;
-      const shortService = chosenService.split('(')[0].trim();
+      const shortService = chosenServices.map(function (x) { return x.split('(')[0].trim(); }).join(' + ');
       const shortStylist = chosenStylist.split('(')[0].trim();
       const shortSlot = chosenTimeSlot.split('(')[0].trim();
       recapEl.innerHTML = 'Riepilogo: <strong>' + shortService + '</strong> · <strong>' + shortStylist + '</strong> · <strong>' + shortSlot + '</strong>';
@@ -2464,9 +2502,17 @@
     updateStylistPreview('primo');
 
     window.pickOpt = function(el, type, val) {
+      if (type === 'service') {
+        var i = chosenServices.indexOf(val);
+        if (i > -1) { if (chosenServices.length === 1) return; chosenServices.splice(i, 1); el.classList.remove('selected'); }
+        else { chosenServices.push(val); el.classList.add('selected'); }
+        el.setAttribute('aria-pressed', i > -1 ? 'false' : 'true');
+        chosenService = chosenServices.join(', ');
+        updateBookingRecap();
+        return;
+      }
       el.parentElement.querySelectorAll('.book-opt').forEach(opt => opt.classList.remove('selected'));
       el.classList.add('selected');
-      if (type === 'service') chosenService = val;
       if (type === 'stylist') { chosenStylist = val; updateStylistPreview(el.getAttribute('data-stylist')); }
       updateBookingRecap();
     };
@@ -2477,15 +2523,17 @@
     };
     
     window.setQuickService = function(serviceName) {
-      chosenService = serviceName;
+      chosenServices = [];
       document.querySelectorAll('#serviceOptions .book-opt').forEach(opt => {
-        var clickAttr = opt.getAttribute('onclick');
-        if (clickAttr && clickAttr.includes(serviceName)) {
-          opt.classList.add('selected');
+        var m = (opt.getAttribute('onclick') || '').match(/'service', '([^']*)'/);
+        if (m && m[1].indexOf(serviceName) === 0) {
+          opt.classList.add('selected'); chosenServices.push(m[1]);
         } else {
           opt.classList.remove('selected');
         }
       });
+      if (!chosenServices.length) chosenServices = [serviceName];
+      chosenService = chosenServices.join(', ');
       updateBookingRecap();
     };
 
@@ -2506,13 +2554,78 @@
       const oraStr = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
 
       let text = 'Ciao Aria Salon! Sono ' + clientName + ' e vorrei verificare disponibilità per un appuntamento:\n\n';
-      text += '• Servizio: ' + chosenService + '\n• Stylist preferito: ' + chosenStylist + '\n• Fascia oraria: ' + chosenTimeSlot + '\n';
-      if (currentMood) text += '• Mood d\'ispirazione: ' + currentMood + '\n';
+      text += '• ' + (chosenServices.length > 1 ? 'Servizi' : 'Servizio') + ': ' + chosenServices.join(', ') + '\n• Stylist preferito: ' + chosenStylist + '\n• Fascia oraria: ' + chosenTimeSlot + '\n';
       text += '\nQuali giorni avete disponibili nei prossimi orari?';
       text += '\n\n(Richiesta inviata ' + dataStr + ' alle ' + oraStr + ')';
       
       goWhatsApp(text, 'booking-' + chosenService.substring(0, 20));
     };
+
+    if (MODULO.endpoint) document.getElementById('modoInvio').hidden = false;
+
+    window.sceltaModo = function (modo) {
+      modoInvio = modo;
+      document.querySelectorAll('#modoInvio .time-pill').forEach(function (p) { p.classList.toggle('selected', p.getAttribute('data-modo') === modo); });
+      document.getElementById('campiEmail').hidden = modo !== 'email';
+      document.getElementById('bookSubmit').querySelector('span').textContent = modo === 'email' ? 'Invia richiesta via email' : 'Invia richiesta su WhatsApp';
+      document.getElementById('nameError').textContent = modo === 'email' ? 'Inserisci il tuo nome.' : 'Inserisci il tuo nome per preparare il messaggio WhatsApp.';
+    };
+
+    function caparraDovuta() {
+      var tipo = null;
+      chosenServices.forEach(function (sv) {
+        var t = SERVIZI_CAPARRA[sv];
+        if (t === 'colore' || (t === 'consulenza' && tipo !== 'colore')) tipo = t;
+      });
+      var c = tipo && MODULO.caparra[tipo];
+      return c && c.link ? c : null;
+    }
+
+    window.inviaRichiesta = function () {
+      if (modoInvio !== 'email' || !MODULO.endpoint) { launchWhatsApp(); return; }
+      var nameInput = document.getElementById('clientName');
+      var err = document.getElementById('emailError');
+      var nome = nameInput.value.trim();
+      var email = document.getElementById('clientEmail').value.trim();
+      var errore = '';
+      if (!nome) errore = 'Inserisci il tuo nome.';
+      else if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) errore = 'Inserisci un indirizzo email valido.';
+      else if (!document.getElementById('clientConsenso').checked) errore = 'Per inviare la richiesta serve il consenso al trattamento dei dati.';
+      if (errore) { err.textContent = errore; err.hidden = false; return; }
+      err.hidden = true;
+      var btn = document.getElementById('bookSubmit');
+      btn.disabled = true; btn.querySelector('span').textContent = 'Invio in corso…';
+      var dati = {
+        _subject: 'Richiesta appuntamento dal sito: ' + nome,
+        nome: nome, email: email, _replyto: email,
+        telefono: document.getElementById('clientTel').value.trim(),
+        servizi: chosenServices.join(', '),
+        stylist: chosenStylist, fascia_oraria: chosenTimeSlot,
+        giorno_preferito: document.getElementById('clientGiorno').value,
+        note: document.getElementById('clientNote').value.trim()
+      };
+      fetch(MODULO.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(dati) })
+        .then(function (r) { if (!r.ok) throw new Error('invio'); mostraEsito(nome); })
+        .catch(function () {
+          err.textContent = 'Invio non riuscito. Riprova tra poco oppure scrivici su WhatsApp o chiama lo 02 99760547.';
+          err.hidden = false;
+          btn.disabled = false; btn.querySelector('span').textContent = 'Invia richiesta via email';
+        });
+    };
+
+    function mostraEsito(nome) {
+      var box = document.getElementById('esitoRichiesta');
+      var c = caparraDovuta();
+      var html = '<h3>Richiesta inviata, grazie ' + nome.replace(/[<>&"]/g, '') + '!</h3><p>Ti rispondiamo via email per confermare giorno e orario.</p>';
+      if (c) {
+        html += '<div class="esito-caparra"><p><strong>Caparra di ' + c.importo + ' €</strong> per tenere il posto. Viene scalata dal conto finale; se disdici o sposti almeno 48 ore prima, la restituiamo o la spostiamo sul nuovo appuntamento.</p>' +
+          '<a class="book-online-btn" href="' + c.link + '" target="_blank" rel="noopener">Paga la caparra</a></div>';
+      }
+      box.innerHTML = html;
+      box.hidden = false;
+      document.getElementById('bookSubmit').hidden = true;
+      box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
   </script>
 
   <script>
@@ -2575,7 +2688,7 @@
         '<h3>6. Diritti dell\'interessato</h3>',
         '<p>In ogni momento è possibile richiedere accesso, rettifica, cancellazione, limitazione o portabilità dei dati scrivendo ai contatti del Titolare (Artt. 15-22 GDPR). È inoltre possibile proporre reclamo al Garante Privacy.</p>',
         '<h3>7. Trasferimento a terzi</h3>',
-        '<p>I dati non vengono ceduti a terzi. Il sito è ospitato su GitHub Pages; font e immagini sono serviti dal sito stesso. Google Maps viene caricata solo previo consenso e applica la propria informativa. La prenotazione online avviene sulla piattaforma Exagon Plus, che applica la propria informativa.</p>'
+        '<p>I dati non vengono ceduti a terzi. Il sito è ospitato su GitHub Pages; font e immagini sono serviti dal sito stesso. Google Maps viene caricata solo previo consenso e applica la propria informativa. La prenotazione online avviene sulla piattaforma Exagon Plus, che applica la propria informativa. Se invii una richiesta con il modulo email, nome, email, telefono, servizi e note vengono trasmessi al salone tramite il servizio Formspree, solo per rispondere alla richiesta. La caparra, quando richiesta, si paga sulla piattaforma Stripe, che applica la propria informativa.</p>'
       ],
       cookie: [
         '<h3>1. Cosa sono i cookie</h3>',

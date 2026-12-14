@@ -28,9 +28,17 @@ Barra in alto, menu laterale, piè di pagina e cookie banner sono **copiati in o
 una modifica lì va ripetuta in `index.html`, `servizi.html`, `prodotti.html`, `blog.html` e `blog/*.html`
 (negli articoli i percorsi iniziano con `../`).
 
+## Prenotazioni
+- `prenota.js`: i pulsanti "Prenota" aprono la scelta online/WhatsApp. Con `ONLINE_ATTIVO = false`
+  (prenotazione Exagon sospesa) portano diretti al modulo in home (`#prenota`).
+- Modulo in home: servizi multipli, invio su WhatsApp o via email. Configurazione in `index.html`
+  (oggetto `MODULO`): `endpoint` = indirizzo Formspree del salone (vuoto = solo WhatsApp);
+  `caparra` = link di pagamento Stripe per consulenza e colore (vuoto = nessuna caparra).
+
 ## Regole da non rompere
 - **Privacy: nessuna risorsa esterna.** Niente Google Fonts, Unsplash, CDN, embed di Instagram/Meta,
-  script di terze parti. Unica eccezione: Google Maps, caricata solo dopo il consenso (`mapConsent()`).
+  script di terze parti. Eccezioni: Google Maps, caricata solo dopo il consenso (`mapConsent()`); invio del modulo email
+  a Formspree solo al clic, con consenso; link esterni a Exagon e Stripe.
   Ogni nuovo dato salvato nel browser va aggiunto alla cookie policy (`POLICY_TEXT` in ogni pagina).
 - **Foto**: solo foto vere del salone, del team e dei lavori (mai foto di archivio). Mai ritagliate
   (`object-fit: contain` / proporzioni naturali) e mai ricompresse: si usano gli originali.
