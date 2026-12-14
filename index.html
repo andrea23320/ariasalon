@@ -1366,7 +1366,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="aria-a.css?v=20261214b">
+  <link rel="stylesheet" href="aria-a.css?v=20261214c">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
@@ -2448,11 +2448,14 @@
     };
 
     /* ===== Modulo di richiesta via email e caparra =====
-       endpoint: indirizzo del modulo Formspree del salone (es. https://formspree.io/f/abcdwxyz).
-       Vuoto = opzione Email nascosta, resta solo WhatsApp.
+       endpoint: indirizzo del modulo Formspree del salone (es. https://formspree.io/f/abcdwxyz):
+       la richiesta parte direttamente dal sito.
+       email: indirizzo del salone. Senza endpoint, il modulo apre l'app email della cliente
+       con la richiesta già scritta. Entrambi vuoti = opzione Email nascosta, resta solo WhatsApp.
        caparra: link di pagamento Stripe del salone. Link vuoto = nessuna caparra richiesta. */
     var MODULO = {
       endpoint: '',
+      email: '',
       caparra: {
         consulenza: { importo: 20, link: '' },
         colore: { importo: 30, link: '' }
@@ -2561,7 +2564,7 @@
       goWhatsApp(text, 'booking-' + chosenService.substring(0, 20));
     };
 
-    if (MODULO.endpoint) document.getElementById('modoInvio').hidden = false;
+    if (MODULO.endpoint || MODULO.email) document.getElementById('modoInvio').hidden = false;
 
     window.sceltaModo = function (modo) {
       modoInvio = modo;
@@ -2582,7 +2585,7 @@
     }
 
     window.inviaRichiesta = function () {
-      if (modoInvio !== 'email' || !MODULO.endpoint) { launchWhatsApp(); return; }
+      if (modoInvio !== 'email' || !(MODULO.endpoint || MODULO.email)) { launchWhatsApp(); return; }
       var nameInput = document.getElementById('clientName');
       var err = document.getElementById('emailError');
       var nome = nameInput.value.trim();
@@ -2593,6 +2596,7 @@
       else if (!document.getElementById('clientConsenso').checked) errore = 'Per inviare la richiesta serve il consenso al trattamento dei dati.';
       if (errore) { err.textContent = errore; err.hidden = false; return; }
       err.hidden = true;
+      if (!MODULO.endpoint) { apriEmail(nome, email); return; }
       var btn = document.getElementById('bookSubmit');
       btn.disabled = true; btn.querySelector('span').textContent = 'Invio in corso…';
       var dati = {
@@ -2613,10 +2617,34 @@
         });
     };
 
-    function mostraEsito(nome) {
+    function apriEmail(nome, email) {
+      var righe = [
+        'Ciao Aria Salon, sono ' + nome + ' e vorrei un appuntamento.',
+        '',
+        (chosenServices.length > 1 ? 'Servizi: ' : 'Servizio: ') + chosenServices.join(', '),
+        'Stylist preferito: ' + chosenStylist,
+        'Fascia oraria: ' + chosenTimeSlot
+      ];
+      var giorno = document.getElementById('clientGiorno').value;
+      if (giorno) righe.push('Giorno preferito: ' + giorno.split('-').reverse().join('/'));
+      var tel = document.getElementById('clientTel').value.trim();
+      if (tel) righe.push('Telefono: ' + tel);
+      var note = document.getElementById('clientNote').value.trim();
+      if (note) righe.push('', 'Note: ' + note);
+      righe.push('', 'Email per la risposta: ' + email);
+      window.location.href = 'mailto:' + MODULO.email +
+        '?subject=' + encodeURIComponent('Richiesta appuntamento: ' + nome) +
+        '&body=' + encodeURIComponent(righe.join('\n'));
+      mostraEsito(nome, true);
+    }
+
+    function mostraEsito(nome, daApp) {
       var box = document.getElementById('esitoRichiesta');
       var c = caparraDovuta();
-      var html = '<h3>Richiesta inviata, grazie ' + nome.replace(/[<>&"]/g, '') + '!</h3><p>Ti rispondiamo via email per confermare giorno e orario.</p>';
+      var html = daApp
+        ? '<h3>Quasi fatto, ' + nome.replace(/[<>&"]/g, '') + '!</h3><p>Si è aperta la tua app email con la richiesta già scritta: premi <strong>Invia</strong>. Ti rispondiamo per confermare giorno e orario.</p>' +
+          '<p class="esito-alternativa">Non si è aperto nulla? Scrivici a <a href="mailto:' + MODULO.email + '">' + MODULO.email + '</a> oppure <button type="button" class="link-btn" onclick="launchWhatsApp()">invia la richiesta su WhatsApp</button>.</p>'
+        : '<h3>Richiesta inviata, grazie ' + nome.replace(/[<>&"]/g, '') + '!</h3><p>Ti rispondiamo via email per confermare giorno e orario.</p>';
       if (c) {
         html += '<div class="esito-caparra"><p><strong>Caparra di ' + c.importo + ' €</strong> per tenere il posto. Viene scalata dal conto finale; se disdici o sposti almeno 48 ore prima, la restituiamo o la spostiamo sul nuovo appuntamento.</p>' +
           '<a class="book-online-btn" href="' + c.link + '" target="_blank" rel="noopener">Paga la caparra</a></div>';
@@ -2688,7 +2716,7 @@
         '<h3>6. Diritti dell\'interessato</h3>',
         '<p>In ogni momento è possibile richiedere accesso, rettifica, cancellazione, limitazione o portabilità dei dati scrivendo ai contatti del Titolare (Artt. 15-22 GDPR). È inoltre possibile proporre reclamo al Garante Privacy.</p>',
         '<h3>7. Trasferimento a terzi</h3>',
-        '<p>I dati non vengono ceduti a terzi. Il sito è ospitato su GitHub Pages; font e immagini sono serviti dal sito stesso. Google Maps viene caricata solo previo consenso e applica la propria informativa. La prenotazione online avviene sulla piattaforma Exagon Plus, che applica la propria informativa. Se invii una richiesta con il modulo email, nome, email, telefono, servizi e note vengono trasmessi al salone tramite il servizio Formspree, solo per rispondere alla richiesta. La caparra, quando richiesta, si paga sulla piattaforma Stripe, che applica la propria informativa.</p>'
+        '<p>I dati non vengono ceduti a terzi. Il sito è ospitato su GitHub Pages; font e immagini sono serviti dal sito stesso. Google Maps viene caricata solo previo consenso e applica la propria informativa. La prenotazione online avviene sulla piattaforma Exagon Plus, che applica la propria informativa. Se invii una richiesta con il modulo email, nome, email, telefono, servizi e note arrivano al salone via email (dalla tua app email oppure tramite il servizio Formspree), solo per rispondere alla richiesta. La caparra, quando richiesta, si paga sulla piattaforma Stripe, che applica la propria informativa.</p>'
       ],
       cookie: [
         '<h3>1. Cosa sono i cookie</h3>',

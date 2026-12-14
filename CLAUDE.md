@@ -32,7 +32,8 @@ una modifica lì va ripetuta in `index.html`, `servizi.html`, `prodotti.html`, `
 - `prenota.js`: i pulsanti "Prenota" aprono la scelta online/WhatsApp. Con `ONLINE_ATTIVO = false`
   (prenotazione Exagon sospesa) portano diretti al modulo in home (`#prenota`).
 - Modulo in home: servizi multipli, invio su WhatsApp o via email. Configurazione in `index.html`
-  (oggetto `MODULO`): `endpoint` = indirizzo Formspree del salone (vuoto = solo WhatsApp);
+  (oggetto `MODULO`): `endpoint` = indirizzo Formspree (invio diretto); `email` = indirizzo del salone
+  (senza endpoint apre l'app email della cliente). Entrambi vuoti = solo WhatsApp;
   `caparra` = link di pagamento Stripe per consulenza e colore (vuoto = nessuna caparra).
 
 ## Regole da non rompere
