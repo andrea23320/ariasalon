@@ -54,7 +54,7 @@ una modifica lì va ripetuta in `index.html`, `servizi.html`, `prodotti.html`, `
   aggiornarli insieme al testo visibile. Nuove pagine vanno in `sitemap.xml`.
 
 ## Dati del salone
-- Corso Giuseppe Garibaldi 56, 20017 Rho (MI) · Tel. e WhatsApp 02 99760547 · Instagram @ariasalon.milano
+- Corso Giuseppe Garibaldi 56, 20017 Rho (MI) · Tel. e WhatsApp 02 99760547 · Email info@ariasalon.it · Instagram @ariasalon.milano
 - Orari: mar, mer, ven, sab 09:00–18:00 · gio 11:00–20:00 con aperitivo · dom e lun chiuso
 - Team: Vince (Manager e Stilista), Annalisa (Manager e Receptionist),
   Marcello (Color Director e Direttore Stilistico), Lisa (Stilista e Colorista)
