@@ -324,7 +324,7 @@ html.scelta-aperta { overflow: hidden; }
 
 /* Modulo: servizi multipli, invio via email, esito e caparra */
 .book-hint { font-size: 0.875rem; color: var(--text-muted); margin: -0.35rem 0 0.7rem; }
-button.time-pill { font-family: inherit; font-size: inherit; cursor: pointer; }
+button.time-pill { font-family: inherit; cursor: pointer; }
 .modo-invio { margin-bottom: 1.1rem; }
 .campi-email { margin-bottom: 1rem; }
 .book-input { display: block; width: 100%; padding: 0.85rem 1rem; min-height: 48px; background: var(--bg-cream); border: 1px solid var(--border-light); border-radius: 2px; font-family: inherit; font-size: 1rem; color: var(--text-dark); margin-bottom: 1rem; }
