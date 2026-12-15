@@ -36,3 +36,6 @@
     apply(root.getAttribute('data-theme'));
   });
 })();
+
+/* Pulizia: il vecchio registro dei clic WhatsApp non è più usato */
+try { localStorage.removeItem('aria_wa_clicks'); } catch (e) {}

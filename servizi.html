@@ -467,7 +467,7 @@
     .service-card-title { display: inline-flex; align-items: center; gap: 0.7rem; }
     .ico-card { width: 2.6rem; height: 2.6rem; }
   </style>
-  <link rel="stylesheet" href="aria-a.css?v=20261214h">
+  <link rel="stylesheet" href="aria-a.css?v=20261215d">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
@@ -560,6 +560,44 @@
       </div>
     </section>
 
+    <section class="guida-sec" id="guida" aria-labelledby="guidaTitolo">
+      <div class="container reveal">
+        <h2 class="sec-title" id="guidaTitolo">Che servizio fa per te?</h2>
+        <p class="sec-desc">Tre domande veloci: ti suggeriamo da dove partire. La scelta finale la facciamo sempre insieme in salone.</p>
+        <div class="guida-box">
+          <div class="guida-domanda" role="group" aria-labelledby="gq1">
+            <span class="guida-q" id="gq1">1. Cosa vorresti?</span>
+            <div class="guida-opz" data-q="obiettivo">
+              <button type="button" class="guida-btn" data-v="biondo" aria-pressed="false">Schiarire o un biondo</button>
+              <button type="button" class="guida-btn" data-v="colore" aria-pressed="false">Cambiare o ravvivare il colore</button>
+              <button type="button" class="guida-btn" data-v="vegetale" aria-pressed="false">Un colore vegetale</button>
+              <button type="button" class="guida-btn" data-v="cura" aria-pressed="false">Rinforzare capelli rovinati</button>
+              <button type="button" class="guida-btn" data-v="taglio" aria-pressed="false">Un taglio o una nuova forma</button>
+              <button type="button" class="guida-btn" data-v="ricci" aria-pressed="false">Valorizzare i ricci</button>
+              <button type="button" class="guida-btn" data-v="nonso" aria-pressed="false">Non lo so ancora</button>
+            </div>
+          </div>
+          <div class="guida-domanda" role="group" aria-labelledby="gq2">
+            <span class="guida-q" id="gq2">2. Com'è il tuo capello oggi?</span>
+            <div class="guida-opz" data-q="capello">
+              <button type="button" class="guida-btn" data-v="sano" aria-pressed="false">In buona salute</button>
+              <button type="button" class="guida-btn" data-v="sfibrato" aria-pressed="false">Secco, sfibrato o molto trattato</button>
+              <button type="button" class="guida-btn" data-v="bianchi" aria-pressed="false">Con capelli bianchi</button>
+            </div>
+          </div>
+          <div class="guida-domanda" role="group" aria-labelledby="gq3">
+            <span class="guida-q" id="gq3">3. Quanto tempo hai?</span>
+            <div class="guida-opz" data-q="tempo">
+              <button type="button" class="guida-btn" data-v="breve" aria-pressed="false">Meno di un'ora</button>
+              <button type="button" class="guida-btn" data-v="medio" aria-pressed="false">Un paio d'ore</button>
+              <button type="button" class="guida-btn" data-v="lungo" aria-pressed="false">Mezza giornata</button>
+            </div>
+          </div>
+          <div class="guida-esito" id="guidaEsito" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </section>
+
     <section class="alt">
       <div class="container reveal">
         <h2 class="sec-title">I servizi più richiesti.</h2>
@@ -590,6 +628,7 @@
               <span class="service-card-price">Da € 90</span>
             </div>
             <p class="service-card-desc">Balayage, babylights, Air Touch, freestyle, Love Light, Mousy Effect e schiariture 3D: la tecnica giusta per il tuo biondo, scelta insieme in consulenza.</p>
+            <a class="service-card-guida" href="blog/air-touch-vs-balayage.html">Air Touch o balayage? Leggi la guida</a>
             <button class="service-card-cta" type="button" onclick="prenota('Schiariture (da 90 €)', 'servizio-schiariture')">
               <span>Prenota le schiariture</span>
             </button>
@@ -601,6 +640,7 @@
               <span class="service-card-price">Su preventivo</span>
             </div>
             <p class="service-card-desc">Colorazione con erbe tintorie 100% vegetali, per chi vuole un colore naturale e rispettoso del capello e della cute.</p>
+            <a class="service-card-guida" href="blog/erbe-tintorie.html">Cosa sono le erbe tintorie? Leggi la guida</a>
             <button class="service-card-cta" type="button" onclick="prenota('Erbe tintorie', 'servizio-erbe')">
               <span>Prenota le erbe tintorie</span>
             </button>
@@ -657,6 +697,7 @@
               <span class="service-card-price">Su preventivo</span>
             </div>
             <p class="service-card-desc">Taglio, detersione e definizione pensati per capelli ricci e mossi: impari anche a gestirli a casa.</p>
+            <a class="service-card-guida" href="blog/capelli-ricci-guida.html">Come valorizzare i ricci? Leggi la guida</a>
             <button class="service-card-cta" type="button" onclick="prenota('Ricci', 'servizio-ricci')">
               <span>Prenota per i ricci</span>
             </button>
@@ -818,14 +859,70 @@
       }
     })();
 
+    /* Guida "Che servizio fa per te?" (nessun dato esce dal sito) */
+    (function guida() {
+      var box = document.getElementById('guidaEsito');
+      if (!box) return;
+      var scelte = {};
+      var INFO = {
+        'Consulenza 20xte': 'Ascolto e confronto per capire insieme cosa ti sta bene: taglio, colore o cura.',
+        'Schiariture': 'Air Touch, balayage, babylights e altre tecniche: scegliamo quella giusta per il tuo biondo.',
+        'Colore Base': 'Colore completo con tonalizzante, uniforme e luminoso.',
+        'Erbe tintorie': 'Colore 100% vegetale con riflessi naturali. Non schiariscono: la miscela si sceglie sulla tua base.',
+        'Ricostruzione Gold 20': 'Trattamento che rinforza e rigenera il capello sfibrato.',
+        'Taglio': 'Taglio su misura, pensato per il tuo viso e il tuo capello.',
+        'Ricci': 'Taglio e gestione dei ricci, per definirli senza crespo.'
+      };
+      function prezzo(nome) {
+        var out = '';
+        document.querySelectorAll('.service-card').forEach(function (c) {
+          var t = c.querySelector('.service-card-title');
+          if (t && t.textContent.trim() === nome) { var p = c.querySelector('.service-card-price'); if (p) out = p.textContent.replace('*', '').trim(); if (nome === 'Consulenza 20xte') out = 'gratuita se prosegui con il servizio'; }
+        });
+        return out;
+      }
+      function calcola() {
+        var o = scelte.obiettivo, c = scelte.capello, t = scelte.tempo, note = [];
+        var map = { biondo: 'Schiariture', colore: 'Colore Base', vegetale: 'Erbe tintorie', cura: 'Ricostruzione Gold 20', taglio: 'Taglio', ricci: 'Ricci', nonso: 'Consulenza 20xte' };
+        var main = map[o];
+        if (o === 'colore' && c === 'bianchi') note.push('Il colore copre anche i capelli bianchi.');
+        if ((o === 'biondo' || o === 'vegetale') && t === 'breve') {
+          note.push((o === 'biondo' ? 'Le schiariture' : 'Le erbe tintorie') + ' richiedono più tempo: partiamo dalla consulenza e fissiamo poi una mattina o un pomeriggio.');
+          main = 'Consulenza 20xte';
+        }
+        if (o === 'taglio') note.push('Puoi abbinare la piega' + (prezzo('Piega') ? ' (' + prezzo('Piega') + ')' : '') + '.');
+        if (c === 'sfibrato' && main !== 'Ricostruzione Gold 20') note.push('Per il capello sfibrato ti consigliamo di abbinare la Ricostruzione Gold 20' + (prezzo('Ricostruzione Gold 20') ? ' (' + prezzo('Ricostruzione Gold 20') + ')' : '') + '.');
+        if ((main === 'Schiariture' || main === 'Colore Base' || main === 'Erbe tintorie') ) note.push('Se è la prima volta, partiamo dalla Consulenza 20xte: è gratuita se prosegui con il servizio.');
+        var pr = prezzo(main);
+        var html = '<span class="guida-label">Ti consigliamo</span><h3>' + main + (pr ? ' <span class="guida-prezzo">· ' + pr + '</span>' : '') + '</h3>' +
+          '<p>' + INFO[main] + '</p>' + (note.length ? '<ul>' + note.map(function (n) { return '<li>' + n + '</li>'; }).join('') + '</ul>' : '') +
+          '<div class="guida-azioni"><button type="button" class="guida-prenota">Prenota: ' + main + '</button>' +
+          '<button type="button" class="guida-reset">Ricomincia</button></div>';
+        box.innerHTML = html; box.hidden = false;
+        box.querySelector('.guida-prenota').addEventListener('click', function () { prenota(main + (pr && /€/.test(pr) ? ' (' + pr + ')' : ''), 'guida-' + o); });
+        box.querySelector('.guida-reset').addEventListener('click', function () {
+          scelte = {}; box.hidden = true;
+          document.querySelectorAll('.guida-btn').forEach(function (b) { b.classList.remove('selected'); b.setAttribute('aria-pressed', 'false'); });
+          document.getElementById('guida').scrollIntoView({ behavior: 'smooth' });
+        });
+      }
+      document.querySelectorAll('.guida-opz').forEach(function (g) {
+        g.addEventListener('click', function (e) {
+          var b = e.target.closest('.guida-btn'); if (!b) return;
+          g.querySelectorAll('.guida-btn').forEach(function (x) { x.classList.remove('selected'); x.setAttribute('aria-pressed', 'false'); });
+          b.classList.add('selected'); b.setAttribute('aria-pressed', 'true');
+          scelte[g.getAttribute('data-q')] = b.getAttribute('data-v');
+          if (scelte.obiettivo && scelte.capello && scelte.tempo) {
+            var primaVolta = box.hidden;
+            calcola();
+            if (primaVolta) box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+        });
+      });
+    })();
+
     function prenota(servizio, label) {
       var text = 'Ciao Aria Salon! Vorrei informazioni e disponibilità per:\n\n• Servizio: ' + servizio + '\n\nPotete indicarmi le prime date disponibili?';
-      try {
-        var log = JSON.parse(localStorage.getItem('aria_wa_clicks') || '[]');
-        log.push({ ts: Date.now(), label: label || 'servizio', msg: text.substring(0, 100) });
-        if (log.length > 200) log = log.slice(-200);
-        localStorage.setItem('aria_wa_clicks', JSON.stringify(log));
-      } catch(e) {}
       var waUrl = 'https://wa.me/390299760547?text=' + encodeURIComponent(text);
       window.open(waUrl, '_blank', 'noopener,noreferrer');
     }

@@ -34,7 +34,12 @@ const CSS = 'html{scroll-behavior:auto!important} .reveal{opacity:1!important;tr
         const p = await ctx.newPage();
         const errori = [], esterne = new Set();
         p.on('pageerror', e => errori.push(e.message));
-        p.on('request', r => { const u = r.url(); if (!u.startsWith('file:') && !u.startsWith('data:') && !u.startsWith('blob:')) esterne.add(new URL(u).host); });
+        // Indirizzo del sito (usato dalla 404 con <base href>): servito dai file locali, non è esterno
+        await p.route('https://andrea23320.github.io/ariasalon/**', r => {
+          const rel = decodeURIComponent(new URL(r.request().url()).pathname.replace(/^\/ariasalon\//, '')) || 'index.html';
+          r.fulfill({ path: path.join(ROOT, rel) }).catch(() => r.abort());
+        });
+        p.on('request', r => { const u = r.url(); if (!u.startsWith('file:') && !u.startsWith('data:') && !u.startsWith('blob:') && !u.startsWith('https://andrea23320.github.io/ariasalon/')) esterne.add(new URL(u).host); });
         await p.goto('file://' + path.join(ROOT, pagina));
         await p.addStyleTag({ content: CSS });
         const H = await p.evaluate(() => document.body.scrollHeight);

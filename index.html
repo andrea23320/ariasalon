@@ -1363,11 +1363,16 @@
       { "@type": "Question", "name": "Siete aperti anche la sera?", "acceptedAnswer": { "@type": "Answer", "text": "Sì, il giovedì facciamo orario prolungato: apriamo alle 11 e restiamo aperti fino alle 20. La sera c'è anche un aperitivo in salone." } },
       { "@type": "Question", "name": "Ogni quanto tempo va ritoccato l'Air Touch o il Balayage?", "acceptedAnswer": { "@type": "Answer", "text": "La sfumatura micrometrica cresce senza creare stacchi orizzontali evidenti. In media il ritocco completo si effettua ogni 4–6 mesi, con un semplice Gloss intermedio ogni 8–10 settimane." } },
       { "@type": "Question", "name": "Dove posso parcheggiare nei pressi del salone a Rho?", "acceptedAnswer": { "@type": "Answer", "text": "Lungo Corso Garibaldi e nelle vicine Via Meda e Piazza Visconti sono disponibili numerosi posti auto gratuiti e a disco orario. La stazione FS di Rho dista 5 minuti a piedi." } },
-      { "@type": "Question", "name": "Posso inviare una foto dei miei capelli prima di prenotare?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. Puoi scriverci su WhatsApp inviando una foto alla luce naturale dei capelli attuali e una del risultato desiderato: forniremo tempi esatti e preventivo preliminare." } }
+      { "@type": "Question", "name": "Posso inviare una foto dei miei capelli prima di prenotare?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. Puoi scriverci su WhatsApp inviando una foto alla luce naturale dei capelli attuali e una del risultato desiderato: forniremo tempi esatti e preventivo preliminare." } },
+      {"@type": "Question", "name": "Come funziona la Consulenza 20xte?", "acceptedAnswer": {"@type": "Answer", "text": "È un momento di ascolto e confronto con lo stylist: guardiamo insieme il tuo capello e capiamo cosa ti sta bene tra taglio, colore e cura. È su prenotazione ed è gratuita se poi prosegui con il servizio."}},
+      {"@type": "Question", "name": "Cosa sono le erbe tintorie?", "acceptedAnswer": {"@type": "Answer", "text": "Sono polveri di piante, come henné, indigo e cassia, che colorano il capello in modo vegetale e con riflessi naturali. Non schiariscono e il risultato dipende dalla tua base: per questo la miscela si sceglie insieme in consulenza."}},
+      {"@type": "Question", "name": "Come posso acquistare i prodotti Roverhair?", "acceptedAnswer": {"@type": "Answer", "text": "Aggiungi i prodotti al carrello sul sito e invia l'ordine su WhatsApp: ti confermiamo la disponibilità e li ritiri in salone a Rho. Puoi anche chiedere un consiglio durante il tuo appuntamento."}},
+      {"@type": "Question", "name": "Fate voucher regalo?", "acceptedAnswer": {"@type": "Answer", "text": "Sì: puoi regalare un cambio look, un Air Touch o una ricostruzione Gold 20. Il voucher si ritira in salone oppure lo inviamo in digitale. Scrivici su WhatsApp per prepararlo."}},
+      {"@type": "Question", "name": "Meglio la richiesta su WhatsApp o via email?", "acceptedAnswer": {"@type": "Answer", "text": "Come preferisci: in entrambi i casi il messaggio con servizi, stylist e orario è già pronto e ti rispondiamo noi per confermare giorno e ora. WhatsApp è più rapido; l'email è comoda se non usi WhatsApp."}}
     ]
   }
   </script>
-  <link rel="stylesheet" href="aria-a.css?v=20261214h">
+  <link rel="stylesheet" href="aria-a.css?v=20261215d">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
@@ -1537,7 +1542,7 @@
     <section id="servizi">
       <div class="container reveal">
         <h2 class="sec-title">Servizi e prezzi</h2>
-        <p class="sec-desc">Scegli lunghezza e obiettivo: vedi subito tempo e prezzo indicativi, prima di prenotare.</p>
+        <p class="sec-desc">Scegli lunghezza e obiettivo: vedi subito tempo e prezzo indicativi, prima di prenotare. Non sai cosa scegliere? <a class="link-guida" href="servizi.html#guida">Rispondi a tre domande</a>.</p>
 
         <div class="estimator-box">
           <div class="estimator-grid">
@@ -1949,25 +1954,25 @@
             <div>
               <span class="book-step-title">1. Servizi desiderati</span>
               <p class="book-hint">Puoi sceglierne più di uno.</p>
-              <div class="book-options-grid" id="serviceOptions">
-                <div class="book-opt selected" onclick="pickOpt(this, 'service', 'Consulenza 20xte')">
+              <div class="book-options-grid" id="serviceOptions" role="group" aria-label="Servizi desiderati, puoi sceglierne più di uno">
+                <button type="button" class="book-opt selected" onclick="pickOpt(this, 'service', 'Consulenza 20xte')" aria-pressed="true">
                   <strong>Consulenza 20xte</strong><small>Gratuita se prosegui con il servizio</small>
-                </div>
-                <div class="book-opt" onclick="pickOpt(this, 'service', 'Colore e schiariture')">
+                </button>
+                <button type="button" class="book-opt" onclick="pickOpt(this, 'service', 'Colore e schiariture')" aria-pressed="false">
                   <strong>Colore e schiariture</strong><small>Air Touch, balayage, babylights e altre tecniche</small>
-                </div>
-                <div class="book-opt" onclick="pickOpt(this, 'service', 'Erbe tintorie')">
+                </button>
+                <button type="button" class="book-opt" onclick="pickOpt(this, 'service', 'Erbe tintorie')" aria-pressed="false">
                   <strong>Erbe tintorie</strong><small>Colore 100% vegetale</small>
-                </div>
-                <div class="book-opt" onclick="pickOpt(this, 'service', 'Taglio (da 40 €)')">
+                </button>
+                <button type="button" class="book-opt" onclick="pickOpt(this, 'service', 'Taglio (da 40 €)')" aria-pressed="false">
                   <strong>Taglio</strong><small>Da € 40 · 45 min</small>
-                </div>
-                <div class="book-opt" onclick="pickOpt(this, 'service', 'Piega e ricci (piega da 25 €)')">
+                </button>
+                <button type="button" class="book-opt" onclick="pickOpt(this, 'service', 'Piega e ricci (piega da 25 €)')" aria-pressed="false">
                   <strong>Piega e ricci</strong><small>Piega da € 25 · gestione dei ricci</small>
-                </div>
-                <div class="book-opt" onclick="pickOpt(this, 'service', 'Ricostruzione Gold 20 (40 €)')">
+                </button>
+                <button type="button" class="book-opt" onclick="pickOpt(this, 'service', 'Ricostruzione Gold 20 (40 €)')" aria-pressed="false">
                   <strong>Ricostruzione Gold 20</strong><small>€ 40 · Rigenerazione</small>
-                </div>
+                </button>
               </div>
               <div class="stylist-preview" id="stylistPreview" aria-live="polite">
                 <div class="sp-photos" id="spPhotos"></div>
@@ -1981,46 +1986,46 @@
             </div>
             <div>
               <span class="book-step-title">2. Stylist di riferimento</span>
-              <div class="book-options-grid" id="stylistOptions">
-                <div class="book-opt selected" data-stylist="primo" onclick="pickOpt(this, 'stylist', 'Primo Disponibile')">
+              <div class="book-options-grid" id="stylistOptions" role="group" aria-label="Stylist di riferimento">
+                <button type="button" class="book-opt selected" data-stylist="primo" onclick="pickOpt(this, 'stylist', 'Primo Disponibile')" aria-pressed="true">
                   <span class="opt-left"><span class="opt-stack" aria-hidden="true"><img width="600" height="600" src="team/vince.jpg" alt="" loading="lazy"><img width="600" height="600" src="team/marcello.jpg" alt="" loading="lazy"><img width="600" height="600" src="team/lisa.jpg" alt="" loading="lazy"></span><strong>Primo Disponibile</strong></span><small>Migliore orario per te</small>
-                </div>
-                <div class="book-opt" data-stylist="vince" onclick="pickOpt(this, 'stylist', 'Vince (Manager e Stilista)')">
+                </button>
+                <button type="button" class="book-opt" data-stylist="vince" onclick="pickOpt(this, 'stylist', 'Vince (Manager e Stilista)')" aria-pressed="false">
                   <span class="opt-left"><img class="opt-avatar" src="team/vince.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Vince</strong></span><small>Manager e Stilista</small>
-                </div>
-                <div class="book-opt" data-stylist="marcello" onclick="pickOpt(this, 'stylist', 'Marcello (Color Director e Direttore Stilistico)')">
+                </button>
+                <button type="button" class="book-opt" data-stylist="marcello" onclick="pickOpt(this, 'stylist', 'Marcello (Color Director e Direttore Stilistico)')" aria-pressed="false">
                   <span class="opt-left"><img class="opt-avatar" src="team/marcello.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Marcello</strong></span><small>Color Director e Direttore Stilistico</small>
-                </div>
-                <div class="book-opt" data-stylist="lisa" onclick="pickOpt(this, 'stylist', 'Lisa (Stilista e Colorista)')">
+                </button>
+                <button type="button" class="book-opt" data-stylist="lisa" onclick="pickOpt(this, 'stylist', 'Lisa (Stilista e Colorista)')" aria-pressed="false">
                   <span class="opt-left"><img class="opt-avatar" src="team/lisa.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Lisa</strong></span><small>Stilista e Colorista</small>
-                </div>
-                <div class="book-opt" data-stylist="annalisa" onclick="pickOpt(this, 'stylist', 'Annalisa (Reception)')">
+                </button>
+                <button type="button" class="book-opt" data-stylist="annalisa" onclick="pickOpt(this, 'stylist', 'Annalisa (Reception)')" aria-pressed="false">
                   <span class="opt-left"><img class="opt-avatar" src="team/annalisa.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><strong>Annalisa</strong></span><small>Reception e coordinamento</small>
-                </div>
+                </button>
               </div>
               <span class="book-step-title">3. Fascia oraria preferita</span>
-              <div class="time-slot-pills" id="timeSlotPills">
-                <div class="time-pill selected" onclick="pickTimeSlot(this, 'Mattina (09:00 - 13:00)')">Mattina</div>
-                <div class="time-pill" onclick="pickTimeSlot(this, 'Pomeriggio (14:00 - 18:00)')">Pomeriggio</div>
-                <div class="time-pill" id="pillGiovedi" onclick="pickTimeSlot(this, 'Giovedì sera con aperitivo (fino alle 20:00)')">Giovedì sera</div>
+              <div class="time-slot-pills" id="timeSlotPills" role="group" aria-label="Fascia oraria preferita">
+                <button type="button" class="time-pill selected" onclick="pickTimeSlot(this, 'Mattina (09:00 - 13:00)')" aria-pressed="true">Mattina</button>
+                <button type="button" class="time-pill" onclick="pickTimeSlot(this, 'Pomeriggio (14:00 - 18:00)')" aria-pressed="false">Pomeriggio</button>
+                <button type="button" class="time-pill" id="pillGiovedi" onclick="pickTimeSlot(this, 'Giovedì sera con aperitivo (fino alle 20:00)')" aria-pressed="false">Giovedì sera</button>
               </div>
               
               <label for="clientName" class="book-step-title">4. Il tuo nome</label>
-              <input type="text" id="clientName" placeholder="Es. Maria Rossi" style="width: 100%; padding: 0.85rem 1rem; background: var(--bg-cream); border: 1px solid var(--border-light); border-radius: 2px; font-family: inherit; font-size: 0.9375rem; margin-bottom: 0.4rem; outline: none; transition: border-color 0.2s;" oninput="document.getElementById('nameError').style.display='none'; this.style.borderColor='var(--border-light)'">
-              <small id="nameError" style="display: none; color: #B3261E; font-size: 0.8125rem; margin-bottom: 1.2rem; font-weight: 500;">Inserisci il tuo nome per preparare il messaggio WhatsApp.</small>
+              <input type="text" id="clientName" autocomplete="name" aria-describedby="nameError" placeholder="Es. Maria Rossi" style="width: 100%; padding: 0.85rem 1rem; background: var(--bg-cream); border: 1px solid var(--border-light); border-radius: 2px; font-family: inherit; font-size: 0.9375rem; margin-bottom: 0.4rem; outline: none; transition: border-color 0.2s;" oninput="document.getElementById('nameError').style.display='none'; this.style.borderColor='var(--border-light)'">
+              <small id="nameError" role="alert" style="display: none; color: #B3261E; font-size: 0.8125rem; margin-bottom: 1.2rem; font-weight: 500;">Inserisci il tuo nome per preparare il messaggio WhatsApp.</small>
               <div style="margin-bottom: 1rem;"></div>
 
               <div class="modo-invio" id="modoInvio" hidden>
                 <span class="book-step-title">5. Come vuoi inviare la richiesta?</span>
                 <div class="time-slot-pills">
-                  <button type="button" class="time-pill selected" data-modo="whatsapp" onclick="sceltaModo('whatsapp')">WhatsApp</button>
-                  <button type="button" class="time-pill" data-modo="email" onclick="sceltaModo('email')">Email</button>
+                  <button type="button" class="time-pill selected" data-modo="whatsapp" aria-pressed="true" onclick="sceltaModo('whatsapp')">WhatsApp</button>
+                  <button type="button" class="time-pill" data-modo="email" aria-pressed="false" onclick="sceltaModo('email')">Email</button>
                 </div>
               </div>
 
               <div class="campi-email" id="campiEmail" hidden>
                 <label for="clientEmail" class="book-step-title">La tua email</label>
-                <input type="email" id="clientEmail" class="book-input" autocomplete="email" placeholder="nome@esempio.it">
+                <input type="email" id="clientEmail" class="book-input" aria-describedby="emailError" autocomplete="email" placeholder="nome@esempio.it">
                 <label for="clientTel" class="book-step-title">Telefono <span class="facoltativo">(facoltativo)</span></label>
                 <input type="tel" id="clientTel" class="book-input" autocomplete="tel" placeholder="Es. 333 1234567">
                 <label for="clientGiorno" class="book-step-title">Giorno preferito <span class="facoltativo">(facoltativo)</span></label>
@@ -2028,7 +2033,7 @@
                 <label for="clientNote" class="book-step-title">Note <span class="facoltativo">(facoltativo)</span></label>
                 <textarea id="clientNote" class="book-input" rows="3" placeholder="Es. lunghezza dei capelli, colore attuale, cosa desideri"></textarea>
                 <label class="consenso"><input type="checkbox" id="clientConsenso"> <span>Acconsento all'invio dei miei dati al salone per rispondere alla richiesta (<a href="#" onclick="event.preventDefault(); openPolicy('privacy')">privacy policy</a>).</span></label>
-                <small class="errore-modulo" id="emailError" hidden></small>
+                <small class="errore-modulo" id="emailError" role="alert" hidden></small>
               </div>
 
               <div class="booking-recap" id="bookingRecap">
@@ -2126,6 +2131,26 @@
           <div class="faq-mini-item">
             <button class="faq-mini-q" type="button"><span>Posso inviare una foto dei miei capelli prima di prenotare?</span><span>↓</span></button>
             <div class="faq-mini-a">Assolutamente sì. Puoi scriverci su WhatsApp inviando una foto alla luce naturale dei tuoi capelli attuali e una del risultato che desideri: ti forniremo tempi esatti e preventivo preliminare.</div>
+          </div>
+          <div class="faq-mini-item">
+            <button class="faq-mini-q" type="button"><span>Come funziona la Consulenza 20xte?</span><span>↓</span></button>
+            <div class="faq-mini-a">È un momento di ascolto e confronto con lo stylist: guardiamo insieme il tuo capello e capiamo cosa ti sta bene tra taglio, colore e cura. È su prenotazione ed è gratuita se poi prosegui con il servizio.</div>
+          </div>
+          <div class="faq-mini-item">
+            <button class="faq-mini-q" type="button"><span>Cosa sono le erbe tintorie?</span><span>↓</span></button>
+            <div class="faq-mini-a">Sono polveri di piante, come henné, indigo e cassia, che colorano il capello in modo vegetale e con riflessi naturali. Non schiariscono e il risultato dipende dalla tua base: per questo la miscela si sceglie insieme in consulenza.</div>
+          </div>
+          <div class="faq-mini-item">
+            <button class="faq-mini-q" type="button"><span>Come posso acquistare i prodotti Roverhair?</span><span>↓</span></button>
+            <div class="faq-mini-a">Aggiungi i prodotti al carrello sul sito e invia l'ordine su WhatsApp: ti confermiamo la disponibilità e li ritiri in salone a Rho. Puoi anche chiedere un consiglio durante il tuo appuntamento.</div>
+          </div>
+          <div class="faq-mini-item">
+            <button class="faq-mini-q" type="button"><span>Fate voucher regalo?</span><span>↓</span></button>
+            <div class="faq-mini-a">Sì: puoi regalare un cambio look, un Air Touch o una ricostruzione Gold 20. Il voucher si ritira in salone oppure lo inviamo in digitale. Scrivici su WhatsApp per prepararlo.</div>
+          </div>
+          <div class="faq-mini-item">
+            <button class="faq-mini-q" type="button"><span>Meglio la richiesta su WhatsApp o via email?</span><span>↓</span></button>
+            <div class="faq-mini-a">Come preferisci: in entrambi i casi il messaggio con servizi, stylist e orario è già pronto e ti rispondiamo noi per confermare giorno e ora. WhatsApp è più rapido; l'email è comoda se non usi WhatsApp.</div>
           </div>
         </div>
       </div>
@@ -2254,12 +2279,6 @@
     })();
 
     window.goWhatsApp = function(text, label) {
-      try {
-        var log = JSON.parse(localStorage.getItem('aria_wa_clicks') || '[]');
-        log.push({ ts: Date.now(), label: label || 'whatsapp', msg: text.substring(0, 100) });
-        if (log.length > 200) log = log.slice(-200);
-        localStorage.setItem('aria_wa_clicks', JSON.stringify(log));
-      } catch(e) {}
       var waUrl = 'https://wa.me/390299760547?text=' + encodeURIComponent(text);
       window.open(waUrl, '_blank', 'noopener,noreferrer');
     };
@@ -2408,7 +2427,12 @@
     })();
 
     document.querySelectorAll('.faq-mini-q').forEach(btn => {
-      btn.addEventListener('click', () => btn.parentElement.classList.toggle('open'));
+      btn.setAttribute('aria-expanded', 'false');
+      btn.querySelector('span:last-child').setAttribute('aria-hidden', 'true');
+      btn.addEventListener('click', () => {
+        const aperta = btn.parentElement.classList.toggle('open');
+        btn.setAttribute('aria-expanded', aperta ? 'true' : 'false');
+      });
     });
 
 
@@ -2517,14 +2541,14 @@
         updateBookingRecap();
         return;
       }
-      el.parentElement.querySelectorAll('.book-opt').forEach(opt => opt.classList.remove('selected'));
-      el.classList.add('selected');
+      el.parentElement.querySelectorAll('.book-opt').forEach(opt => { opt.classList.remove('selected'); opt.setAttribute('aria-pressed', 'false'); });
+      el.classList.add('selected'); el.setAttribute('aria-pressed', 'true');
       if (type === 'stylist') { chosenStylist = val; updateStylistPreview(el.getAttribute('data-stylist')); }
       updateBookingRecap();
     };
     window.pickTimeSlot = function(el, val) {
-      document.querySelectorAll('#timeSlotPills .time-pill').forEach(p => p.classList.remove('selected'));
-      el.classList.add('selected'); chosenTimeSlot = val;
+      document.querySelectorAll('#timeSlotPills .time-pill').forEach(p => { p.classList.remove('selected'); p.setAttribute('aria-pressed', 'false'); });
+      el.classList.add('selected'); el.setAttribute('aria-pressed', 'true'); chosenTimeSlot = val;
       updateBookingRecap();
     };
     
@@ -2533,9 +2557,9 @@
       document.querySelectorAll('#serviceOptions .book-opt').forEach(opt => {
         var m = (opt.getAttribute('onclick') || '').match(/'service', '([^']*)'/);
         if (m && m[1].indexOf(serviceName) === 0) {
-          opt.classList.add('selected'); chosenServices.push(m[1]);
+          opt.classList.add('selected'); opt.setAttribute('aria-pressed', 'true'); chosenServices.push(m[1]);
         } else {
-          opt.classList.remove('selected');
+          opt.classList.remove('selected'); opt.setAttribute('aria-pressed', 'false');
         }
       });
       if (!chosenServices.length) chosenServices = [serviceName];
@@ -2571,7 +2595,7 @@
 
     window.sceltaModo = function (modo) {
       modoInvio = modo;
-      document.querySelectorAll('#modoInvio .time-pill').forEach(function (p) { p.classList.toggle('selected', p.getAttribute('data-modo') === modo); });
+      document.querySelectorAll('#modoInvio .time-pill').forEach(function (p) { var on = p.getAttribute('data-modo') === modo; p.classList.toggle('selected', on); p.setAttribute('aria-pressed', on ? 'true' : 'false'); });
       document.getElementById('campiEmail').hidden = modo !== 'email';
       document.getElementById('bookSubmit').querySelector('span').textContent = modo === 'email' ? 'Invia richiesta via email' : 'Invia richiesta su WhatsApp';
       document.getElementById('nameError').textContent = modo === 'email' ? 'Inserisci il tuo nome.' : 'Inserisci il tuo nome per preparare il messaggio WhatsApp.';

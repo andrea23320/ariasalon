@@ -142,7 +142,7 @@
       .article-hero { padding: calc(var(--header-h) + 5rem) 5% 3rem; }
     }
   </style>
-  <link rel="stylesheet" href="../aria-a.css?v=20261214h">
+  <link rel="stylesheet" href="../aria-a.css?v=20261215d">
 </head>
 <body>
 
@@ -378,12 +378,6 @@
   <script>
     function prenota() {
       var text = 'Ciao Aria Salon! Ho letto l\'articolo su Air Touch vs Balayage e vorrei un consiglio personalizzato.';
-      try {
-        var log = JSON.parse(localStorage.getItem('aria_wa_clicks') || '[]');
-        log.push({ ts: Date.now(), label: 'blog-airtouch-balayage', msg: text.substring(0, 100) });
-        if (log.length > 200) log = log.slice(-200);
-        localStorage.setItem('aria_wa_clicks', JSON.stringify(log));
-      } catch(e) {}
       window.open('https://wa.me/390299760547?text=' + encodeURIComponent(text), '_blank', 'noopener,noreferrer');
     }
     var drawer = document.getElementById('siteDrawer');

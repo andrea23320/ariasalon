@@ -453,7 +453,7 @@
     .ico-filter { width: 1.35rem; height: 1.35rem; margin: -0.3rem 0; }
   </style>
   <link rel="stylesheet" href="shop.css">
-  <link rel="stylesheet" href="aria-a.css?v=20261214h">
+  <link rel="stylesheet" href="aria-a.css?v=20261215d">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
@@ -696,12 +696,6 @@
 
     function prenota(servizio, label) {
       var text = 'Ciao Aria Salon! Vorrei informazioni e disponibilità per:\n\n• Servizio: ' + servizio + '\n\nPotete indicarmi le prime date disponibili?';
-      try {
-        var log = JSON.parse(localStorage.getItem('aria_wa_clicks') || '[]');
-        log.push({ ts: Date.now(), label: label || 'servizio', msg: text.substring(0, 100) });
-        if (log.length > 200) log = log.slice(-200);
-        localStorage.setItem('aria_wa_clicks', JSON.stringify(log));
-      } catch(e) {}
       var waUrl = 'https://wa.me/390299760547?text=' + encodeURIComponent(text);
       window.open(waUrl, '_blank', 'noopener,noreferrer');
     }

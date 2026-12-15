@@ -23,6 +23,7 @@ Questo file è pubblico come il resto del repository: niente dati riservati.
 | `img/icone-aria.svg` | Iconografia (20 icone `ico-*`), incollata dentro le pagine che la usano |
 | `img/motivo-aria.svg` | Motivo della carta da parati dell'atelier |
 | `prodotti/`, `gallery/`, `team/` | Foto |
+| `404.html` | Usa `<base href>` con l'indirizzo del sito: aggiornarlo se si passa a un dominio proprio (anche `canonical`, `sitemap.xml`, `og:`) |
 
 Barra in alto, menu laterale, piè di pagina e cookie banner sono **copiati in ogni pagina**:
 una modifica lì va ripetuta in `index.html`, `servizi.html`, `prodotti.html`, `blog.html` e `blog/*.html`

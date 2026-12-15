@@ -386,3 +386,45 @@ textarea.book-input { resize: vertical; min-height: 96px; }
 .booking-recap, .booking-recap strong { font-size: 0.9375rem !important; }
 .footer-col p { font-size: 0.9375rem !important; }
 .map-gate-load { font-size: 0.875rem !important; }
+
+/* Guida "Che servizio fa per te?" (servizi.html) */
+.guida-sec { padding: 3.5rem 0 1rem; }
+.guida-box { background: #FFFFFF; border: 1px solid var(--border-light); border-radius: 4px; padding: 1.5rem 1.25rem; }
+.guida-domanda + .guida-domanda { margin-top: 1.4rem; }
+.guida-q { display: block; font-weight: 600; font-size: 1rem; margin-bottom: 0.7rem; color: var(--text-dark); }
+.guida-opz { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+.guida-btn { min-height: 52px; padding: 0.6rem 0.8rem; text-align: left; font-family: inherit; font-size: 0.9375rem; line-height: 1.25; color: var(--text-dark); background: var(--bg-cream); border: 1px solid var(--border-light); border-radius: 2px; cursor: pointer; }
+.guida-btn:hover { border-color: var(--gold-dark); }
+.guida-btn.selected { background: #241B17; border-color: #241B17; color: #FFFFFF; }
+.guida-esito { margin-top: 1.5rem; padding: 1.25rem; border: 1px solid var(--gold-dark); border-radius: 3px; background: var(--bg-cream); }
+.guida-esito[hidden] { display: none !important; }
+.guida-label { display: block; font-size: 0.75rem; font-weight: 600; color: var(--gold-dark); margin-bottom: 0.2rem; }
+.guida-esito h3 { font-family: var(--font-serif); font-weight: 500; font-size: 1.75rem; line-height: 1.15; margin: 0 0 0.4rem; }
+.guida-prezzo { font-size: 1.25rem; color: var(--text-muted); }
+.guida-esito p, .guida-esito li { font-size: 0.9375rem; line-height: 1.55; color: var(--text-muted); }
+.guida-esito ul { margin: 0.6rem 0 0 1.1rem; }
+.guida-azioni { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.1rem; }
+.guida-prenota { min-height: 52px; padding: 0 1.4rem; background: #241B17; color: #FFFFFF; border: 0; border-radius: 2px; font-family: inherit; font-size: 0.9375rem; font-weight: 600; cursor: pointer; }
+.guida-reset { min-height: 52px; padding: 0 1.2rem; background: transparent; color: var(--text-dark); border: 1px solid var(--text-dark); border-radius: 2px; font-family: inherit; font-size: 0.9375rem; font-weight: 600; cursor: pointer; }
+.link-guida { color: inherit; font-weight: 600; text-underline-offset: 3px; display: inline-block; padding: 0.7rem 0; margin: -0.7rem 0; }
+@media (min-width: 768px) {
+  .guida-box { padding: 2rem; }
+  .guida-opz { grid-template-columns: repeat(4, 1fr); }
+  .guida-domanda:not(:first-child) .guida-opz { grid-template-columns: repeat(3, 1fr); max-width: 75%; }
+}
+[data-theme="dark"] .guida-box { background: #211915 !important; border-color: #4A3B33 !important; }
+[data-theme="dark"] .guida-btn { background: #120D0B !important; border-color: #4A3B33 !important; color: #F3ECE4 !important; }
+[data-theme="dark"] .guida-btn.selected { background: #D4AE6A !important; border-color: #D4AE6A !important; color: #1A1411 !important; }
+[data-theme="dark"] .guida-esito { background: #120D0B !important; border-color: #D4AE6A !important; }
+[data-theme="dark"] .guida-label { color: #D4AE6A !important; }
+[data-theme="dark"] .guida-prenota { background: #D4AE6A !important; color: #1A1411 !important; }
+[data-theme="dark"] .guida-reset { border-color: #D4AE6A !important; color: #F3ECE4 !important; }
+
+/* Modulo: le scelte sono pulsanti veri (tastiera e lettori di schermo) */
+button.book-opt { font: inherit; color: inherit; width: 100%; text-align: left; }
+button.time-pill { color: inherit; }
+.book-opt:focus-visible, .time-pill:focus-visible, .guida-btn:focus-visible, .est-btn:focus-visible { outline: 2px solid #A87932; outline-offset: 2px; }
+.service-card-guida { display: inline-flex; align-items: center; min-height: 48px; margin: -0.25rem 0 0.5rem; font-size: 0.9375rem; font-weight: 600; color: var(--text-dark); text-decoration: underline; text-underline-offset: 3px; }
+[data-theme="dark"] .service-card-guida { color: #D4AE6A !important; }
+/* "20xte" resta scritto così (il font altrimenti trasforma la x in ×) */
+body { font-feature-settings: "calt" 0; }
