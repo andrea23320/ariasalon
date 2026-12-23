@@ -1371,7 +1371,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="aria-a.css?v=20261215d">
+  <link rel="stylesheet" href="aria-a.css?v=20261223a">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
@@ -1501,6 +1501,7 @@
         <a href="#prenota" class="hero-btn" data-prenota>
           <span>Prenota un appuntamento</span>
         </a>
+        <p class="cta-fiducia hero-fiducia"><span class="cta-stelle" aria-hidden="true">★★★★★</span> <strong>4,9</strong> su Google · 88 recensioni</p>
         <div class="hero-contatti">
           <a href="tel:+390299760547" class="hero-call">oppure chiama <strong>02 99760547</strong></a>
           <a href="https://wa.me/390299760547" class="hero-call" target="_blank" rel="noopener" onclick="event.preventDefault(); goWhatsApp('Ciao Aria Salon! Vorrei un appuntamento.', 'hero-wa');">o scrivici su <strong>WhatsApp</strong></a>
@@ -1590,10 +1591,10 @@
               </div>
               <div class="service-panel">
                 <img width="765" height="1020" src="gallery/gallery-09.jpg" alt="Cliente con caschetto rame realizzato da Aria Salon" class="service-panel-img" loading="lazy" decoding="async">
-                <p class="service-panel-desc">Ascolto e confronto personalizzato per definire o rinnovare il look: capiamo insieme cosa ti sta bene.</p>
+                <p class="service-panel-desc">Esci con le idee chiare su cosa ti sta bene, prima di cambiare qualsiasi cosa: ascolto e confronto con lo stylist.</p>
                 <div class="service-panel-bar">
                   <span>Gratuita se prosegui con il servizio · su prenotazione</span>
-                  <a href="#prenota" onclick="setQuickService('Consulenza 20xte')">Prenota</a>
+                  <a href="#prenota" onclick="setQuickService('Consulenza 20xte')">Prenota la consulenza</a>
                 </div>
               </div>
             </div>
@@ -1604,10 +1605,10 @@
               </div>
               <div class="service-panel">
                 <img width="574" height="1020" src="gallery/gallery-05.jpg" alt="Schiaritura realizzata da Aria Salon" class="service-panel-img" loading="lazy" decoding="async">
-                <p class="service-panel-desc">Erbe tintorie 100% vegetali, balayage, babylights, Air Touch, freestyle, Love Light, Mousy Effect e schiariture 3D.</p>
+                <p class="service-panel-desc">Un biondo luminoso che cresce bene, o un colore vegetale dai riflessi naturali. Air Touch, balayage, babylights e altre tecniche, oppure erbe tintorie 100% vegetali.</p>
                 <div class="service-panel-bar">
                   <span>Air Touch e balayage da € 90</span>
-                  <a href="#prenota" onclick="setQuickService('Colore e schiariture')">Prenota</a>
+                  <a href="#prenota" onclick="setQuickService('Colore e schiariture')">Prenota il colore</a>
                 </div>
               </div>
             </div>
@@ -1618,10 +1619,10 @@
               </div>
               <div class="service-panel">
                 <img width="731" height="1020" src="gallery/gallery-08.jpg" alt="Piega realizzata da Aria Salon" class="service-panel-img" loading="lazy" decoding="async">
-                <p class="service-panel-desc">Ricostruzione Gold 20, tagli, gestione dei ricci e piega. Prenotazione consigliata o su richiesta.</p>
+                <p class="service-panel-desc">Capelli più forti, un taglio facile da gestire e ricci definiti senza crespo. Ricostruzione Gold 20, taglio, ricci e piega.</p>
                 <div class="service-panel-bar">
                   <span>Taglio da € 40 · Piega da € 25 · Gold 20 € 40</span>
-                  <a href="#prenota" onclick="setQuickService('Taglio')">Prenota</a>
+                  <a href="#prenota" onclick="setQuickService('Taglio')">Prenota taglio e cura</a>
                 </div>
               </div>
             </div>
@@ -1646,47 +1647,47 @@
 
         <div class="gallery-filters" role="tablist" aria-label="Filtra lavori">
           <button class="gallery-filter active" type="button" data-filter="all" role="tab" aria-selected="true">Tutte</button>
-          <button class="gallery-filter" type="button" data-filter="colore" role="tab" aria-selected="false">Colori</button>
-          <button class="gallery-filter" type="button" data-filter="taglio" role="tab" aria-selected="false">Tagli</button>
-          <button class="gallery-filter" type="button" data-filter="riccio" role="tab" aria-selected="false">Ricci</button>
+          <button class="gallery-filter" type="button" data-filter="biondi" role="tab" aria-selected="false">Biondi</button>
+          <button class="gallery-filter" type="button" data-filter="castani" role="tab" aria-selected="false">Castani e rame</button>
+          <button class="gallery-filter" type="button" data-filter="ricci" role="tab" aria-selected="false">Ricci</button>
         </div>
 
         <div class="gallery-grid ridotta" id="galleryGrid">
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="taglio">
+          <button class="gallery-item" type="button" aria-label="Apri foto: Biondo luminoso su onde morbide" data-category="biondi">
             <img width="141" height="176" src="gallery/gallery-01.jpg" alt="Schiaritura bionda su capelli lunghi mossi" loading="lazy" decoding="async">
-            <span class="gallery-caption">Schiaritura bionda · Onde</span>
+            <span class="gallery-caption">Biondo luminoso su onde morbide</span>
           </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
+          <button class="gallery-item" type="button" aria-label="Apri foto: Taglio corto castano" data-category="castani">
             <img width="141" height="235" src="gallery/gallery-02.jpg" alt="Taglio corto castano scuro" loading="lazy" decoding="async">
-            <span class="gallery-caption">Taglio corto · Castano</span>
+            <span class="gallery-caption">Taglio corto castano</span>
           </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="riccio">
+          <button class="gallery-item" type="button" aria-label="Apri foto: Biondo ghiaccio" data-category="biondi">
             <img width="141" height="235" src="gallery/gallery-03.jpg" alt="Biondo ghiaccio su capelli mossi" loading="lazy" decoding="async">
-            <span class="gallery-caption">Biondo ghiaccio · Mosso</span>
+            <span class="gallery-caption">Biondo ghiaccio</span>
           </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
+          <button class="gallery-item" type="button" aria-label="Apri foto: Ricci definiti, castano naturale" data-category="ricci">
             <img width="141" height="235" src="gallery/gallery-04.jpg" alt="Ricci castani naturali e voluminosi" loading="lazy" decoding="async">
-            <span class="gallery-caption">Ricci naturali · Castano</span>
+            <span class="gallery-caption">Ricci definiti, castano naturale</span>
           </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="taglio">
+          <button class="gallery-item" type="button" aria-label="Apri foto: Biondo lungo luminoso" data-category="biondi">
             <img width="574" height="1020" src="gallery/gallery-05.jpg" alt="Biondo lungo con schiaritura luminosa" loading="lazy" decoding="async">
-            <span class="gallery-caption">Biondo lungo · Schiaritura</span>
+            <span class="gallery-caption">Biondo lungo luminoso</span>
           </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
+          <button class="gallery-item" type="button" aria-label="Apri foto: Castano lungo con frangia" data-category="castani">
             <img width="648" height="1020" src="gallery/gallery-06.jpg" alt="Castano lungo con frangia" loading="lazy" decoding="async">
-            <span class="gallery-caption">Castano lungo · Frangia</span>
+            <span class="gallery-caption">Castano lungo con frangia</span>
           </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="colore">
+          <button class="gallery-item" type="button" aria-label="Apri foto: Biondo con treccia" data-category="biondi">
             <img width="662" height="1020" src="gallery/gallery-07.jpg" alt="Treccia su capelli biondi mossi" loading="lazy" decoding="async">
-            <span class="gallery-caption">Treccia · Biondo</span>
+            <span class="gallery-caption">Biondo con treccia</span>
           </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="taglio">
+          <button class="gallery-item" type="button" aria-label="Apri foto: Biondo caldo, effetto naturale" data-category="biondi">
             <img width="731" height="1020" src="gallery/gallery-08.jpg" alt="Biondo caldo lungo con riga laterale" loading="lazy" decoding="async">
-            <span class="gallery-caption">Biondo caldo · Lungo</span>
+            <span class="gallery-caption">Biondo caldo, effetto naturale</span>
           </button>
-          <button class="gallery-item" type="button" aria-label="Apri foto" data-category="taglio">
+          <button class="gallery-item" type="button" aria-label="Apri foto: Caschetto rame con frangia" data-category="castani">
             <img width="765" height="1020" src="gallery/gallery-09.jpg" alt="Rame con caschetto mosso e frangia" loading="lazy" decoding="async">
-            <span class="gallery-caption">Rame · Caschetto con frangia</span>
+            <span class="gallery-caption">Caschetto rame con frangia</span>
           </button>
         </div>
 
@@ -1740,52 +1741,8 @@
                 <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
               </div>
             </div>
+            <span class="review-tag">Ricci · Colore</span>
             <p class="review-text">Un'esperienza di parrucchiere di alto livello. Molta professionalità, rilassante e un risultato favoloso. <strong>Marcello è eccezionale</strong>, dopo un'attenta valutazione ha saputo dare un senso ai miei capelli ricci. Colore meraviglioso, taglio definito e consigli preziosi su come mantenere il mio nuovo look. GRAZIE!!!</p>
-            <div class="review-source">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
-              <span>Recensione Google</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div class="review-head">
-              <div class="review-avatar" aria-hidden="true">SP</div>
-              <div class="review-meta">
-                <span class="review-name">Sonia Pellegrini</span>
-                <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
-              </div>
-            </div>
-            <p class="review-text">Vengo da Aria Salon da anni e mi fido di loro per i miei capelli difficili, fini e fragili. Le colorazioni sono sempre perfette, lucide e adatte al mio tipo di pelle. Ogni tanto faccio ristrutturazioni veramente efficaci insieme al colore… Oltre alla professionalità, <strong>qui si respira energia e positività</strong>: una vera coccola di bellezza! Consigliatissimo!</p>
-            <div class="review-source">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
-              <span>Recensione Google</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div class="review-head">
-              <div class="review-avatar" aria-hidden="true">DM</div>
-              <div class="review-meta">
-                <span class="review-name">Daniela Marino</span>
-                <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
-              </div>
-            </div>
-            <p class="review-text">Non è la solita seduta dal parrucchiere, ma un <strong>vero e proprio percorso di bellezza personalizzato</strong>. Mi sono affidata allo staff per un cambio look e non potevo fare scelta migliore. Abbiamo iniziato con una consulenza di Armocromia: è stato incredibile scoprire come i drappi giusti possano illuminare istantaneamente il viso! Consiglio!</p>
-            <div class="review-source">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
-              <span>Recensione Google</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div class="review-head">
-              <div class="review-avatar" aria-hidden="true">AT</div>
-              <div class="review-meta">
-                <span class="review-name">Adelaide Trabucco</span>
-                <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
-              </div>
-            </div>
-            <p class="review-text">Personale molto empatico, ti senti subito a casa e molto professionali! Taglio e ricostruzione top! Non mancheranno altri appuntamenti: dopo 10 anni di trasferta Milano–Napoli, <strong>credo di aver trovato quello giusto</strong>. Grazie a tutti voi!</p>
             <div class="review-source">
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
               <span>Recensione Google</span>
@@ -1800,6 +1757,7 @@
                 <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
               </div>
             </div>
+            <span class="review-tag">Erbe tintorie</span>
             <p class="review-text">Ho scoperto Aria Salon un po' per caso, incuriosita dal nuovo salone in Corso Garibaldi a Rho. Ci sono stata tre volte e tutte e tre le volte sono rimasta soddisfatta. Ho richiesto il <strong>colore con le erbe tintorie</strong> perché non voglio più usare prodotti chimici: il lavoro svolto da tutto lo staff è stato egregio. Professionalità, cordialità e gentilezza ineguagliabili. Grazie!</p>
             <div class="review-source">
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
@@ -1815,7 +1773,56 @@
                 <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
               </div>
             </div>
+            <span class="review-tag">Ricci</span>
             <p class="review-text">Cercavo un parrucchiere a Rho con esperienza nel taglio dei capelli ricci e non sono stata affatto delusa. Il mio parrucchiere è stato Enzo, che ha capito subito il tipo di taglio che desideravo e ha gestito alla perfezione i miei capelli. <strong>Si vede che è un luogo dove c'è tanta cura e tanta cultura sui capelli!</strong></p>
+            <div class="review-source">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
+              <span>Recensione Google</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="review-avatar" aria-hidden="true">SP</div>
+              <div class="review-meta">
+                <span class="review-name">Sonia Pellegrini</span>
+                <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
+              </div>
+            </div>
+            <span class="review-tag">Colore</span>
+            <p class="review-text">Vengo da Aria Salon da anni e mi fido di loro per i miei capelli difficili, fini e fragili. Le colorazioni sono sempre perfette, lucide e adatte al mio tipo di pelle. Ogni tanto faccio ristrutturazioni veramente efficaci insieme al colore… Oltre alla professionalità, <strong>qui si respira energia e positività</strong>: una vera coccola di bellezza! Consigliatissimo!</p>
+            <div class="review-source">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
+              <span>Recensione Google</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="review-avatar" aria-hidden="true">DM</div>
+              <div class="review-meta">
+                <span class="review-name">Daniela Marino</span>
+                <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
+              </div>
+            </div>
+            <span class="review-tag">Cambio look</span>
+            <p class="review-text">Non è la solita seduta dal parrucchiere, ma un <strong>vero e proprio percorso di bellezza personalizzato</strong>. Mi sono affidata allo staff per un cambio look e non potevo fare scelta migliore. Abbiamo iniziato con una consulenza di Armocromia: è stato incredibile scoprire come i drappi giusti possano illuminare istantaneamente il viso! Consiglio!</p>
+            <div class="review-source">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
+              <span>Recensione Google</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="review-avatar" aria-hidden="true">AT</div>
+              <div class="review-meta">
+                <span class="review-name">Adelaide Trabucco</span>
+                <span class="review-stars" aria-label="5 stelle su 5">★★★★★</span>
+              </div>
+            </div>
+            <span class="review-tag">Taglio e ricostruzione</span>
+            <p class="review-text">Personale molto empatico, ti senti subito a casa e molto professionali! Taglio e ricostruzione top! Non mancheranno altri appuntamenti: dopo 10 anni di trasferta Milano–Napoli, <strong>credo di aver trovato quello giusto</strong>. Grazie a tutti voi!</p>
             <div class="review-source">
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z" fill="currentColor"/></svg>
               <span>Recensione Google</span>
@@ -1840,6 +1847,12 @@
           <h2 class="sec-title" style="margin-bottom: 1.25rem;">
             Prima ti ascoltiamo, poi tocchiamo i capelli.
           </h2>
+          <ul class="fatti" aria-label="Aria Salon in breve">
+            <li><strong>20+</strong> anni a Rho</li>
+            <li><strong>4</strong> professionisti</li>
+            <li><strong>20</strong> tonalità di erbe tintorie</li>
+            <li><strong>4,9</strong> su Google</li>
+          </ul>
           <p class="manifesto-p">
             Presente da oltre 20 anni a Rho, Aria Salon nasce dalla visione di <strong>Vincenzo Lombardo</strong>, stilista con solida formazione internazionale presso le accademie di Francia e Inghilterra.
           </p>
@@ -1850,9 +1863,10 @@
       </div>
       <div class="container erbe reveal">
         <div class="erbe-testo">
-          <h3 class="erbe-title">Lo scaffale delle erbe tintorie</h3>
+          <h3 class="erbe-title">Venti tonalità di erbe tintorie</h3>
           <p>Biondo, rame, castano, cacao, marron glacé: ogni barattolo è una tonalità di erbe tintorie 100% vegetali. In consulenza scegliamo insieme e mescoliamo quelle giuste per il tuo colore.</p>
-          <a class="btn-primary-sm" href="#prenota">Prenota una consulenza</a>
+          <a class="btn-primary-sm" href="#prenota" onclick="setQuickService('Erbe tintorie')">Prenota le erbe tintorie</a>
+          <p class="cta-rassicura">Si parte dalla consulenza, gratuita se prosegui con il servizio.</p>
         </div>
         <img class="erbe-foto" src="gallery/salone-erbe-tintorie.jpg" alt="Scaffale con i barattoli delle erbe tintorie, ognuno con l'etichetta della tonalità: biondo, rame, castano, cacao e altre" width="1600" height="1599" loading="lazy" decoding="async">
       </div>
@@ -1896,7 +1910,7 @@
     <section id="team" class="team-sec">
       <div class="container reveal">
         <h2 class="sec-title">Il team</h2>
-        <p class="sec-desc">Quattro persone, ognuna con il suo mestiere. Puoi scegliere con chi prenotare.</p>
+        <p class="sec-desc">Quattro professionisti, con formazione tra Francia e Inghilterra e oltre vent'anni di lavoro a Rho. Puoi scegliere con chi prenotare.</p>
 
         <div class="team-grid">
           <article class="team-card">
@@ -2040,8 +2054,10 @@
               </div>
 
               <button class="book-submit-btn" id="bookSubmit" type="button" onclick="inviaRichiesta()">
-                <span>Invia richiesta su WhatsApp</span>
+                <span>Invia la richiesta su WhatsApp</span>
               </button>
+              <p class="cta-rassicura">Ti rispondiamo noi per confermare giorno e orario. Consulenza gratuita se prosegui · Disdici senza costi fino a 48 ore prima.</p>
+              <p class="cta-fiducia"><span class="cta-stelle" aria-hidden="true">★★★★★</span> <strong>4,9</strong> su Google · 88 recensioni</p>
               <div class="esito-richiesta" id="esitoRichiesta" role="status" aria-live="polite" hidden></div>
             </div>
           </div>

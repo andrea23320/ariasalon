@@ -428,3 +428,26 @@ button.time-pill { color: inherit; }
 [data-theme="dark"] .service-card-guida { color: #D4AE6A !important; }
 /* "20xte" resta scritto così (il font altrimenti trasforma la x in ×) */
 body { font-feature-settings: "calt" 0; }
+
+/* Fiducia e rassicurazioni vicino ai pulsanti */
+.cta-fiducia { font-size: 0.9375rem; color: var(--text-muted); margin: 0.75rem 0 0; line-height: 1.4; }
+.cta-fiducia strong { color: var(--text-dark); font-weight: 700; }
+.cta-stelle { color: #E0A800; letter-spacing: 0.04em; }
+.cta-rassicura { font-size: 0.9375rem; color: var(--text-muted); margin: 0.75rem 0 0; line-height: 1.5; }
+.hero-fiducia { text-align: center; margin-top: 0.9rem; }
+.cta-banner .cta-fiducia, .cta-banner .cta-rassicura, .cta-banner .cta-fiducia strong { color: inherit; opacity: 0.9; }
+[data-theme="dark"] .cta-fiducia, [data-theme="dark"] .cta-rassicura { color: #BFAF9F !important; }
+[data-theme="dark"] .cta-fiducia strong { color: #F3ECE4 !important; }
+[data-theme="dark"] .cta-stelle { color: #D4AE6A !important; }
+
+/* Recensioni: etichetta del servizio */
+.review-tag { display: inline-block; align-self: flex-start; font-size: 0.75rem; font-weight: 600; color: #7A5520; background: #F3ECE4; border: 1px solid #D9BDA2; border-radius: 999px; padding: 0.2rem 0.6rem; margin: 0.1rem 0 0.6rem; }
+[data-theme="dark"] .review-tag { color: #D4AE6A !important; background: #120D0B !important; border-color: #4A3B33 !important; }
+
+/* Numeri concreti sotto il titolo del salone */
+.fatti { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 1rem; margin: 0 0 1.25rem; padding: 0; max-width: 30rem; }
+.fatti li { font-size: 0.9375rem; color: var(--text-muted); line-height: 1.35; }
+.fatti strong { display: block; font-family: var(--font-serif); font-weight: 500; font-size: 2rem; line-height: 1; color: var(--text-dark); }
+[data-theme="dark"] .fatti li { color: #BFAF9F !important; }
+[data-theme="dark"] .fatti strong { color: #D4AE6A !important; }
+@media (min-width: 768px) { .fatti { grid-template-columns: repeat(4, auto); justify-content: start; gap: 1rem 2rem; max-width: none; } }

@@ -53,7 +53,8 @@ una modifica lì va ripetuta in `index.html`, `servizi.html`, `prodotti.html`, `
 - **Mobile**: area di tocco minima 48 px, nessuno scorrimento laterale, testo minimo 15 px (etichette 12 px).
 - **Tema scuro**: ogni nuovo colore scritto a mano va ripreso nella sezione `[data-theme="dark"]` di `aria-a.css`.
 - **Dati per Google**: orari, recensioni (media e numero) e FAQ sono anche nel JSON-LD di `index.html`:
-  aggiornarli insieme al testo visibile. Nuove pagine vanno in `sitemap.xml`.
+  aggiornarli insieme al testo visibile. Media e numero di recensioni compaiono anche in `.trust-bar`,
+  `.cta-fiducia` (home e servizi) e `.fatti` (home). Nuove pagine vanno in `sitemap.xml`.
 
 ## Dati del salone
 - Corso Giuseppe Garibaldi 56, 20017 Rho (MI) · Tel. e WhatsApp 02 99760547 · Email info@ariasalon.it · Instagram @ariasalon.milano
