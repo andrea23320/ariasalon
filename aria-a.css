@@ -451,3 +451,26 @@ body { font-feature-settings: "calt" 0; }
 [data-theme="dark"] .fatti li { color: #BFAF9F !important; }
 [data-theme="dark"] .fatti strong { color: #D4AE6A !important; }
 @media (min-width: 768px) { .fatti { grid-template-columns: repeat(4, auto); justify-content: start; gap: 1rem 2rem; max-width: none; } }
+
+/* ===== Leggibilità (dicembre 2026) ===== */
+/* Testo normale a 16 px */
+.sec-desc, .service-card-desc, .service-panel-desc, .faq-mini-a, .team-bio, .product-desc,
+.logistics-box p, .manifesto-p, .exp-item p, .erbe-testo p, .cta-rassicura, .cta-fiducia, .book-disdetta,
+.guida-esito p, .guida-esito li, .voucher-row p, .blog-card-excerpt, .page-hero p, .feature-card p,
+.est-nota, .book-hint, .consenso, .fatti li, .review-text { font-size: 1rem !important; }
+/* Articoli del Journal: lettura lunga */
+.article-body p, .article-body li, .article-body p:first-of-type { font-size: 1.125rem !important; line-height: 1.7 !important; }
+/* Recensioni e indicazioni: niente Cormorant piccolo */
+.review-text { font-family: var(--font-sans) !important; line-height: 1.6 !important; }
+.logistics-box h4 { font-size: 1.375rem !important; font-weight: 600 !important; }
+/* Oro più scuro per le scritte piccole (l'oro chiaro resta per icone e stelle) */
+html:not([data-theme="dark"]) :is(.desktop-nav a.active, .article-cat, .back-link, .blog-card-cat, .exp-item-num, .eyebrow,
+  .map-gate-kicker, .product-line, .service-panel-bar a, .sp-kicker, .team-role, .article-body li strong, .guida-label) { color: #7A5520 !important; }
+/* Briciole di navigazione più scure */
+html:not([data-theme="dark"]) .breadcrumb, html:not([data-theme="dark"]) .breadcrumb a { color: #5A4A42 !important; }
+/* Tema scuro: piè di pagina e link legali un po' più chiari */
+[data-theme="dark"] footer, [data-theme="dark"] footer p, [data-theme="dark"] .footer-bottom-bar, [data-theme="dark"] .footer-legal-links a,
+[data-theme="dark"] .footer-copy, [data-theme="dark"] .footer-contacts span, [data-theme="dark"] .breadcrumb, [data-theme="dark"] .breadcrumb a { color: #CFC2B5 !important; }
+/* Piè di pagina (scuro in entrambi i temi): testi e link più leggibili */
+footer p, footer .footer-col p, .footer-bottom-bar, .footer-bottom-bar span, .footer-legal-links a, .footer-links a, .footer-copy,
+.footer-contacts span, footer .footer-col li { color: #CFC2B5 !important; }
