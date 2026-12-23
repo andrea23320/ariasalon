@@ -6,8 +6,11 @@ Questo file è pubblico come il resto del repository: niente dati riservati.
 
 ## Come si lavora
 - Testi del sito, commit e spiegazioni in **italiano**.
-- **Mostrare un'anteprima (screenshot computer + telefono) prima di pubblicare** modifiche
-  visive o di contenuto. Si salva sul branch di lavoro e si porta su `main` solo dopo il "pubblica".
+- **Modifiche grafiche o di struttura**: mostrare un'anteprima (screenshot computer + telefono)
+  prima di pubblicare. Si salva sul branch di lavoro e si porta su `main` solo dopo il "pubblica".
+- **Piccole modifiche** (prezzi, orari, una frase, un prodotto nuovo): si pubblicano direttamente
+  dopo il controllo automatico, senza screenshot. Se in dubbio, chiedere.
+- **Risparmiare**: risposte brevi, niente screenshot se non servono, un argomento per sessione.
 - Dopo ogni modifica lanciare il subagente **controllo-sito** (`.claude/agents/controllo-sito.md`).
 - Per aggiungere prodotti usare la skill **/aggiungi-prodotto**.
 
