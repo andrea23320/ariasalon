@@ -14,6 +14,8 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icon.svg">
   <link rel="mask-icon" href="icon.svg" color="#C5A059">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/cormorant-garamond-normal-latin-3.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/plus-jakarta-sans-normal-latin-5.woff2" crossorigin>
   <link rel="stylesheet" href="fonts.css">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Journal | Aria Salon Rho">
@@ -44,6 +46,9 @@
   </script>
 
   <style>
+    /* Caratteri di riserva con le stesse proporzioni dei font del sito: la pagina non si sposta quando arrivano */
+    @font-face { font-family: 'Riserva Titoli'; src: local('Times New Roman'), local('Liberation Serif'); size-adjust: 94.5%; ascent-override: 97.4%; descent-override: 30.7%; line-gap-override: 0%; }
+    @font-face { font-family: 'Riserva Testo'; src: local('Arial'), local('Liberation Sans'); size-adjust: 104.2%; ascent-override: 99.8%; descent-override: 21.1%; line-gap-override: 0%; }
     :root {
       --bg-cream: #F8F6F2;
       --bg-cream-warm: #F3EFE7;
@@ -54,8 +59,8 @@
       --text-light-muted: #A39E96;
       --border-light: rgba(20, 20, 20, 0.08);
       --border-dark: rgba(248, 246, 242, 0.12);
-      --font-serif: 'Cormorant Garamond', Georgia, serif;
-      --font-sans: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      --font-serif: 'Cormorant Garamond', 'Riserva Titoli', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', 'Riserva Testo', -apple-system, sans-serif;
       --header-h: 68px;
       --gold: #C5A059;
       --gold-dark: #A87932;
